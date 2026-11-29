@@ -52,21 +52,21 @@
       "model": "Gemini 4 Carbon (High)",
       "score": 1304,
       "cost": 1.37,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 5,
       "model": "Claude Sonnet 5.5 (Max)",
       "score": 1292,
       "cost": 3.94,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 6,
       "model": "GPT-6 Astra (Max)",
       "score": 1284,
       "cost": 5.09,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 7,
@@ -80,7 +80,7 @@
       "model": "GPT-6.2 Astra (Max)",
       "score": 1275,
       "cost": 3.35,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 9,
@@ -88,14 +88,14 @@
       "score": 1272,
       "cost": 1.52,
       "preliminary": true,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 10,
       "model": "Claude Fable 5.1 (Max)",
       "score": 1265,
       "cost": 6.06,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 11,
@@ -123,7 +123,7 @@
       "model": "Gemini 4 Argon (High)",
       "score": 1229,
       "cost": 0.88,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 15,
@@ -159,14 +159,14 @@
       "model": "GPT-6 Sol (Max)",
       "score": 1179,
       "cost": 1.7,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 20,
       "model": "Claude Fable 5 (High)",
       "score": 1177,
       "cost": 3.39,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 21,
@@ -181,7 +181,7 @@
       "model": "Claude Opus 5 (Max)",
       "score": 1175,
       "cost": 4.13,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 23,
@@ -202,14 +202,14 @@
       "model": "GPT-5.6 Sol (xHigh)",
       "score": 1140,
       "cost": 1.36,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 26,
       "model": "Gemini 3.8 Flash (High)",
       "score": 1119,
       "cost": 0.72,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 27,
@@ -217,28 +217,28 @@
       "score": 1117,
       "cost": 0.19,
       "preliminary": true,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 28,
       "model": "Muse Spark 1.3 (Max)",
       "score": 1113,
       "cost": 0.43,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 29,
       "model": "Grok 4.7 (xHigh)",
       "score": 1112,
       "cost": 2.88,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 30,
       "model": "MiMo-V2.6-Pro",
       "score": 1112,
       "cost": 0.16,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 31,
@@ -252,14 +252,14 @@
       "model": "Claude Sonnet 5 (High)",
       "score": 1107,
       "cost": 0.95,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 33,
       "model": "Muse Wonder (Max)",
       "score": 1104,
       "cost": 1.17,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 34,
@@ -273,28 +273,28 @@
       "model": "GLM-5.3 (Max)",
       "score": 1098,
       "cost": 0.8,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 36,
       "model": "Claude Haiku 5.5 (High)",
       "score": 1097,
       "cost": 0.1,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 37,
       "model": "Kimi K3 (Max)",
       "score": 1094,
       "cost": 1.05,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 38,
       "model": "Hy4 preview",
       "score": 1094,
       "cost": 0.4,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 39,
@@ -308,98 +308,98 @@
       "model": "GLM-5.2 (Max)",
       "score": 1091,
       "cost": 0.96,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 41,
       "model": "MiMo-V2.6-Flash",
       "score": 1090,
       "cost": 0.07,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 42,
       "model": "Qwen3.8-Max",
       "score": 1089,
       "cost": 1.19,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 43,
       "model": "Grok 4.6 (xHigh)",
       "score": 1089,
       "cost": 1.55,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 44,
       "model": "GPT-5.6 Terra (xHigh)",
       "score": 1062,
       "cost": 0.51,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 45,
       "model": "Gemini 3.7 Flash (High)",
       "score": 1056,
       "cost": 0.49,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 46,
       "model": "GPT-6 Luna (Medium)",
       "score": 1056,
       "cost": 0.02,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 47,
       "model": "GLM-5.3-Flash",
       "score": 1047,
       "cost": 0.14,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 48,
       "model": "MiniMax-M3.1-Flash",
       "score": 1047,
       "cost": 0.2,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 49,
       "model": "Step 5 Preview",
       "score": 1043,
       "cost": 0.66,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 50,
       "model": "Qwen3.8-Flash-Next",
       "score": 1043,
       "cost": 0.23,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 51,
       "model": "Gemini 3.1 Pro Preview",
       "score": 1031,
       "cost": 0.66,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 52,
       "model": "Qwen3.8-27B",
       "score": 1030,
       "cost": 0.44,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 53,
       "model": "Mistral Large 4",
       "score": 1018,
       "cost": 0.29,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 54,
@@ -413,7 +413,7 @@
       "model": "Hy3",
       "score": 999,
       "cost": 0.07,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 56,
@@ -427,28 +427,28 @@
       "model": "Inkling 2 Mini",
       "score": 996,
       "cost": 0.14,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 58,
       "model": "Qwen3.7-Max",
       "score": 992,
       "cost": 0.26,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 59,
       "model": "Qwen3.7-Plus",
       "score": 985,
       "cost": 0.16,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 60,
       "model": "Muse Spark 1.2 (xHigh)",
       "score": 983,
       "cost": 0.44,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 61,
@@ -462,21 +462,21 @@
       "model": "MiniMax-M3",
       "score": 966,
       "cost": 0.32,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 63,
       "model": "Spark-X2.6",
       "score": 951,
       "cost": 0.07,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 64,
       "model": "Mistral Medium 3.5",
       "score": 930,
       "cost": 0.4,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 65,
@@ -490,28 +490,28 @@
       "model": "Nemotron 3 Ultra",
       "score": 887,
       "cost": 0.14,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 67,
       "model": "Inkling-Small",
       "score": 873,
       "cost": 0.12,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 68,
       "model": "Inkling",
       "score": 870,
       "cost": 0.22,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     },
     {
       "rank": 69,
       "model": "Solar Pro 4",
       "score": 802,
       "cost": 0.04,
-      "costCapturedAt": "November 24, 2026"
+      "costCapturedAt": "2026-11-24"
     }
   ],
   "frontierCapturedAt": "November 29, 2026"
