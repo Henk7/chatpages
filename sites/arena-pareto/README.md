@@ -35,7 +35,7 @@ The explorer is an independent reproduction of public Arena and AgentDuel data a
 - Arena board date: November 22, 2026; captured November 24, 2026
 - Metric: Coding Index against median task cost (50th percentile, last 14 days)
 - 69 ranked models; 60 with cost data are plotted and nine without costs remain in the model table as N/A
-- The chart uses Arena’s published 14-model source frontier. Preserve that membership rather than recomputing it from costs rounded to cents. Coding scores are on a separate scale from the overall Agent Arena Index and WebDev.
+- The current chart uses Arena’s published 13-model source frontier, checked November 29, 2026. Keep membership exactly as published instead of recomputing it from rounded prices; non-frontier costs retain their November 24 capture date. Coding scores are on a separate scale from the overall Agent Arena Index and WebDev.
 - `coding-data.json` holds the full ranked snapshot. `coding.js` draws a separate interactive chart and searchable table for code-only agent tasks.
 - To refresh, capture the full coding leaderboard and Pareto view from one generation; retain missing and preliminary values, update the source frontier and capture date, then bump the cache versions in `index.html` and `coding.js`. This is a dated snapshot, not a live feed.
 
@@ -50,10 +50,10 @@ The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard>
 
 ## WebDev comparison
 
-The fourth chart is a separate Arena WebDev overall leaderboard snapshot for November 23, 2026, captured November 24. It compares Arena's WebDev ratings with the published median task costs; it does not put WebDev ratings on the Agent Arena or AgentDuel score scales.
+The fourth chart is a separate Arena WebDev overall leaderboard snapshot for November 23, 2026. The full model/cost table was captured November 24; the current 13-model published frontier and its prices were checked November 29. Other non-frontier costs retain the November 24 capture date. WebDev ratings use their own scale.
 
 - `webdev-data.json` contains all 163 ranked models: 114 have published costs and are plotted, while the other 49 remain in the searchable table as N/A. Arena also lists one unranked AutoEval entry, which is not included.
-- The frontier membership is copied from Arena's own WebDev Pareto view and stored in `sourceFrontier`. Do not recompute it from the displayed prices: Arena rounds those prices to cents and its unrounded values can distinguish entries that look equal.
+- The current 13-model frontier membership is copied from Arena's WebDev Pareto view and stored in `sourceFrontier`. Do not recompute it from displayed prices: Arena rounds values to cents and unrounded prices can distinguish entries that look equal.
 - `webdev.js` draws the labels and source frontier, builds the table, and supports highlighting, pan, pinch, zoom, Fit and full-screen mode.
 - To update the snapshot, capture the full overall leaderboard and Pareto view together. Update the board date, capture time, all values, missing costs and source frontier, then bump the data and script cache versions. Check that all plotted labels remain visible and the published frontier agrees.
 
