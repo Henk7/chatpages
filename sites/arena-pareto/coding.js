@@ -148,12 +148,12 @@
   $("coding-zoom-in").addEventListener("click",()=>zoom(.72));$("coding-zoom-out").addEventListener("click",()=>zoom(1.38));$("coding-zoom-reset").addEventListener("click",()=>{if(view)fit();});
   $("coding-search").addEventListener("input",renderRows);$("coding-sort").addEventListener("change",renderRows);
   $("coding-frontier-toggle").addEventListener("click",e=>{tableFrontier=!tableFrontier;e.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-  fetch("./coding-data.json?v=20261124").then(r=>{if(!r.ok)throw new Error("Coding Index snapshot could not load.");return r.json();}).then(snapshot=>{
+  fetch("./coding-data.json?v=20261129").then(r=>{if(!r.ok)throw new Error("Coding Index snapshot could not load.");return r.json();}).then(snapshot=>{
     data=snapshot.records;plotted=data.filter(r=>Number.isFinite(r.cost)&&r.cost>0&&Number.isFinite(r.score));
     frontier=snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
     if(frontier.length!==snapshot.sourceFrontier.length)throw new Error("The source frontier could not be matched to the snapshot.");
     placements=positionLabels(plotted);drawScene();renderChips();renderRows();initial();
-    $("coding-snapshot").textContent=`Board: ${snapshot.boardDate} · checked ${snapshot.capturedAt} · ${snapshot.sessions.toLocaleString("en-US")} sessions · ${plotted.length} models plotted · ${frontier.length} on the source frontier · ${snapshot.withoutCost} without cost`;
+    $("coding-snapshot").textContent=`Board: ${snapshot.boardDate} · checked ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${snapshot.sessions.toLocaleString("en-US")} sessions · ${plotted.length} models plotted · ${frontier.length} on the source frontier · ${snapshot.withoutCost} without cost`;
     new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);
   }).catch(e=>{$("coding-snapshot").textContent=e.message;tooltip.textContent="Open the Arena Coding Index source for the current leaderboard.";});
 })();
