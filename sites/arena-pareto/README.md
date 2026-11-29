@@ -9,7 +9,7 @@ A mobile-friendly explorer of dated snapshots from the overall and coding-only A
 - Metric: Agent Arena Index, plotted against median task cost (50th percentile, last 14 days)
 - 69 ranked models; 63 with task costs are plotted; six without a cost remain in the table as N/A
 - Sessions displayed by Arena: 3,175,883
-- The chart uses Arena's published 15-model cost frontier.
+- The chart uses Arena's published 15-model cost frontier. Its current frontier prices were checked November 29, 2026; non-frontier costs retain the November 24 full-table capture. The CSV includes each cost capture date.
 
 Arena has replaced the earlier net-improvement percentage with the Agent Arena Index; the two metrics are not interchangeable. `data.json` stores the complete ranked table, preliminary status and the source-published cost frontier. Frontier membership is preserved from Arena instead of inferred from values rounded on screen. GPT-6.2 Astra, GPT-6.2 Sol and Inkling 2 Mini are included.
 
