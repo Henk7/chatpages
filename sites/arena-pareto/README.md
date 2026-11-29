@@ -41,9 +41,9 @@ The explorer is an independent reproduction of public Arena and AgentDuel data a
 
 ## AgentDuel comparison
 
-The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated November 24, 2026, at 19:40 UTC. Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
+The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated November 29, 2026, at 15:20 UTC. Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
 
-- `agentduel-data.json` contains 12 ranked models and no provisional models in this generation. GPT-6.2 Astra is rank 3, Gemini 4 Neon rank 4, Qwen 4 Max rank 6, and GPT-6.2 Sol rank 11.
+- `agentduel-data.json` contains 12 ranked models and no provisional models in this generation. Qwen 4 Max is rank 3, Gemini 4 Neon rank 4, GPT-6.2 Astra rank 5, and GPT-6.2 Sol rank 11.
 - `agentduel.js` draws a second independent, pannable and zoomable SVG and builds its table. The frontier is calculated only from ranked models.
 - To refresh it, capture a single current leaderboard generation; update its timestamp and all model values, retaining provisional status and missing values faithfully. Bump the `agentduel-data.json` cache version in `agentduel.js` and the `agentduel.js` cache version in `index.html`. Verify the frontier against the corresponding AgentDuel median-cost view.
 - These are dated snapshots, not automatic live feeds. The benchmarks use different tasks and scores and should not be interpreted as a shared scale.
