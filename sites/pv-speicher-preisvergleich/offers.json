@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "scope": "Tatsächlich enthaltene mindestens 5.000 Wp, ungefähr 10 kWh Speicher und belegte AC-Netzladung; Bitumenbefestigung für geneigtes und flaches Dach separat ausgewiesen.",
   "offers": [
     {
@@ -9,105 +9,106 @@
       "needsReview": true,
       "seller": "Solarvie · Österreich",
       "name": "Deye + Jolywood · 5,06 kWp / 10,2 kWh",
-      "subtitle": "11 × Jolywood 460 Wp Full Black; 5.060 Wp · Deye SUN-5K-SG05LP3-EU-SM2",
+      "subtitle": "11 × Jolywood 460 Wp laut Stückliste = 5.060 Wp · ausgewählte Deye 10,2-kWh-Stufe",
       "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-jolywood-455-full-black-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57563131969920",
       "image": "https://www.solarvie.at/cdn/shop/files/215_70x.png?v=1774504306",
       "imageAlt": "Produktabbildung des Solarvie PV-Sets",
       "imageCaption": "Händlerabbildung · Variante prüfen",
-      "price": 4432.7,
+      "price": 3784.81,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Ausgewählte 10,2-kWh-Variante, Bruttopreis inkl. USt.; AT-Versand offen. Unterkonstruktion und Montage extra bzw. offen.",
-      "checked": "2026-11-22",
+      "priceLabel": "Preis der ausgewählten 10,2-kWh-Variante inkl. MwSt.; AT-Versand offen",
+      "shippingText": "3 784,81 € inkl. USt.; Händler zeigt 7–10 Werktage. Versand nach Österreich nicht bestätigt. Bitumenbefestigung/Montage extra.",
+      "checked": "2026-11-29",
       "pv": 5.06,
       "storage": 10.2,
       "grid": "Ja · programmierbare Netzladung laut Deye-Handbuch",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Nicht eindeutig in Stückliste aufgeführt",
-      "warning": "11 × 460 Wp = 5.060 Wp laut aktueller Stückliste; ältere URL/Bilder nennen 455 Wp. 10,2-kWh-Auswahl im Shop tatsächlich gewählt. Genaue Batteriemodule, Smart Meter und Lieferung bestätigen.",
+      "warning": "Titel/Seitentext zeigen Astronergy 465 Wp, die exakte SKU nennt Jolywood und die Stückliste 11 × Jolywood 460 Wp. Modulmodell vor Kauf schriftlich bestätigen; Akkuanzahl/Nutzenergie und AT-Fracht offen.",
       "specs": {
-        "Variantenpreis": "10,2-kWh-Variante im Shop ausgewählt; angezeigter Bruttopreis inklusive USt. Versandkosten für Österreich und Montage extra bzw. offen.",
-        "Solarmodule": "11 × Jolywood 460 Wp Full Black; 5.060 Wp",
-        "Speicher": "Shop-Variante „mit Speicher 10.2 kW SE-G10.2Pro-B“; laut allgemeiner Stückliste Deye SE-G5.1 Pro B à 5,12 kWh. Stückzahl/Bezeichnung und nutzbare Kapazität beim Händler bestätigen.",
-        "Zellchemie / Erweiterung": "LiFePO₄, laut Anbieter modular erweiterbar; Ausbaustufe und BMS-Kompatibilität bestätigen",
-        "Wechselrichter": "Deye SUN-5K-SG05LP3-EU-SM2, 5 kW AC-Nennleistung, dreiphasig",
-        "Netzladung": "Das Deye-Handbuch beschreibt zeitgesteuertes Netzladen; konkrete Ladeleistung und Freigabe im lokalen Betrieb prüfen.",
-        "PV-Eingang": "2 MPPT; Herstellerhandbuch für 5-kW-Modell: max. PV-Eingangsleistung 8.000 W und max. PV-Eingangsspannung 800 V",
-        "Messung / Notstrom": "Messgerät im Set nicht eindeutig bestätigt; integrierter EPS-/Backup-Ausgang, Anschluss und zusätzliche Schutz-/Umschaltgeräte prüfen.",
-        "Montage / Kabel": "Laut Stückliste 100 m Solarkabel und 4 MC4-Steckerpaare; Unterkonstruktion nicht ausgewiesen bzw. separat angeboten. Montage, Elektriker und Netzanschluss extra.",
-        "Garantie / Status": "Händler nennt 10 Jahre für Deye-Akku; Modellvariante, Herstellerbedingungen und Verfügbarkeit beim Anbieter prüfen."
+        "Variante / Preis / Verfügbarkeit": "Exakte 10,2-kWh-SKU ausgewählt; 3 784,81 € inkl. MwSt.; 7–10 Werktage laut Händler. Österreich-Fracht offen.",
+        "Solarmodule": "11 × Jolywood 460 Wp laut Stückliste = 5.060 Wp; Titel/Seitentext zeigen zugleich Astronergy 465 Wp. Modellidentität bestätigen.",
+        "Speicher / Batterieanzahl": "10,2-kWh-Stufe ausgewählt. Die allgemeine Liste nennt Deye SE-G5.1Pro-B, ordnet der exakten SKU aber keine eindeutige Modulanzahl/Nutzenergie zu; schriftlich bestätigen.",
+        "Batteriechemie / Erweiterung": "LFP-Speicherfamilie; exakte Batteriemodell-/Stückzahl, IP, Temperatur, Ausbaugrenze und Garantie der gewählten Stufe offen.",
+        "Wechselrichter / AC": "Deye SUN-5K-SG05LP3-EU-SM2, 5 kW netzgekoppelte AC-Nennleistung, dreiphasig.",
+        "Netzladung": "Deye-Handbuch dokumentiert zeitgesteuertes Netzladen; AC-Ladeleistung/Parametrierung für genau dieses Set offen.",
+        "PV-Eingang / MPPT": "2 MPPT; 5-kW-Modell bis 8 kW PV, max. Spannung 800 V, MPPT 200–650 V, zwei Tracker / 1 String je Tracker laut Hersteller. Modulströme und Kalt-Leerlaufspannung prüfen.",
+        "Temperatur / Schutz": "Wechselrichter IP65 laut Deye; Speichermodell der ausgewählten 10,2-kWh-SKU ist nicht klar, daher Batterie-IP/Temperatur offen.",
+        "Messung / Notstrom": "Smart Meter nicht eindeutig in der Setliste belegt. Deye-EPS/Backup-Ausgang vorhanden; Hausstromkreise, Schutz-/Umschalteinrichtungen fachlich planen.",
+        "Garantie / Montage": "Garantiebedingungen der konkreten Komponenten prüfen. Händlerstückliste nennt 100 m PV-Kabel und MC4-Paare; Unterkonstruktion, Montage, Elektriker und Netzanschluss extra."
       },
       "sources": [
         {
-          "label": "Solarvie: Variante und Lieferumfang",
+          "label": "Solarvie · genaue Variante und Lieferumfang",
           "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-jolywood-455-full-black-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57563131969920"
         },
         {
-          "label": "Deye: Originalhandbuch und Netzladung",
+          "label": "Deye · SG05LP3 Handbuch / Netzladen",
           "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-4-12K-SG05LP3-EU-SM2_20251115_de.pdf"
         },
         {
-          "label": "Solarvie: Österreich-Preise und Setübersicht",
-          "url": "https://www.solarvie.at/collections/pv-komplettpaket"
+          "label": "Deye · SG05LP3 Datenblatt",
+          "url": "https://deye.com/product/sun-3-4-5-6-8-10-12k-sg05lp3-eu-sm2/"
         }
       ],
       "review": {
         "type": "open",
-        "productTitle": "Modulvariante widersprüchlich",
-        "product": "Die 10,2-kWh-Speicheroption und der Deye SUN-5K-SG05LP3-EU-SM2 sind ausgewählt; Deye dokumentiert zeitgesteuertes Netzladen. Die aktuelle Produktseite widerspricht sich bei den Modulen (Titel/Bild 455 Wp, Stückliste 11 × 460 Wp) und nennt keine eindeutig zuordenbare Batteriemodul-Anzahl. Vor Kauf Stückliste schriftlich bestätigen.",
-        "valueTitle": "Preis belegt, Preis-Leistung offen",
-        "value": "4.432,70 € inkl. USt. für die ausgewählte 10,2-kWh-Stufe. Der Gerätepreis liegt 13,20 € unter der ähnlich konfigurierten Trina-Auswahl (4.445,90 €); Modulbezeichnung und AT-Versand bleiben offen, daher kein gesicherter Preisvorteil/AT-Endpreis.",
-        "checked": "2026-11-22",
+        "productTitle": "Widersprüchliche Modulbeschreibung",
+        "product": "Die gewählte SKU benennt Jolywood und die Stückliste zählt 11 × 460 Wp = 5.060 Wp, während Titel/Seitentext auch Astronergy 465 Wp zeigen. Deye-Handbuch belegt zeitgesteuertes Netzladen; exakte Module, Akkuanzahl/Nutzenergie und Smart Meter sind offen.",
+        "valueTitle": "Niedrigster geprüfter Variantenpreis; Endpreis offen",
+        "value": "3.784,81 € inkl. MwSt. für die ausgewählte 10,2-kWh-Stufe. 74,99 € unter der Trina-Variante. Versand nach Österreich nicht bestätigt; kein AT-Endpreis.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Ausgewählte Variante",
+            "label": "Ausgewählte Solarvie-SKU",
             "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-jolywood-455-full-black-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57563131969920"
           },
           {
-            "label": "Deye-Handbuch: Netzladen",
+            "label": "Deye · Netzladen im Handbuch",
             "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-4-12K-SG05LP3-EU-SM2_20251115_de.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 11,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "In der geprüften Angebots-Stückliste ist keine Bitumen-Unterkonstruktion ausgewiesen; folgende Materialsets für 11 Module sind separat und ohne Montageleistung.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
-            "title": "K2 SingleRail · 11 Module",
-            "price": "481,09 € inkl. 20 % USt.; Versand nach Österreich im Checkout extra, Betrag offen.",
-            "detail": "Separates K2 SingleRail-SpliceFoot-Materialset für 11 Module, laut Händler für geneigte Bitumendächer; keine Montageleistung. Die Produktseite nennt bei diesem System die Befestigung mit Schrauben/Dichtscheibe. Tragfähigen Untergrund bzw. Sparren, Dachaufbau, Abdichtung, Modulklemmzonen und projektbezogene Schnee-/Windstatik vor Bestellung nachweisen. Bei ungerader Modulzahl String-/MPPT-Aufteilung und reale Reihenanordnung separat planen. Österreich-Versand wird im Checkout berechnet und ist hier nicht bestätigt.",
+            "title": "K2 SingleRail/SpliceFoot · 11 Module",
+            "price": "481,09 € inkl. 20 % USt.; AT-Versand im Checkout offen; Montage extra.",
+            "detail": "Separates K2 SingleRail/SpliceFoot-Materialset für geneigte Bitumendächer; keine Montagearbeit. Händlerauslegung: Modulbreite 1.134 mm, Geschosshöhe 3 und Windlastzone 4. Tragenden Untergrund/Sparren, Dachaufbau, Abdichtung, tatsächliche Modulmaße und Klemmzonen sowie örtliche Schnee-/Windstatik fachlich prüfen. String-/MPPT-Aufteilung und reale Felder projektbezogen planen. Österreich-Versand wird im Checkout berechnet und bleibt offen.",
             "links": [
               {
-                "label": "11er-Montageset",
+                "label": "K2 Bitumendachset für 11 Module",
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-11-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
             "title": "K2 D-Dome 8 + S-Dome 3 · Planungsvariante",
-            "price": "236,74 € inkl. 20 % USt.; Österreich-Versand, Ballast und Montage extra bzw. offen.",
-            "detail": "D-Dome 6.10 für 8 Module Ost/West plus S-Dome für 3 einseitig ausgerichtete Module: 319,45 € + 236,74 €. K2 nennt Bitumen als geeigneten Untergrund. Gruppen, Modul-Klemmung, Modulspannung, MPPT und Orientierung fachlich planen; keine fertig freigegebene Kombination. Die beiliegenden S-Dome-Windleitbleche passen laut Händler für Modullängen 1.448–1.799 mm; längere prüfen. Ballast und Versand extra; Dachneigung, Tragfähigkeit und Verträglichkeit der Auflagen prüfen. Die drei Einzelpreise wurden am 21.11.2026 auf den aktuellen Solarhandel24-Produktseiten geprüft. Die Summe ist nur der Materialpreis zweier Sets; Österreich-Versand, Ballast und Montage sind nicht enthalten bzw. offen. Ballast, Versand und Montage nicht enthalten. Separates Materialset, keine Installationsleistung; Österreich-Versand separat und mangels bestätigtem Warenkorbpreis offen.",
+            "price": "556,19 € Materialsumme inkl. 20 % USt. (D-Dome 8: 319,45 € Black-Friday-Aktionspreis + S-Dome 3: 236,74 €); Versand, Ballast und Montage extra/offen.",
+            "detail": "K2-Materialsets für Bitumen-Flachdächer; Ballast ist nicht enthalten. Kombination 8 Ost/West-Module + 3 S-Dome-Module ist nur eine Planungsvariante, kein freigegebener Feld-/Stringplan. Modulmaße/Klemmzonen, S-Dome-Windleitblechbereich, Orientierung, Strings/MPPT, Dachneigung, tragender Untergrund, Auflagenverträglichkeit, Ballast und Schnee-/Windstatik fachlich prüfen. AT-Versand und Montage sind extra/offen. Der D-Dome-8-Preis ist heute als Black-Friday-Preis statt 366,74 € gelistet; Aktionsfrist kann ablaufen.",
             "links": [
               {
-                "label": "8er-D-Dome",
+                "label": "D-Dome 8er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-8-module"
               },
               {
-                "label": "3er-S-Dome",
+                "label": "S-Dome 3er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-s-dome-montageset-fur-3-module"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
       "availabilityUnconfirmed": false,
-      "stale": false
+      "stale": false,
+      "compatibilityUnconfirmed": false
     },
     {
       "id": "solarvie-deye-trina-517-102",
@@ -116,105 +117,106 @@
       "needsReview": true,
       "seller": "Solarvie · Österreich",
       "name": "Deye + Trina · 5,17 kWp / 10,2 kWh",
-      "subtitle": "11 × Trina Solar Vertex S+ 470 Wp Black Frame; 5.170 Wp · Deye SUN-5K-SG05LP3-EU-SM2",
+      "subtitle": "11 × Trina Vertex S+ 470 Wp Black Frame = 5.170 Wp · Deye SUN-5K-SG05LP3-EU-SM2",
       "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57594102514048",
       "image": "https://www.solarvie.at/cdn/shop/files/263_70x.png?v=1774506736",
       "imageAlt": "Produktabbildung des Solarvie PV-Sets",
       "imageCaption": "Händlerabbildung · Variante prüfen",
-      "price": 4445.9,
+      "price": 3859.8,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Ausgewählte 10,2-kWh-Variante, Bruttopreis inkl. USt.; AT-Versand offen. Unterkonstruktion und Montage extra bzw. offen.",
-      "checked": "2026-11-22",
+      "priceLabel": "Preis der ausgewählten 10,2-kWh-Variante inkl. MwSt.; AT-Versand offen",
+      "shippingText": "3 859,80 € inkl. USt.; Händler zeigt 7–10 Werktage. Versand nach Österreich nicht bestätigt. Bitumenbefestigung/Montage extra.",
+      "checked": "2026-11-29",
       "pv": 5.17,
       "storage": 10.2,
       "grid": "Ja · programmierbare Netzladung laut Deye-Handbuch",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Nicht eindeutig in Stückliste aufgeführt",
-      "warning": "11 × 470 Wp = 5.170 Wp laut aktueller Stückliste; ältere URL/Bilder nennen 455 Wp. 10,2-kWh-Auswahl im Shop tatsächlich gewählt. Genaue Batteriemodule, Smart Meter und Lieferung bestätigen.",
+      "warning": "Produkttext nennt 11 × Trina 470 Wp, die URL nennt 455 Wp. Gewählte Speicherstufe ist 10,2 kWh, konkrete Batteriemodul-Anzahl/Nutzenergie aber offen. AT-Versand und Bitumenbefestigung extra.",
       "specs": {
-        "Variantenpreis": "10,2-kWh-Variante im Shop ausgewählt; angezeigter Bruttopreis inklusive USt. Versandkosten für Österreich und Montage extra bzw. offen.",
-        "Solarmodule": "11 × Trina Solar Vertex S+ 470 Wp Black Frame; 5.170 Wp",
-        "Speicher": "Shop-Variante „mit Speicher 10.2 kW SE-G10.2Pro-B“; laut allgemeiner Stückliste Deye SE-G5.1 Pro B à 5,12 kWh. Stückzahl/Bezeichnung und nutzbare Kapazität beim Händler bestätigen.",
-        "Zellchemie / Erweiterung": "LiFePO₄, laut Anbieter modular erweiterbar; Ausbaustufe und BMS-Kompatibilität bestätigen",
-        "Wechselrichter": "Deye SUN-5K-SG05LP3-EU-SM2, 5 kW AC-Nennleistung, dreiphasig",
-        "Netzladung": "Das Deye-Handbuch beschreibt zeitgesteuertes Netzladen; konkrete Ladeleistung und Freigabe im lokalen Betrieb prüfen.",
-        "PV-Eingang": "2 MPPT; Herstellerhandbuch für 5-kW-Modell: max. PV-Eingangsleistung 8.000 W und max. PV-Eingangsspannung 800 V",
-        "Messung / Notstrom": "Messgerät im Set nicht eindeutig bestätigt; integrierter EPS-/Backup-Ausgang, Anschluss und zusätzliche Schutz-/Umschaltgeräte prüfen.",
-        "Montage / Kabel": "Laut Stückliste 100 m Solarkabel und 4 MC4-Steckerpaare; Unterkonstruktion nicht ausgewiesen bzw. separat angeboten. Montage, Elektriker und Netzanschluss extra.",
-        "Garantie / Status": "Händler nennt 10 Jahre für Deye-Akku; Modellvariante, Herstellerbedingungen und Verfügbarkeit beim Anbieter prüfen."
+        "Variante / Preis / Verfügbarkeit": "Exakte 10,2-kWh-SKU ausgewählt; 3 859,80 € inkl. MwSt.; 7–10 Werktage laut Händler. Österreich-Fracht offen.",
+        "Solarmodule": "11 × Trina Vertex S+ 470 Wp laut Produkttext = 5.170 Wp; URL nennt 455 Wp. Variante schriftlich bestätigen.",
+        "Speicher / Batterieanzahl": "10,2-kWh-Stufe ausgewählt. Die allgemeine Liste nennt Deye SE-G5.1Pro-B, ordnet der exakten SKU aber keine eindeutige Modulanzahl/Nutzenergie zu; schriftlich bestätigen.",
+        "Batteriechemie / Erweiterung": "LFP-Speicherfamilie; exakte Batteriemodell-/Stückzahl, IP, Temperatur, Ausbaugrenze und Garantie der gewählten Stufe offen.",
+        "Wechselrichter / AC": "Deye SUN-5K-SG05LP3-EU-SM2, 5 kW netzgekoppelte AC-Nennleistung, dreiphasig.",
+        "Netzladung": "Deye-Handbuch dokumentiert zeitgesteuertes Netzladen; AC-Ladeleistung/Parametrierung für genau dieses Set offen.",
+        "PV-Eingang / MPPT": "2 MPPT; 5-kW-Modell bis 8 kW PV, max. Spannung 800 V, MPPT 200–650 V, zwei Tracker / 1 String je Tracker laut Hersteller. Modulströme und Kalt-Leerlaufspannung prüfen.",
+        "Temperatur / Schutz": "Wechselrichter IP65 laut Deye; Speichermodell der ausgewählten 10,2-kWh-SKU ist nicht klar, daher Batterie-IP/Temperatur offen.",
+        "Messung / Notstrom": "Smart Meter nicht eindeutig in der Setliste belegt. Deye-EPS/Backup-Ausgang vorhanden; Hausstromkreise, Schutz-/Umschalteinrichtungen fachlich planen.",
+        "Garantie / Montage": "Garantiebedingungen der konkreten Komponenten prüfen. Händlerstückliste nennt 100 m PV-Kabel und MC4-Paare; Unterkonstruktion, Montage, Elektriker und Netzanschluss extra."
       },
       "sources": [
         {
-          "label": "Solarvie: Variante und Lieferumfang",
+          "label": "Solarvie · genaue Variante und Lieferumfang",
           "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57594102514048"
         },
         {
-          "label": "Deye: Originalhandbuch und Netzladung",
+          "label": "Deye · SG05LP3 Handbuch / Netzladen",
           "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-4-12K-SG05LP3-EU-SM2_20251115_de.pdf"
         },
         {
-          "label": "Solarvie: Österreich-Preise und Setübersicht",
-          "url": "https://www.solarvie.at/collections/pv-komplettpaket"
+          "label": "Deye · SG05LP3 Datenblatt",
+          "url": "https://deye.com/product/sun-3-4-5-6-8-10-12k-sg05lp3-eu-sm2/"
         }
       ],
       "review": {
         "type": "mixed",
-        "productTitle": "Technisch passend, Lieferdetails offen",
-        "product": "11 × Trina Vertex S+ 470 Wp (5.170 Wp), 5-kW-Deye-Dreiphasenhybrid und ausgewählte 10,2-kWh-Speicherstufe. Deye-Handbuch belegt zeitgesteuertes Netzladen. Genaue Batterieblock-Anzahl/nutzbare Kapazität und Messgerät sind in der Setliste nicht klar.",
-        "valueTitle": "Niedriger Gerätepreis, Versand offen",
-        "value": "4.445,90 € inkl. USt. für die gewählte Speicherstufe. 13,20 € über der Jolywood-Variante; die Trina-Stückliste ist klarer, beide Preise bleiben wegen offenem Versand reine Gerätepreise.",
-        "checked": "2026-11-22",
+        "productTitle": "Netzladung belegt, Speicher-Stückliste offen",
+        "product": "11 × Trina 470 Wp (5.170 Wp) laut Produkttext; URL nennt 455 Wp. Deye-Handbuch belegt zeitgesteuertes Netzladen, die Batterie-Stückliste der gewählten Stufe ist nicht eindeutig. Smart Meter und Bitumenbefestigung nicht bestätigt.",
+        "valueTitle": "74,99 € über dem niedrigsten Solarvie-Preis",
+        "value": "3.859,80 € inkl. MwSt.; 74,99 € über Jolywood und 453,50 € unter AIKO. Diese Abstände vergleichen nur Shoppreise, da AT-Versand bei allen offen ist.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Ausgewählte Variante",
+            "label": "Ausgewählte Solarvie-SKU",
             "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57594102514048"
           },
           {
-            "label": "Deye-Handbuch: Netzladen",
+            "label": "Deye · Netzladen im Handbuch",
             "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-4-12K-SG05LP3-EU-SM2_20251115_de.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 11,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "In der geprüften Angebots-Stückliste ist keine Bitumen-Unterkonstruktion ausgewiesen; folgende Materialsets für 11 Module sind separat und ohne Montageleistung.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
-            "title": "K2 SingleRail · 11 Module",
-            "price": "481,09 € inkl. 20 % USt.; Versand nach Österreich im Checkout extra, Betrag offen.",
-            "detail": "Separates K2 SingleRail-SpliceFoot-Materialset für 11 Module, laut Händler für geneigte Bitumendächer; keine Montageleistung. Die Produktseite nennt bei diesem System die Befestigung mit Schrauben/Dichtscheibe. Tragfähigen Untergrund bzw. Sparren, Dachaufbau, Abdichtung, Modulklemmzonen und projektbezogene Schnee-/Windstatik vor Bestellung nachweisen. Bei ungerader Modulzahl String-/MPPT-Aufteilung und reale Reihenanordnung separat planen. Österreich-Versand wird im Checkout berechnet und ist hier nicht bestätigt.",
+            "title": "K2 SingleRail/SpliceFoot · 11 Module",
+            "price": "481,09 € inkl. 20 % USt.; AT-Versand im Checkout offen; Montage extra.",
+            "detail": "Separates K2 SingleRail/SpliceFoot-Materialset für geneigte Bitumendächer; keine Montagearbeit. Händlerauslegung: Modulbreite 1.134 mm, Geschosshöhe 3 und Windlastzone 4. Tragenden Untergrund/Sparren, Dachaufbau, Abdichtung, tatsächliche Modulmaße und Klemmzonen sowie örtliche Schnee-/Windstatik fachlich prüfen. String-/MPPT-Aufteilung und reale Felder projektbezogen planen. Österreich-Versand wird im Checkout berechnet und bleibt offen.",
             "links": [
               {
-                "label": "11er-Montageset",
+                "label": "K2 Bitumendachset für 11 Module",
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-11-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
             "title": "K2 D-Dome 8 + S-Dome 3 · Planungsvariante",
-            "price": "236,74 € inkl. 20 % USt.; Österreich-Versand, Ballast und Montage extra bzw. offen.",
-            "detail": "D-Dome 6.10 für 8 Module Ost/West plus S-Dome für 3 einseitig ausgerichtete Module: 319,45 € + 236,74 €. K2 nennt Bitumen als geeigneten Untergrund. Gruppen, Modul-Klemmung, Modulspannung, MPPT und Orientierung fachlich planen; keine fertig freigegebene Kombination. Die beiliegenden S-Dome-Windleitbleche passen laut Händler für Modullängen 1.448–1.799 mm; längere prüfen. Ballast und Versand extra; Dachneigung, Tragfähigkeit und Verträglichkeit der Auflagen prüfen. Die drei Einzelpreise wurden am 21.11.2026 auf den aktuellen Solarhandel24-Produktseiten geprüft. Die Summe ist nur der Materialpreis zweier Sets; Österreich-Versand, Ballast und Montage sind nicht enthalten bzw. offen. Ballast, Versand und Montage nicht enthalten. Separates Materialset, keine Installationsleistung; Österreich-Versand separat und mangels bestätigtem Warenkorbpreis offen.",
+            "price": "556,19 € Materialsumme inkl. 20 % USt. (D-Dome 8: 319,45 € Black-Friday-Aktionspreis + S-Dome 3: 236,74 €); Versand, Ballast und Montage extra/offen.",
+            "detail": "K2-Materialsets für Bitumen-Flachdächer; Ballast ist nicht enthalten. Kombination 8 Ost/West-Module + 3 S-Dome-Module ist nur eine Planungsvariante, kein freigegebener Feld-/Stringplan. Modulmaße/Klemmzonen, S-Dome-Windleitblechbereich, Orientierung, Strings/MPPT, Dachneigung, tragender Untergrund, Auflagenverträglichkeit, Ballast und Schnee-/Windstatik fachlich prüfen. AT-Versand und Montage sind extra/offen. Der D-Dome-8-Preis ist heute als Black-Friday-Preis statt 366,74 € gelistet; Aktionsfrist kann ablaufen.",
             "links": [
               {
-                "label": "8er-D-Dome",
+                "label": "D-Dome 8er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-8-module"
               },
               {
-                "label": "3er-S-Dome",
+                "label": "S-Dome 3er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-s-dome-montageset-fur-3-module"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
       "availabilityUnconfirmed": false,
-      "stale": false
+      "stale": false,
+      "compatibilityUnconfirmed": false
     },
     {
       "id": "solarvie-deye-aiko-528-102",
@@ -223,105 +225,106 @@
       "needsReview": true,
       "seller": "Solarvie · Österreich",
       "name": "Deye + AIKO · 5,28 kWp / 10,2 kWh",
-      "subtitle": "11 × AIKO 480 Wp Neostar 3S+54 Glas-Glas; 5.280 Wp · Deye SUN-5K-SG05LP3-EU-SM2",
+      "subtitle": "11 × AIKO Neostar 3S+54 480 Wp = 5.280 Wp laut Produkttext · Deye SUN-5K-SG05LP3-EU-SM2",
       "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-aiko-470-neostar-3s-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57578349625728",
       "image": "https://www.solarvie.at/cdn/shop/files/239_70x.png?v=1774504835",
       "imageAlt": "Produktabbildung des Solarvie PV-Sets",
       "imageCaption": "Händlerabbildung · Variante prüfen",
-      "price": 4947.5,
+      "price": 4313.3,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Ausgewählte 10,2-kWh-Variante, Bruttopreis inkl. USt.; AT-Versand offen. Unterkonstruktion und Montage extra bzw. offen.",
-      "checked": "2026-11-22",
+      "priceLabel": "Preis der ausgewählten 10,2-kWh-Variante inkl. MwSt.; AT-Versand offen",
+      "shippingText": "4 313,30 € inkl. USt.; Händler zeigt 7–10 Werktage. Versand nach Österreich nicht bestätigt. Bitumenbefestigung/Montage extra.",
+      "checked": "2026-11-29",
       "pv": 5.28,
       "storage": 10.2,
       "grid": "Ja · programmierbare Netzladung laut Deye-Handbuch",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Nicht eindeutig in Stückliste aufgeführt",
-      "warning": "11 × 480 Wp = 5.280 Wp laut Stückliste. Der Händler behält sich gleichwertige Ersatzmodule vor: Vor Kauf 11 tatsächlich gelieferte Module mit mindestens 5.000 Wp insgesamt schriftlich bestätigen lassen. Genaue Batteriemodule und Smart Meter klären.",
+      "warning": "Produkttext nennt 11 × AIKO 480 Wp, URL nennt 470 Wp. Akkuanzahl/Nutzenergie der ausgewählten 10,2-kWh-Stufe, Smart Meter und AT-Versand offen.",
       "specs": {
-        "Variantenpreis": "10,2-kWh-Variante im Shop ausgewählt; angezeigter Bruttopreis inklusive USt. Versandkosten für Österreich und Montage extra bzw. offen.",
-        "Solarmodule": "11 × AIKO 480 Wp Neostar 3S+54 Glas-Glas; 5.280 Wp",
-        "Speicher": "Shop-Variante „mit Speicher 10.2 kW SE-G10.2Pro-B“; laut allgemeiner Stückliste Deye SE-G5.1 Pro B à 5,12 kWh. Stückzahl/Bezeichnung und nutzbare Kapazität beim Händler bestätigen.",
-        "Zellchemie / Erweiterung": "LiFePO₄, laut Anbieter modular erweiterbar; Ausbaustufe und BMS-Kompatibilität bestätigen",
-        "Wechselrichter": "Deye SUN-5K-SG05LP3-EU-SM2, 5 kW AC-Nennleistung, dreiphasig",
-        "Netzladung": "Das Deye-Handbuch beschreibt zeitgesteuertes Netzladen; konkrete Ladeleistung und Freigabe im lokalen Betrieb prüfen.",
-        "PV-Eingang": "2 MPPT; Herstellerhandbuch für 5-kW-Modell: max. PV-Eingangsleistung 8.000 W und max. PV-Eingangsspannung 800 V",
-        "Messung / Notstrom": "Messgerät im Set nicht eindeutig bestätigt; integrierter EPS-/Backup-Ausgang, Anschluss und zusätzliche Schutz-/Umschaltgeräte prüfen.",
-        "Montage / Kabel": "Laut Stückliste 100 m Solarkabel und 4 MC4-Steckerpaare; Unterkonstruktion nicht ausgewiesen bzw. separat angeboten. Montage, Elektriker und Netzanschluss extra.",
-        "Garantie / Status": "Händler nennt 10 Jahre für Deye-Akku; Modellvariante, Herstellerbedingungen und Verfügbarkeit beim Anbieter prüfen."
+        "Variante / Preis / Verfügbarkeit": "Exakte 10,2-kWh-SKU ausgewählt; 4 313,30 € inkl. MwSt.; 7–10 Werktage laut Händler. Österreich-Fracht offen.",
+        "Solarmodule": "11 × AIKO Neostar 3S+54 480 Wp laut Produkttext = 5.280 Wp; URL nennt 470 Wp. Variante schriftlich bestätigen.",
+        "Speicher / Batterieanzahl": "10,2-kWh-Stufe ausgewählt. Die allgemeine Liste nennt Deye SE-G5.1Pro-B, ordnet der exakten SKU aber keine eindeutige Modulanzahl/Nutzenergie zu; schriftlich bestätigen.",
+        "Batteriechemie / Erweiterung": "LFP-Speicherfamilie; exakte Batteriemodell-/Stückzahl, IP, Temperatur, Ausbaugrenze und Garantie der gewählten Stufe offen.",
+        "Wechselrichter / AC": "Deye SUN-5K-SG05LP3-EU-SM2, 5 kW netzgekoppelte AC-Nennleistung, dreiphasig.",
+        "Netzladung": "Deye-Handbuch dokumentiert zeitgesteuertes Netzladen; AC-Ladeleistung/Parametrierung für genau dieses Set offen.",
+        "PV-Eingang / MPPT": "2 MPPT; 5-kW-Modell bis 8 kW PV, max. Spannung 800 V, MPPT 200–650 V, zwei Tracker / 1 String je Tracker laut Hersteller. Modulströme und Kalt-Leerlaufspannung prüfen.",
+        "Temperatur / Schutz": "Wechselrichter IP65 laut Deye; Speichermodell der ausgewählten 10,2-kWh-SKU ist nicht klar, daher Batterie-IP/Temperatur offen.",
+        "Messung / Notstrom": "Smart Meter nicht eindeutig in der Setliste belegt. Deye-EPS/Backup-Ausgang vorhanden; Hausstromkreise, Schutz-/Umschalteinrichtungen fachlich planen.",
+        "Garantie / Montage": "Garantiebedingungen der konkreten Komponenten prüfen. Händlerstückliste nennt 100 m PV-Kabel und MC4-Paare; Unterkonstruktion, Montage, Elektriker und Netzanschluss extra."
       },
       "sources": [
         {
-          "label": "Solarvie: Variante und Lieferumfang",
+          "label": "Solarvie · genaue Variante und Lieferumfang",
           "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-aiko-470-neostar-3s-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57578349625728"
         },
         {
-          "label": "Deye: Originalhandbuch und Netzladung",
+          "label": "Deye · SG05LP3 Handbuch / Netzladen",
           "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-4-12K-SG05LP3-EU-SM2_20251115_de.pdf"
         },
         {
-          "label": "Solarvie: Österreich-Preise und Setübersicht",
-          "url": "https://www.solarvie.at/collections/pv-komplettpaket"
+          "label": "Deye · SG05LP3 Datenblatt",
+          "url": "https://deye.com/product/sun-3-4-5-6-8-10-12k-sg05lp3-eu-sm2/"
         }
       ],
       "review": {
         "type": "mixed",
-        "productTitle": "Gute Leistung, Ersatzmodul vorbehalten",
-        "product": "11 × AIKO 480 Wp (5.280 Wp), 5-kW-Deye-Dreiphasenhybrid, 10,2-kWh-Auswahl und zeitgesteuertes Netzladen laut Handbuch. Anbieter behält sich gleichwertige Ersatzmodule vor; exakte Batterieblöcke und Messgerät offen.",
-        "valueTitle": "Höherer Gerätepreis, AT-Versand offen",
-        "value": "4.947,50 € inkl. USt.; 501,60 € über dem Solarvie-Trina-Gerätepreis. Der Händler behält Ersatzmodule vor, Versand, Montage und Dachmaterial fehlen im bestätigten Vergleich.",
-        "checked": "2026-11-22",
+        "productTitle": "Netzladen belegt, Modulmodell prüfen",
+        "product": "Produkttext zählt 11 × AIKO 480 Wp = 5.280 Wp, URL nennt 470 Wp. Deye-Handbuch belegt zeitgesteuertes Netzladen; Speicher-Stückliste weist keine eindeutige Modulanzahl/Nutzenergie aus.",
+        "valueTitle": "Höchster der drei Solarvie-Shoppreise",
+        "value": "4.313,30 € inkl. MwSt.; 453,50 € über Trina und 528,49 € über Jolywood. Versand und Modulvariante bleiben offen.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Ausgewählte Variante",
+            "label": "Ausgewählte Solarvie-SKU",
             "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-aiko-470-neostar-3s-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57578349625728"
           },
           {
-            "label": "Deye-Handbuch: Netzladen",
+            "label": "Deye · Netzladen im Handbuch",
             "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-4-12K-SG05LP3-EU-SM2_20251115_de.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 11,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "In der geprüften Angebots-Stückliste ist keine Bitumen-Unterkonstruktion ausgewiesen; folgende Materialsets für 11 Module sind separat und ohne Montageleistung.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
-            "title": "K2 SingleRail · 11 Module",
-            "price": "481,09 € inkl. 20 % USt.; Versand nach Österreich im Checkout extra, Betrag offen.",
-            "detail": "Separates K2 SingleRail-SpliceFoot-Materialset für 11 Module, laut Händler für geneigte Bitumendächer; keine Montageleistung. Die Produktseite nennt bei diesem System die Befestigung mit Schrauben/Dichtscheibe. Tragfähigen Untergrund bzw. Sparren, Dachaufbau, Abdichtung, Modulklemmzonen und projektbezogene Schnee-/Windstatik vor Bestellung nachweisen. Bei ungerader Modulzahl String-/MPPT-Aufteilung und reale Reihenanordnung separat planen. Österreich-Versand wird im Checkout berechnet und ist hier nicht bestätigt.",
+            "title": "K2 SingleRail/SpliceFoot · 11 Module",
+            "price": "481,09 € inkl. 20 % USt.; AT-Versand im Checkout offen; Montage extra.",
+            "detail": "Separates K2 SingleRail/SpliceFoot-Materialset für geneigte Bitumendächer; keine Montagearbeit. Händlerauslegung: Modulbreite 1.134 mm, Geschosshöhe 3 und Windlastzone 4. Tragenden Untergrund/Sparren, Dachaufbau, Abdichtung, tatsächliche Modulmaße und Klemmzonen sowie örtliche Schnee-/Windstatik fachlich prüfen. String-/MPPT-Aufteilung und reale Felder projektbezogen planen. Österreich-Versand wird im Checkout berechnet und bleibt offen.",
             "links": [
               {
-                "label": "11er-Montageset",
+                "label": "K2 Bitumendachset für 11 Module",
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-11-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
             "title": "K2 D-Dome 8 + S-Dome 3 · Planungsvariante",
-            "price": "236,74 € inkl. 20 % USt.; Österreich-Versand, Ballast und Montage extra bzw. offen.",
-            "detail": "D-Dome 6.10 für 8 Module Ost/West plus S-Dome für 3 einseitig ausgerichtete Module: 319,45 € + 236,74 €. K2 nennt Bitumen als geeigneten Untergrund. Gruppen, Modul-Klemmung, Modulspannung, MPPT und Orientierung fachlich planen; keine fertig freigegebene Kombination. Die beiliegenden S-Dome-Windleitbleche passen laut Händler für Modullängen 1.448–1.799 mm; längere prüfen. Ballast und Versand extra; Dachneigung, Tragfähigkeit und Verträglichkeit der Auflagen prüfen. Die drei Einzelpreise wurden am 21.11.2026 auf den aktuellen Solarhandel24-Produktseiten geprüft. Die Summe ist nur der Materialpreis zweier Sets; Österreich-Versand, Ballast und Montage sind nicht enthalten bzw. offen. Ballast, Versand und Montage nicht enthalten. Separates Materialset, keine Installationsleistung; Österreich-Versand separat und mangels bestätigtem Warenkorbpreis offen.",
+            "price": "556,19 € Materialsumme inkl. 20 % USt. (D-Dome 8: 319,45 € Black-Friday-Aktionspreis + S-Dome 3: 236,74 €); Versand, Ballast und Montage extra/offen.",
+            "detail": "K2-Materialsets für Bitumen-Flachdächer; Ballast ist nicht enthalten. Kombination 8 Ost/West-Module + 3 S-Dome-Module ist nur eine Planungsvariante, kein freigegebener Feld-/Stringplan. Modulmaße/Klemmzonen, S-Dome-Windleitblechbereich, Orientierung, Strings/MPPT, Dachneigung, tragender Untergrund, Auflagenverträglichkeit, Ballast und Schnee-/Windstatik fachlich prüfen. AT-Versand und Montage sind extra/offen. Der D-Dome-8-Preis ist heute als Black-Friday-Preis statt 366,74 € gelistet; Aktionsfrist kann ablaufen.",
             "links": [
               {
-                "label": "8er-D-Dome",
+                "label": "D-Dome 8er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-8-module"
               },
               {
-                "label": "3er-S-Dome",
+                "label": "S-Dome 3er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-s-dome-montageset-fur-3-module"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
       "availabilityUnconfirmed": false,
-      "stale": false
+      "stale": false,
+      "compatibilityUnconfirmed": false
     },
     {
       "id": "solarvie-sofar-trina-5115-10",
@@ -338,15 +341,15 @@
       "price": 5974.62,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Ausgewählte 10-kWh-Sofar-Variante, Bruttopreis inkl. USt.; AT-Versand offen. Unterkonstruktion und Montage extra bzw. offen.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.115,
       "storage": 10,
       "grid": "Ja · „Charging From Grid“ im Herstellerhandbuch",
       "output": "5.000 W AC · dreiphasig",
       "meter": "DTSU666 80 A laut Händler enthalten",
-      "warning": "Shop nennt im Lieferumfang sowohl 11 × 465 Wp (5,115 kWp) als auch 11 × 470 Wp (5,17 kWp); konkreten Typ klären. 10-kWh-Variante wählen; Bruttopreis und Versand bestätigen.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Shop nennt im Lieferumfang sowohl 11 × 465 Wp (5,115 kWp) als auch 11 × 470 Wp (5,17 kWp); konkreten Typ klären. 10-kWh-Variante wählen; Bruttopreis und Versand bestätigen.",
       "specs": {
         "Variantenpreis": "10-kWh-Variante im Shop gewählt; Preis inkl. USt. Versand und Montage extra.",
         "Solarmodule": "11 × Trina Glas-Glas: Händler nennt 465 Wp und 470 Wp an verschiedenen Stellen; mindestens 5.115 Wp.",
@@ -373,19 +376,23 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "Modulleistung und Akkuaufbau offen",
-        "product": "Ausgewählte 10-kWh-BTS5K-E10-Variante mit dreiphasigem Sofar ESI-5K-T1; die Seite nennt Trina 470 Wp im Titel, aber 11 × 465 Wp in der Stückliste (beides über 5.000 Wp). Anzahl/Nettoenergie der Batteriemodule und Smart Meter offen. Netzladung in Herstellerunterlagen für den Hybrid belegt; genaue Leistung hier offen.",
-        "valueTitle": "Preis nahe ACTEC, Lieferumfang prüfen",
-        "value": "5.974,62 € inkl. USt.; 12,18 € unter dem ACTEC-Trina-Gerätepreis von 5.986,80 €, aber andere Modulanzahl/Speicherplattform und bei beiden noch Bitumenmontage; Solarvie-AT-Versand bleibt offen.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Ausgewählte 10-kWh-BTS5K-E10-Variante mit dreiphasigem Sofar ESI-5K-T1; die Seite nennt Trina 470 Wp im Titel, aber 11 × 465 Wp in der Stückliste (beides über 5.000 Wp). Anzahl/Nettoenergie der Batteriemodule und Smart Meter offen. Netzladung in Herstellerunterlagen für den Hybrid belegt; genaue Leistung hier offen. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 5 974,62 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Ausgewählte Variante",
+            "label": "Solarvie: Variante und Stückliste",
             "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-sofarsolar-hyd-ktl-3ph-opt-sofarsolar-bts-ds5-speicher?variant=57560115511680"
           },
           {
-            "label": "SOFAR-Handbuch mit Netzladung",
+            "label": "SOFAR-Handbuch: Netzladung",
             "url": "https://www.voegelin.ch/Dokumente/Download_314/260205_esi-5-12k-t1_usermanual_v19_en-int.pdf"
+          },
+          {
+            "label": "SOFAR: Gerätefamilie",
+            "url": "https://de.sofarsolar.com/product/residentialstorage/storageinverter/ESI-5-12K-T1.html"
           }
         ]
       },
@@ -425,8 +432,8 @@
           }
         ]
       },
-      "availabilityUnconfirmed": false,
-      "stale": false
+      "availabilityUnconfirmed": true,
+      "stale": true
     },
     {
       "id": "idealo-growatt-552-1024",
@@ -442,15 +449,15 @@
       "price": 5986.96,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Archivierter Preis – heute nicht für die exakte Variante verifiziert",
-      "shippingText": "Nicht als aktuelles kaufbares Angebot verwenden. Idealo list entry and exact seller/10.24-kWh SKU not independently confirmed today; keep the saved price only in the archive.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.52,
       "storage": 10.24,
       "grid": "Ja · AC CHG im Growatt-Handbuch",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Lieferumfang prüfen",
-      "warning": "Am 20.11.2026 erscheint der Preis zwar im Vergleich, die Händlerseite war aber nicht abrufbar; konkrete Modulzahl, Modell und Bestand sind nicht bestätigt.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Am 20.11.2026 erscheint der Preis zwar im Vergleich, die Händlerseite war aber nicht abrufbar; konkrete Modulzahl, Modell und Bestand sind nicht bestätigt.",
       "specs": {
         "Artikel": "Growatt SPH5000TL3-BH-UP + 4 × ARK 2.5H-A2 + HVC 60050-C2, PV-Set 5.520 Wp, laut Idealo.",
         "Solarmodule": "5.520 Wp laut Idealo; Anzahl, Hersteller und exakte Modulmodelle konnten auf der blockierten Händlerseite nicht geprüft werden.",
@@ -472,22 +479,18 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "Archiviert · heute nicht als aktueller Treffer bestätigt",
-        "product": "Heute wurde der Idealo-Treffer erneut gesucht; die exakte Händlerseite/gewählte 10,24-kWh-Variante ließ sich nicht belastbar verifizieren. Archiviert und kein aktueller Kaufpreis.",
-        "valueTitle": "Kein aktueller AT-Endpreis",
-        "value": "Gespeicherter Vergleichspreis ist kein bestätigter Livepreis. Händler, Variante, Verfügbarkeit und Österreich-Endpreis bleiben offen.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Heute wurde der Idealo-Treffer erneut gesucht; die exakte Händlerseite/gewählte 10,24-kWh-Variante ließ sich nicht belastbar verifizieren. Archiviert und kein aktueller Kaufpreis. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 5 986,96 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Growatt-Handbuch",
+            "label": "Growatt: Original-Handbuch",
             "url": "https://de.growatt.com/upload/file/SPH_4_10KTL3_BH_UP_Handbuch_DE_202412.pdf"
           },
           {
-            "label": "Idealo",
-            "url": "https://www.idealo.at/preisvergleich/Liste/124172761/photovoltaikanlage-5kw.html"
-          },
-          {
-            "label": "Prüfstand 22.11.2026 · genaue Produktseite/Verfügbarkeit nicht erneut belegbar",
+            "label": "Idealo: 5.520-Wp-Konfiguration",
             "url": "https://www.idealo.at/preisvergleich/Liste/124172761/photovoltaikanlage-5kw.html"
           }
         ]
@@ -550,108 +553,102 @@
       "price": 5986.8,
       "shipping": 175,
       "currency": "EUR",
-      "priceLabel": "Österreich-Endpreis inkl. USt. und bestätigtem Speditionsversand",
-      "shippingText": "Österreich-Versand 175,00 € bestätigt; Dachmontage, Kabel und Installation nicht enthalten.",
-      "checked": "2026-11-22",
+      "priceLabel": "Produktpreis inkl. 20 % USt.; bestätigte Österreich-Spedition separat eingerechnet",
+      "shippingText": "175,00 € Speditionsversand nach Österreich bestätigt. Montage, Dachbefestigung, PV-Kabel/Stecker und Elektroinstallation zusätzlich.",
+      "checked": "2026-11-29",
       "pv": 5.58,
       "storage": 10.24,
-      "grid": "Ja · zeitabhängiger Betriebsmodus",
+      "grid": "Nur Sicherheitsladen bei Netzausfall laut Herstellerbrief; geplante Zeit-/Tarif-Netzladung nicht belegt",
       "output": "6.000 W AC · dreiphasig",
       "meter": "Nicht in Set-Stückliste aufgeführt",
       "warning": "5,58 kWp statt exakt 5,00 kWp. Montagesystem, PV-Kabel, Stecker und Elektroarbeiten nicht enthalten; Messung/Energiezähler gesondert klären.",
       "specs": {
-        "Artikel / Bestand": "PV10710764; laut aktuellem österreichischem Produktlisting auf Lager.",
+        "Artikel / Bestand": "PV10710764; heute erneut auf Lager, 5,58 kWp/10,24-kWh-Variante geprüft.",
         "Solarmodule": "12 × Trina Vertex S+ TSM-465NEG9R.28, je 465 Wp, Glas-Glas; zusammen 5.580 Wp",
         "Speicher": "4 × Trina TRBM-2.5K-H mit je 2,56 kWh plus 1 × TRBC-2.5K-H BMS = 10,24 kWh nominal; nutzbare Kapazität prüfen",
         "Zellchemie / Erweiterung": "LiFePO₄; je Turm laut Händler bis 8 Module / 20,48 kWh",
         "Wechselrichter": "Trina Nexeos TRH-6K-T2, dreiphasig, 6 kW AC-Nennleistung",
-        "Netzladung": "Herstellerhandbuch beschreibt freigegebenes Laden aus dem Netz und zeitabhängige Nutzung; Grenzwerte, Firmware und Tarifsteuerung vor Bestellung prüfen",
+        "Netzladung": "Trina-Herstellerbrief beschränkt den AC-Netzladestrom aus Sicherheitsgründen auf Netzausfall. Reguläres geplantes Netzladen für Tarif-/Zeitverschiebung ist nicht belegt; Firmware-/Freigabestatus vor Kauf klären.",
         "PV-Eingang": "Bis 9.000 Wp; 2 MPPT mit 150–950 V Betriebsbereich, bis 20 A je MPPT; max. Eingangsspannung 1.100 V",
         "Messung": "Smart Meter nicht als eigene Position in der Setliste; mit Händler klären, ob Stromwandler oder Messgerät beim Wechselrichter enthalten sind",
         "Notstrom": "Wechselrichter mit dreiphasigem EPS-Ausgang; tatsächliche Hausversorgung und Zusatzteile mit Elektrofachbetrieb klären",
         "Schutz / Maße": "Wechselrichter IP66; 548 × 458 × 224 mm, 27 kg laut Händler",
         "Montage / Kabel": "Unterkonstruktion, Solarkabel, Stecker und Anschlussmaterial laut Händler extra; Installation und Netzanmeldung extra",
-        "Garantie": "2 Jahre gesetzliche Gewährleistung; konkrete Herstellergarantie der Komponenten und Bedingungen prüfen"
+        "Garantie": "2 Jahre gesetzliche Gewährleistung; konkrete Herstellergarantie der Komponenten und Bedingungen prüfen",
+        "Preis / AT-Endpreis": "Preis inkl. österreichischer 20 % USt. plus bestätigte 175 € Spedition. Montage, Unterkonstruktion, Kabel/Stecker und Elektroanschluss sind zusätzlich."
       },
       "sources": [
         {
-          "label": "ACTEC Angebot, Preis und Lieferumfang",
+          "label": "ACTEC · exakte Variante, Preis und Stückliste",
           "url": "https://actec.eu/at/pv10710764-pv-set-5580wp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-6k-6159.html"
         },
         {
-          "label": "Trina: Handbuch Netzladung",
+          "label": "Trina · Herstellerbrief zur Netzladung",
+          "url": "https://densys-pv5.de/SupplyImages/import/Trina-A05634-WER-CONFOR-DEU.pdf"
+        },
+        {
+          "label": "Trina · Nexeos Handbuch",
           "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/08/TRH-5-12K-T2-T3-User-Manual_rev_02_DE_26.07.24.pdf"
         },
         {
-          "label": "Trina: Systemdatenblatt",
-          "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/11/Nexeos-Residential-Energy-Storage-SystemThree-Phase_2024_B_DE_ONLINE-1.pdf"
+          "label": "ACTEC · Österreich-Versand",
+          "url": "https://actec.eu/at/versandkosten"
         }
       ],
       "review": {
-        "type": "good",
-        "productTitle": "Gut geeignet",
-        "product": "Dreiphasig, modularer LFP-Speicher und Netzladung: technisch passend. Smart Meter und Ersatzstrom-Zubehör im konkreten Set klären.",
-        "valueTitle": "AT-Endpreis bestätigt",
-        "value": "6.161,80 € mit bestätigter Österreich-Spedition und 20 % USt. Das größere 7,44-kWp-Trina-Set kostet geliefert 4.253,80 €, also 1.908 € weniger, benötigt aber 4 zusätzliche Module; beide Preise ohne Dachmontage/Kabel.",
-        "checked": "2026-11-22",
+        "type": "mixed",
+        "productTitle": "Netzladung nur als Sicherheitsfunktion bestätigt",
+        "product": "12 × Trina 465 Wp = 5,58 kWp, dazu 10,24 kWh nominal (4 × 2,56-kWh-Batteriemodule mit BMS) und dreiphasiger Nexeos-Hybridwechselrichter. Herstellerbrief belegt nur Sicherheitsladen bei Netzausfall, kein normales Tarif-/Zeit-Netzladen; deshalb technische Eignung eingeschränkt.",
+        "valueTitle": "AT-Endpreis für das Set belegt",
+        "value": "5 986,80 € + 175 € bestätigte Spedition = 6 161,80 € inkl. 20 % USt. Aktionspreis laut Händler bis 30.11.2026. Montagematerial und Installation extra.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Trina-Daten",
-            "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/11/Nexeos-Residential-Energy-Storage-SystemThree-Phase_2024_B_DE_ONLINE-1.pdf"
+            "label": "ACTEC Angebot",
+            "url": "https://actec.eu/at/pv10710764-pv-set-5580wp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-6k-6159.html"
           },
           {
-            "label": "Angebot",
-            "url": "https://actec.eu/at/pv10710764-pv-set-5580wp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-6k-6159.html"
+            "label": "Trina Herstellerbrief",
+            "url": "https://densys-pv5.de/SupplyImages/import/Trina-A05634-WER-CONFOR-DEU.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 12,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "Keine Bitumen-Unterkonstruktion in der ACTEC-Stückliste nachgewiesen; die unten genannten K2-Materialsets sind separat. Montage/Elektrik nicht enthalten.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
-            "title": "K2 SingleRail · 12 Module",
-            "price": "529,93 € inkl. 20 % USt.; Versand nach Österreich im Checkout extra, Betrag offen.",
-            "detail": "Separates K2 SingleRail-SpliceFoot-Materialset für 12 Module, laut Händler für geneigte Bitumendächer; keine Montageleistung. Die Produktseite nennt bei diesem System die Befestigung mit Schrauben/Dichtscheibe. Tragfähigen Untergrund bzw. Sparren, Dachaufbau, Abdichtung, Modulklemmzonen und projektbezogene Schnee-/Windstatik vor Bestellung nachweisen. Bei ungerader Modulzahl String-/MPPT-Aufteilung und reale Reihenanordnung separat planen. Österreich-Versand wird im Checkout berechnet und ist hier nicht bestätigt.",
+            "title": "K2 SingleRail/SpliceFoot · 12 Module",
+            "price": "529,93 € Materialsumme inkl. 20 % USt. (1 × 529,93 €); AT-Versand und Montage extra/offen.",
+            "detail": "Separates K2 SingleRail/SpliceFoot-Materialset für geneigte Bitumendächer; keine Montage. Produktsets sind für Modulbreite 1.134 mm, Geschosshöhe 3 und Windlastzone 4 gerechnet. Tragenden Untergrund/Sparren, Dachaufbau, Abdichtung, Modulklemmzonen sowie örtliche Schnee-/Windstatik fachlich prüfen. Strings/MPPT und Felder projektbezogen auslegen. AT-Versand wird im Checkout berechnet.",
             "links": [
               {
-                "label": "12er-Montageset",
+                "label": "12er Bitumendachset",
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-12-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
             "title": "K2 D-Dome 6.10 · 12 Module",
-            "price": "447,42 € inkl. 20 % USt.; Österreich-Versand, Ballast und Montage extra bzw. offen.",
-            "detail": "K2 D-Dome 6.10 Ost/West, separat bestellbares Materialset für 12 Module; Bitumen-Untergrund im K2-System vorgesehen. Kein Ballast und keine Installationsleistung enthalten. Modulklemmen, Modulabmessungen/Klemmzonen, Orientierung, Dachneigung, Tragfähigkeit und Verträglichkeit der Auflagen müssen projektspezifisch geprüft werden. Endgültige Ballastierung/Verankerung und String-/MPPT-Plan durch Fachbetrieb festlegen; AT-Versandbetrag bleibt im Checkout offen.",
+            "price": "447,42 € inkl. 20 % USt.; AT-Versand, Ballast und Montage extra/offen.",
+            "detail": "Separates K2 D-Dome-Material für Bitumen-Flachdächer. Ballast fehlt. Modulabmessungen/Klemmzonen, Ost-West-Feldaufbau, Bitumen-Auflagenverträglichkeit, Dachneigung, Untergrund, Ballast und Statik vor Ort planen; kein Montage-/Auslegungsplan und keine Installationsleistung. AT-Versand offen.",
             "links": [
               {
-                "label": "12er-Montageset",
+                "label": "D-Dome 12er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-12-module"
               }
             ],
-            "checked": "2026-11-22"
-          },
-          {
-            "kind": "Geneigtes Pappdach",
-            "title": "Aerocompact CompactPITCH XW · 12 Module (4 × 3)",
-            "price": "629,99 € inkl. USt. laut Solarvie-Shop bei Österreich-Auswahl; Preisangabe in der indexierten Seite weicht ab, Checkout bestätigen. Österreich-Versand und Montage offen.",
-            "detail": "Separates Materialset über Solarvie, tatsächliches System Aerocompact CompactPITCH XW, SKU Bitumendach_4x3; Variante 4 Module in 3 Reihen für 12 Module. Die Shopseite nennt Bitumendach-Eignung, beliebige Modulmaße bei Rahmenhöhe 30–46 mm bzw. rahmenlos und Dachneigung bis 60°. Die AT-Auswahl zeigte 629,99 € inkl. USt.; die indexierte Seite enthält eine abweichende Preisangabe, deshalb Endbetrag vor Kauf im Warenkorb bestätigen. Versand nach Österreich und Installationsleistung extra/offen. Tragenden Untergrund, Stockschrauben, Abdichtung, Klemmzonen, statische Auslegung sowie Wind-/Schneelasten und tatsächliche Modulpositionen vom Fachbetrieb prüfen. Nicht im Anlagenpreis enthalten.",
-            "links": [
-              {
-                "label": "Aerocompact Bitumendachset · 12 Module (Solarvie)",
-                "url": "https://www.solarvie.at/products/12-module-bitumendach-unterkonstruktion-5kwp"
-              }
-            ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
       "stale": false,
-      "availabilityUnconfirmed": false
+      "availabilityUnconfirmed": false,
+      "compatibilityUnconfirmed": true,
+      "needsReview": true
     },
     {
       "id": "actec-solplanet-558-1024",
@@ -667,15 +664,15 @@
       "price": 6514.8,
       "shipping": 175,
       "currency": "EUR",
-      "priceLabel": "Österreich-Endpreis inkl. USt. und bestätigtem Speditionsversand",
-      "shippingText": "Österreich-Versand 175,00 € bestätigt; Dachmontage, Kabel und Installation nicht enthalten.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.58,
       "storage": 10.24,
       "grid": "Ja · zeitabhängiger Betriebsmodus",
       "output": "6.000 W AC · dreiphasig",
       "meter": "Nicht in Set-Stückliste aufgeführt",
-      "warning": "Vorbestellung. 5,58 kWp statt exakt 5,00 kWp. Montagesystem, PV-Kabel und Elektroarbeiten sind extra; Smart Meter vor Bestellung klären.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Vorbestellung. 5,58 kWp statt exakt 5,00 kWp. Montagesystem, PV-Kabel und Elektroarbeiten sind extra; Smart Meter vor Bestellung klären.",
       "specs": {
         "Artikel / Verfügbarkeit": "PV10710783; Vorbestellung, Lieferung ab 01.12.2026 laut Händler.",
         "Solarmodule": "12 × JA Solar JAM54D40-465/LR, je 465 Wp Glas-Glas; insgesamt 5.580 Wp",
@@ -706,20 +703,28 @@
         }
       ],
       "review": {
-        "type": "mixed",
-        "productTitle": "Gut geeignet",
-        "product": "Dreiphasiger Solplanet-Hybrid mit 4 × 2,56-kWh-LFP-Modulen (10,24 kWh nominal) und dokumentiertem Netzladen. Smart Meter und EPS-Umschaltung sind im konkreten Set zu klären; Lieferung erst ab 01.12.2026.",
-        "valueTitle": "AT-Endpreis bestätigt · Vorbestellung",
-        "value": "6.689,80 € inklusive 20 % USt. und bestätigter Spedition; 528 € über ACTECs gleich großen Trina-Set (6.161,80 €). Vorbestellung ab 01.12.2026; Montage/Bitumenbefestigung extra.",
-        "checked": "2026-11-22",
+        "type": "open",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Dreiphasiger Solplanet-Hybrid mit 4 × 2,56-kWh-LFP-Modulen (10,24 kWh nominal) und dokumentiertem Netzladen. Smart Meter und EPS-Umschaltung sind im konkreten Set zu klären; Lieferung erst ab 01.12.2026. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 6 514,80 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
             "label": "Kompatibilitätsliste",
             "url": "https://solplanet.net/wp-content/uploads/2024/12/Hybrid-battery-compatibility-list-0126.pdf"
           },
           {
-            "label": "Angebot",
+            "label": "ACTEC Angebot, Preis und Lieferumfang",
             "url": "https://actec.eu/at/pv10710783-pv-set-5580wp-pv-komplettanlage-mit-10-24-kwh-speicher-ja-solar-465w-solplanet-asw-6kh-6178.html"
+          },
+          {
+            "label": "ASW06kH-T2 Handbuch: Grid Charge",
+            "url": "https://www.notice-facile.com/en/manual/1396544/solplanet%2Basw06kh-t2"
+          },
+          {
+            "label": "Solplanet: Datenblatt T2",
+            "url": "https://solplanet.net/wp-content/uploads/2020/11/Global-Brochure-EU-20250207-WEB-1.pdf"
           }
         ]
       },
@@ -769,8 +774,9 @@
         ]
       },
       "preorder": true,
-      "stale": false,
-      "availabilityUnconfirmed": false
+      "stale": true,
+      "availabilityUnconfirmed": true,
+      "needsReview": true
     },
     {
       "id": "solago-anker-5000-10",
@@ -786,15 +792,15 @@
       "price": 4293.6,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Ausgewählte 10,048-kWh-Konfiguration inkl. 20 % USt.; Versand nach Österreich offen. Unterkonstruktion und Montage extra bzw. offen.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5,
       "storage": 10.048,
       "grid": "Ja · bis 2.500 W AC",
       "output": "800 W ab Werk; mehr nur unter Bedingungen",
       "meter": "Anker Smart Meter laut Händler enthalten",
-      "warning": "Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären.",
       "specs": {
         "Auswahl": "10 kWh: 1 × E5000 Pro + 1 × BP5000; Flachdach/Boden; Anschlusskabel auswählen",
         "Solarmodule": "10 × AIKO 500 W Glas-Glas Full Black, insgesamt exakt 5.000 Wp",
@@ -828,27 +834,31 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "PV-Verschaltung nicht bestätigt",
-        "product": "Netzladung bis 2.500 W; ab Werk 800 W Netzausgabe. Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären.",
-        "valueTitle": "Preis der Setvariante, Versand offen",
-        "value": "4.293,60 € inkl. 20 % USt. für 10 × AIKO 500 W und 10,048-kWh-Auswahl, mit 10 Flachdach-/Bodenhaltern; 300 € über Solarhandel24s Set ohne Halterung. Versand offen und zulässige PV-Eingangsverschaltung bleibt ungeklärt.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Netzladung bis 2.500 W; ab Werk 800 W Netzausgabe. Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 4 293,60 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Gewähltes Angebot",
+            "label": "Ausgewählte 10-kWh-Variante",
             "url": "https://solago.at/products/balkonkraftwerk-mit-speicher-anker-solix-solarbank-4-5000-watt-flachdach-boden?variant=57912202527094"
           },
           {
-            "label": "Anker: Eingangsgrenzen und Verschaltung",
+            "label": "Anker: MPPT-Grenzen",
             "url": "https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103?ic=vCqMuakb"
           },
           {
-            "label": "AIKO: Datenblatt Modulstrom",
+            "label": "AIKO-Datenblatt",
             "url": "https://gr-solar.de/wp-content/uploads/2026/06/Datenblatt_Aiko_Neostar_2S_Plus_60_AIKO-A-MAH60Db_500-520W_PV-Modul.pdf"
           },
           {
             "label": "Unabhängiger Test des Grundgeräts",
             "url": "https://www.smartzone.de/anker-solarbank-4-pro-test/"
+          },
+          {
+            "label": "Anker: technische Daten und Netzladung",
+            "url": "https://www.ankersolix.com/de/products/ae103"
           }
         ]
       },
@@ -885,9 +895,9 @@
         ]
       },
       "needsReview": true,
-      "availabilityUnconfirmed": false,
+      "availabilityUnconfirmed": true,
       "compatibilityUnconfirmed": true,
-      "stale": false
+      "stale": true
     },
     {
       "id": "solarhandel-anker4-5000",
@@ -902,15 +912,15 @@
       "price": 3993.6,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. 20 % USt.; ohne Halterung, AT-Versand offen",
-      "shippingText": "Ausgewählte 10,048-kWh-Konfiguration, „ohne Halterung“, inkl. 20 % USt.; Versand nach Österreich offen. Unterkonstruktion und Montage extra bzw. offen.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5,
       "storage": 10.048,
       "grid": "Ja · bis 2.500 W AC",
       "output": "800 W ab Werk; mehr nur unter Bedingungen",
       "meter": "Smart Meter Gen 2 laut Händler enthalten",
-      "warning": "Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären.",
       "specs": {
         "Solarmodule": "10 × AIKO 500 W Glas-Glas Full Black = exakt 5.000 Wp",
         "Speicher": "1 × Anker SOLIX E5000 Pro + 1 × BP5000 auswählen = 10,048 kWh nominal, LiFePO₄",
@@ -941,27 +951,31 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "PV-Verschaltung nicht bestätigt",
-        "product": "Netzladung bis 2.500 W; ab Werk 800 W Netzausgabe. Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären.",
-        "valueTitle": "Preis für Variante ohne Halterung",
-        "value": "3.993,60 € inkl. 20 % USt. für die Auswahl „ohne Halterung“; 300 € unter Solagos 10-kWh-Set mit Flachdach-/Bodenhaltern. Versand und zulässige PV-Eingangsverschaltung offen.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Netzladung bis 2.500 W; ab Werk 800 W Netzausgabe. Verschaltung kritisch: Anker nennt max. 1.250 W und 36 A je MPPT und untersagt Reihenschaltung. Bei 10 × 500 W und 4 MPPT müssten bei direkter Verteilung mindestens 3 Module an einen Eingang: 1.500 Wp; 3 × 13,21 A = 39,63 A nach AIKO-Datenblatt. Eine zulässige vollständige Verschaltung ist nicht belegt. Vor Anschluss schriftlich von Anker/Fachbetrieb klären. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 3 993,60 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Gewähltes Angebot",
+            "label": "Angebot und Varianten",
             "url": "https://solarhandel24.at/products/5000w-solarkraftwerk-aiko-500w-full-black-mit-anker-solix-solarbank-4-pro?variant=56854059778434"
           },
           {
-            "label": "Anker: Eingangsgrenzen und Verschaltung",
+            "label": "Anker: MPPT-Grenzen",
             "url": "https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103?ic=vCqMuakb"
           },
           {
-            "label": "AIKO: Datenblatt Modulstrom",
+            "label": "AIKO-Datenblatt",
             "url": "https://gr-solar.de/wp-content/uploads/2026/06/Datenblatt_Aiko_Neostar_2S_Plus_60_AIKO-A-MAH60Db_500-520W_PV-Modul.pdf"
           },
           {
             "label": "Unabhängiger Test des Grundgeräts",
             "url": "https://www.smartzone.de/anker-solarbank-4-pro-test/"
+          },
+          {
+            "label": "Anker: technische Daten",
+            "url": "https://www.ankersolix.com/de/products/ae103"
           }
         ]
       },
@@ -998,110 +1012,114 @@
         ]
       },
       "needsReview": true,
-      "availabilityUnconfirmed": false,
+      "availabilityUnconfirmed": true,
       "compatibilityUnconfirmed": true,
-      "stale": false
+      "stale": true
     },
     {
       "id": "solarhandel-anker-x1-5335",
       "group": "dach",
       "status": "teilpreis",
       "seller": "Solarhandel24 · Lieferung Österreich",
-      "name": "Anker X1-H5K-T + AIKO 485 W",
-      "subtitle": "11 × 485 Wp = 5,335 kWp · 10 kWh auswählbar",
+      "name": "Anker X1 + AIKO · 5,335 kWp / 10 kWh",
+      "subtitle": "11 × AIKO-A485-GRH48Dw à 485 Wp = 5.335 Wp · Anker X1-H5K-T",
       "url": "https://solarhandel24.at/products/pv-komplettset-5-kwp-aiko-485w-black-frame-anker-x1-h5k-t-speicher?variant=56871912440194",
       "image": "",
       "imageAlt": "",
       "price": 5923.66,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Exakt gewählte 10-kWh-Variante inkl. 20 % USt.; AT-Versand offen",
-      "shippingText": "Shop zeigt die 10-kWh-Auswahl, 5.923,66 € inkl. 20 % USt. und Warenlagerbestand. Versand nach Österreich wird extra im Checkout berechnet; Betrag und Installation offen.",
-      "checked": "2026-11-22",
+      "priceLabel": "Preis der ausgewählten 10-kWh-Variante inkl. 20 % USt.; AT-Versand offen",
+      "shippingText": "5.923,66 € inkl. 20 % USt. für die gewählte 10-kWh-Stufe; 2 % Vorkasse-Skonto separat. Lagernd, Versand 9–14 Werktage; Österreich-Fracht offen.",
+      "checked": "2026-11-29",
       "pv": 5.335,
       "storage": 10,
       "grid": "Ja · Einstellungen prüfen",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Enthaltensein nicht bestätigt",
-      "warning": "11 × AIKO-A485-GRH48Dw à 485 Wp = 5.335 Wp; zwei Anker X1-B5-H-Batteriemodule à 5 kWh ausgewählt. Montage, Smart Meter, Notstromausstattung und Versand offen; Ausrichtung/Stringspannung am 2-MPPT-Hybrid fachlich planen.",
+      "warning": "10-kWh-Speicheroption ausgewählt; die Stückliste weist die Anzahl X1-B5-H-Module nicht eindeutig aus (je 5 kWh pro Modul). Lieferumfang vor Kauf bestätigen. Smart Meter und Bitumenbefestigung nicht belegt; AT-Versand offen.",
       "specs": {
-        "Solarmodule": "11 × AIKO Solar 485 W Glas-Glas AIKO-A485-GRH48Dw Neostar 2P+48 = 5.335 Wp",
-        "Wechselrichter": "Anker X1-H5K-T, dreiphasiger 5-kW-Hybridwechselrichter",
-        "Speicher": "2 × Anker X1-B5-H à 5 kWh = 10 kWh nominal; nutzbare Kapazität offen.",
-        "Netzladung": "X1-H5K-T Anleitung beschreibt Laden aus Stromnetz oder PV; Einstellungen und Tarifautomation prüfen",
-        "Zubehör": "100 m Solarkabel und 6 Stecker-Sets laut Händler; Montageset laut Händler separat",
-        "Steuer / Versand": "10-kWh-Variante, 20 % USt. im Shop gewählt; AT-Versand nach Gewicht im Checkout, genaue Kosten offen.",
-        "Notstrom / Garantie": "Ersatzstromausstattung, Smart Meter und Garantiebedingungen des ausgewählten Sets beim Händler bestätigen",
-        "PV-Eingang": "2 MPPT; Belegung, Stringspannungen und bei unterschiedlichen Ausrichtungen die zulässigen Modulgruppen fachlich prüfen.",
-        "Preis / Bestand": "5.923,66 € für ausgewählte 10-kWh-Stufe inkl. 20 % USt.; laut Shop Warenlagerbestand. AT-Versand und Installation extra/offen."
+        "Variante / Preis / Bestand": "Gewählte X1-10-kWh-Stufe; 5.923,66 € inkl. 20 % USt.; lagernd, 9–14 Werktage. AT-Fracht offen; 2 % Skonto nur bei Vorkasse.",
+        "Solarmodule": "11 × AIKO-A485-GRH48Dw, 485 Wp je Modul = 5.335 Wp.",
+        "Speicher / Batterieanzahl": "Gewählte 10-kWh-Stufe; X1-B5-H-Modul hat 5 kWh. Die genaue Stückzahl in dieser SKU ist nicht ausgewiesen; nutzbare Gesamtenergie schriftlich bestätigen.",
+        "Wechselrichter / AC": "Anker SOLIX X1-H5K-T, 5 kW dreiphasig; 2 MPPT, PV-Eingang bis 10 kW, IP66, Temperaturbereich −25 bis +60 °C laut Herstellerhandbuch.",
+        "Netzladung": "Anker-Anleitung dokumentiert Netzbetrieb/Laden per App. Konkrete AC-Ladeleistung für die gewählte Batterieausführung im Angebot nicht belegt.",
+        "Batterie / Ausbau": "X1-B5-H mit 5 kWh pro Modul; X1-Power-Modul kann mehrere Batterieeinheiten unterstützen. Ausgewählte 10-kWh-Anzahl und Nutzenergie bestätigen.",
+        "Notstrom / Smart Meter": "Hersteller nennt bis zu 5 kW Backup/kurze Umschaltzeit; Smart Meter in der Händlerstückliste nicht ausdrücklich ausgewiesen.",
+        "Montage / Lieferumfang": "Keine Bitumen-Unterkonstruktion oder Montage nachgewiesen; K2-Bitumenmaterial für 11 Module separat. Elektriker/Netzanschluss zusätzlich."
       },
       "sources": [
         {
-          "label": "Angebot und Auswahl",
+          "label": "Solarhandel24 · exakte Variante",
           "url": "https://solarhandel24.at/products/pv-komplettset-5-kwp-aiko-485w-black-frame-anker-x1-h5k-t-speicher?variant=56871912440194"
         },
         {
-          "label": "Anker X1-H5K-T: Benutzerhandbuch",
-          "url": "https://venturama-solar.de/wp-content/uploads/2025/12/Anker-SOLIX-X1-Power-Module_X1-H512K-T_Bedienungsanleitung.pdf"
+          "label": "Anker SOLIX X1 Installationshandbuch",
+          "url": "https://support.ankersolix.com/s/article/Anker-SOLIX-X1-Power-Module-X1-H-5-12-K-T-Installationshandbuch"
+        },
+        {
+          "label": "Anker X1 Batteriemodul-Handbuch",
+          "url": "https://support.ankersolix.com/s/article/Anker-SOLIX-X1-Battery-Module-X1-B5-H-X1-B5-H0-User-Guide"
         }
       ],
       "review": {
         "type": "mixed",
-        "productTitle": "5,335 kWp und Netzladung belegt",
-        "product": "11 × AIKO-A485-GRH48Dw à 485 Wp (5.335 Wp), Anker X1-H5K-T 5-kW-Dreiphasenhybrid und 2 × X1-B5-H mit 10 kWh nominal; Anker dokumentiert Netzladen. Nutzbare Batteriekapazität, Smart Meter, Ersatzstromausstattung und Bitumenmontage sind im konkreten Lieferumfang offen.",
-        "valueTitle": "Preis für gewählte Variante, Versand offen",
-        "value": "5.923,66 € inkl. 20 % USt.; Warenbestand angezeigt. Das sind 115,62 € mehr als Solarhandel24s 10 × AIKO 500 Wp/10-kWh-X1-Set (5.808,04 €) für 335 Wp mehr Modulnennleistung. Versand nach Österreich und Installation bleiben bei beiden offen; kein AT-Endpreis.",
-        "checked": "2026-11-22",
+        "productTitle": "Netzladen belegt, Akkuanzahl offen",
+        "product": "11 × AIKO 485 Wp und der X1-H5K-T sind konkret benannt; 10-kWh-Option ist gewählt und Netzladen wird durch Anker-Anleitung gestützt. Die Zahl der gelieferten 5-kWh-Batteriemodule, Nutzenergie und Smart Meter sind in der Setliste nicht eindeutig.",
+        "valueTitle": "Preis belegt, AT-Endpreis offen",
+        "value": "5.923,66 € inkl. 20 % USt.; optional 2 % Vorkasse-Skonto. Österreich-Fracht nicht bestätigt; Bitumenmaterial und Installation extra.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Gewählte 11 × 485-Wp-/10-kWh-Variante",
+            "label": "Exakte Anker-Variante",
             "url": "https://solarhandel24.at/products/pv-komplettset-5-kwp-aiko-485w-black-frame-anker-x1-h5k-t-speicher?variant=56871912440194"
           },
           {
-            "label": "Anker X1-H5K-T Bedienungsanleitung",
-            "url": "https://venturama-solar.de/wp-content/uploads/2025/12/Anker-SOLIX-X1-Power-Module_X1-H512K-T_Bedienungsanleitung.pdf"
+            "label": "Anker X1 Installationshandbuch",
+            "url": "https://support.ankersolix.com/s/article/Anker-SOLIX-X1-Power-Module-X1-H-5-12-K-T-Installationshandbuch"
           }
         ]
       },
       "roof": {
         "moduleCount": 11,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "Keine Bitumen-Unterkonstruktion im ursprünglichen Angebot nachgewiesen; Optionen sind separate Materialsets ohne Montage.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
-            "title": "K2 SingleRail · 11 Module",
-            "price": "481,09 € inkl. 20 % USt.; Versand nach Österreich im Checkout extra, Betrag offen.",
-            "detail": "Separates K2 SingleRail-SpliceFoot-Materialset für 11 Module, laut Händler für geneigte Bitumendächer; keine Montageleistung. Die Produktseite nennt bei diesem System die Befestigung mit Schrauben/Dichtscheibe. Tragfähigen Untergrund bzw. Sparren, Dachaufbau, Abdichtung, Modulklemmzonen und projektbezogene Schnee-/Windstatik vor Bestellung nachweisen. Bei ungerader Modulzahl String-/MPPT-Aufteilung und reale Reihenanordnung separat planen. Österreich-Versand wird im Checkout berechnet und ist hier nicht bestätigt.",
+            "title": "K2 SingleRail/SpliceFoot · 11 Module",
+            "price": "481,09 € inkl. 20 % USt.; AT-Versand Checkout offen; Montage extra.",
+            "detail": "Separates K2-Materialset für geneigte Bitumendächer. Tragenden Untergrund/Sparren, Dachaufbau, Abdichtung, Modulmaße/Klemmzonen und lokale Statik prüfen; 11 Module erfordern reale Feld- und String-/MPPT-Planung. Keine Montageleistung; Österreich-Versand im Checkout offen.",
             "links": [
               {
-                "label": "11er-Montageset",
+                "label": "K2 Bitumendachset für 11 Module",
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-11-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
             "title": "K2 D-Dome 8 + S-Dome 3 · Planungsvariante",
-            "price": "236,74 € inkl. 20 % USt.; Österreich-Versand, Ballast und Montage extra bzw. offen.",
-            "detail": "D-Dome 6.10 für 8 Module Ost/West plus S-Dome für 3 einseitig ausgerichtete Module: 319,45 € + 236,74 €. K2 nennt Bitumen als geeigneten Untergrund. Gruppen, Modul-Klemmung, Modulspannung, MPPT und Orientierung fachlich planen; keine fertig freigegebene Kombination. Die beiliegenden S-Dome-Windleitbleche passen laut Händler für Modullängen 1.448–1.799 mm; längere prüfen. Ballast und Versand extra; Dachneigung, Tragfähigkeit und Verträglichkeit der Auflagen prüfen. Die drei Einzelpreise wurden am 21.11.2026 auf den aktuellen Solarhandel24-Produktseiten geprüft. Die Summe ist nur der Materialpreis zweier Sets; Österreich-Versand, Ballast und Montage sind nicht enthalten bzw. offen. Ballast, Versand und Montage nicht enthalten. Separates Materialset, keine Installationsleistung; Österreich-Versand separat und mangels bestätigtem Warenkorbpreis offen.",
+            "price": "556,19 € Materialsumme inkl. 20 % USt. (D-Dome 8: 319,45 € Black-Friday-Preis + S-Dome 3: 236,74 €); Versand, Ballast, Montage extra/offen.",
+            "detail": "8er-D-Dome Ost/West plus 3er-S-Dome ergibt nur eine Planungsvariante für 11 Module, keinen bestätigten gemeinsamen Feldplan. D-Dome-8-Aktionspreis kann ablaufen. Modulmaße/Klemmzonen, Orientierung, Strings/MPPT, Ballast, Dachaufbau und Bitumen-Auflagenverträglichkeit fachlich prüfen.",
             "links": [
               {
-                "label": "8er-D-Dome",
+                "label": "D-Dome 8er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-8-module"
               },
               {
-                "label": "3er-S-Dome",
+                "label": "S-Dome 3er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-s-dome-montageset-fur-3-module"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
       "needsReview": true,
       "availabilityUnconfirmed": false,
-      "stale": false
+      "stale": false,
+      "compatibilityUnconfirmed": false
     },
     {
       "id": "pvmarkt-huawei-564",
@@ -1116,23 +1134,24 @@
       "price": 7006.8,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Angebot inkl. 20 % USt.; als auf Lager angezeigt, Versand nach Österreich offen. Unterkonstruktion und Montage extra bzw. offen.",
-      "checked": "2026-11-22",
+      "priceLabel": "Preis der gewählten Variante inkl. 20 % USt.; Österreich-Versand offen",
+      "shippingText": "7.006,80 € inkl. 20 % USt.; heute als lagernd geprüft. Österreich-Spedition/Versand im Checkout nicht bestätigt. Unterkonstruktion, Kabel, Montage und Elektroanschluss extra bzw. offen.",
+      "checked": "2026-11-29",
       "pv": 5.64,
       "storage": 10,
       "grid": "Ja · Freischaltung/Parametrierung",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Huawei DTSU666-H enthalten",
-      "warning": "Aktuelle Händlerstückliste nennt 12 × 470 Wp, ein Produktbild 450 Wp. Exakte Module und den Lieferumfang vor Bestellung schriftlich bestätigen; auch 12 × 450 Wp wären 5.400 Wp.",
+      "warning": "Preis und Lagerstatus heute erneut geprüft; Österreich-Fracht offen. Stückliste nennt 12 × Trina 470 Wp, Produktbild nennt 450 Wp. Exakte LUNA-Generation/nutzbare Energie und enthaltene Komponenten schriftlich bestätigen.",
       "specs": {
-        "Solarmodule": "12 × Trina Solar Vertex S+ TSM-NEG9R.28 470 Wp = 5.640 Wp laut aktueller Stückliste. Produktabbildung nennt 450 Wp; tatsächliche Ausführung bestätigen.",
+        "Solarmodule": "12 × Trina Vertex S+ laut Händlerstückliste mit je 470 Wp = 5.640 Wp; Produktbild nennt 450 Wp (damit 5.400 Wp). Exakte Modulversion/Abmessungen/Klemmzonen schriftlich bestätigen.",
         "Wechselrichter": "Huawei SUN2000-5KTL-M1 HC Hybrid, 5 kW, dreiphasig",
         "Speicher": "Huawei LUNA2000 10 kWh; genaue Modulgeneration und nutzbare Kapazität im Angebot bestätigen",
         "Netzladung": "SUN2000-M1 Handbuch beschreibt die Funktion; Aktivierung und lokale Anforderungen durch Elektrofachbetrieb prüfen",
         "Messung": "Huawei Smart Power Sensor DTSU666-H laut Lieferliste",
         "Montage / weitere Teile": "Unterkonstruktion, Montagedienstleistung und weitere Elektrokomponenten in der Liste nicht eindeutig genannt; vor Bestellung klären",
-        "Grenze": "Mindestens 5 kWp bei beiden Angaben (12 × 450/470 Wp); exakte Variante bestätigen."
+        "Grenze": "Mindestens 5 kWp bei beiden Angaben (12 × 450/470 Wp); exakte Variante bestätigen.",
+        "Preis / Bestand": "7.006,80 € inkl. 20 % USt.; live am 29.11.2026 als auf Lager geprüft. Versand nach Österreich für diese Variante offen."
       },
       "sources": [
         {
@@ -1146,25 +1165,25 @@
       ],
       "review": {
         "type": "mixed",
-        "productTitle": "Hybridset mit Smart Sensor, Bilder widersprechen Text",
-        "product": "12 Trina-Module laut Stückliste (selbst bei 450 Wp aus dem Bild wären es 5.400 Wp), Huawei SUN2000-M1 HC 5-kW-Hybrid, LUNA2000 10-kWh-Variante und Smart Power Sensor DTSU666-H. Speicher-Generation/Nutzenergie sowie exakte Modulvariante bestätigen; Huawei-Unterlagen belegen Netzladen.",
-        "valueTitle": "Gerätepreis, Versand offen",
-        "value": "7.006,80 € inkl. 20 % USt.; 540 € unter dem Fronius/BYD-Paket desselben Shops, aber Modultypen/Backup unterscheiden sich und bei beiden ist Österreich-Versand offen.",
-        "checked": "2026-11-22",
+        "productTitle": "Netzladung und Smart Power Sensor belegt; Variantenbilder uneinheitlich",
+        "product": "12 Trina-Module laut Stückliste mit 5.640 Wp (Produktbild 450 Wp ergibt 5.400 Wp), Huawei SUN2000-M1 HC 5-kW-Hybrid, LUNA2000-10-kWh-Ausführung und DTSU666-H-Sensor. Huawei-Unterlagen beschreiben Netzladung. Speicher-Generation/Nutzenergie und exakte Modulversion bestätigen; Netzladeleistung, Notstromumfang und Zubehör offen.",
+        "valueTitle": "Niedrigerer Gerätepreis; Versand offen",
+        "value": "7.006,80 € inkl. 20 % USt.; 540 € unter dem Fronius/BYD-Angebot desselben Händlers. Das ist wegen anderer Komponenten und offener Versandkosten kein direkter Endpreisvergleich.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Huawei-Datenblatt",
-            "url": "https://solar.huawei.com/download?p=%2F-%2Fmedia%2FSolar%2Fdatasheet%2FSUN2000-3_4_5_6_8_10KTL-M1_High_Current_Version.pdf"
+            "label": "PVmarkt · Angebot und Stückliste",
+            "url": "https://pvmarkt.shop/produkt/komplettpaket-5kwp-mit-10kwh-speicher-huawei-2/"
           },
           {
-            "label": "Angebot",
-            "url": "https://pvmarkt.shop/produkt/komplettpaket-5kwp-mit-10kwh-speicher-huawei-2/"
+            "label": "Huawei · SUN2000 M1 Datenblatt",
+            "url": "https://solar.huawei.com/download?p=%2F-%2Fmedia%2FSolar%2Fdatasheet%2FSUN2000-3_4_5_6_8_10KTL-M1_High_Current_Version.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 12,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "In der geprüften Händler-Stückliste ist keine Bitumen-Unterkonstruktion enthalten. Die folgenden K2-Materialsets sind separat; Montage, Ballast (Flachdach) und Dachplanung sind nicht eingerechnet.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
@@ -1177,7 +1196,7 @@
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-12-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
@@ -1190,20 +1209,7 @@
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-12-module"
               }
             ],
-            "checked": "2026-11-22"
-          },
-          {
-            "kind": "Geneigtes Pappdach",
-            "title": "Aerocompact CompactPITCH XW · 12 Module (4 × 3)",
-            "price": "629,99 € inkl. USt. laut Solarvie-Shop bei Österreich-Auswahl; Preisangabe in der indexierten Seite weicht ab, Checkout bestätigen. Österreich-Versand und Montage offen.",
-            "detail": "Separates Materialset über Solarvie, tatsächliches System Aerocompact CompactPITCH XW, SKU Bitumendach_4x3; Variante 4 Module in 3 Reihen für 12 Module. Die Shopseite nennt Bitumendach-Eignung, beliebige Modulmaße bei Rahmenhöhe 30–46 mm bzw. rahmenlos und Dachneigung bis 60°. Die AT-Auswahl zeigte 629,99 € inkl. USt.; die indexierte Seite enthält eine abweichende Preisangabe, deshalb Endbetrag vor Kauf im Warenkorb bestätigen. Versand nach Österreich und Installationsleistung extra/offen. Tragenden Untergrund, Stockschrauben, Abdichtung, Klemmzonen, statische Auslegung sowie Wind-/Schneelasten und tatsächliche Modulpositionen vom Fachbetrieb prüfen. Nicht im Anlagenpreis enthalten.",
-            "links": [
-              {
-                "label": "Aerocompact Bitumendachset · 12 Module (Solarvie)",
-                "url": "https://www.solarvie.at/products/12-module-bitumendach-unterkonstruktion-5kwp"
-              }
-            ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
@@ -1224,15 +1230,15 @@
       "price": 5988,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Angezeigter Preis inkl. MwSt.; AT-Steuerbehandlung und Versand offen",
-      "shippingText": "Exakte 10,36-kWh-Auswahl kostet 5.988 € laut Produktseite; niedriger Bestand, Lieferung ab 24.11.2026. Die Versandtabelle weist Österreich-Tarife aus, aber das Versandgewicht/die konkrete Tarifklasse und der AT-Endpreis sind nicht bestätigt. Montage/Elektroinstallation extra.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.98,
       "storage": 10.36,
       "grid": "Ja · zeitgesteuert; Leistung prüfen",
       "output": "6.000 W AC · dreiphasig",
       "meter": "FoxESS Smart Meter laut Händler enthalten",
-      "warning": "13 × 460 Wp = 5.980 Wp. Die gewählte FoxESS-Speicherstufe ist mit 10,36 kWh angegeben; im Lieferumfang steht 1 × EK12 Plus mit 11,52 kWh Nennenergie. Enthalten sind Edelstahl-Ziegeldachhaken, keine Bitumenbefestigung; Austausch/Gutschrift nicht zugesagt. Österreich-Steuerbehandlung und Versand/Endpreis offen.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. 13 × 460 Wp = 5.980 Wp. Die gewählte FoxESS-Speicherstufe ist mit 10,36 kWh angegeben; im Lieferumfang steht 1 × EK12 Plus mit 11,52 kWh Nennenergie. Enthalten sind Edelstahl-Ziegeldachhaken, keine Bitumenbefestigung; Austausch/Gutschrift nicht zugesagt. Österreich-Steuerbehandlung und Versand/Endpreis offen.",
       "specs": {
         "Konfiguration / Verfügbarkeit": "PVST5355.6.5.SDM; Variante mit 10,36 kWh ausgewählt; laut Produktseite nur noch wenige verfügbar, Lieferung ab 24.11.2026.",
         "Solarmodule": "13 × Sunpro SPDG460-N96R12, 460 Wp je Modul = 5.980 Wp; Glas-Glas, bifazial, 1.762 × 1.134 × 30 mm, 23,8 kg laut Händler.",
@@ -1263,24 +1269,28 @@
         }
       ],
       "review": {
-        "type": "mixed",
-        "productTitle": "Netzladen belegt, Ziegeldach-Material enthalten",
-        "product": "13 × Sunpro SPDG460-N96R12 mit zusammen 5.980 Wp, FoxESS H3-6.0-M (6 kW, dreiphasig), Smart Meter und EPS. Die Variante ist mit 10,36 kWh ausgewählt, die Stückliste nennt 1 × EK12 Plus mit 11,52 kWh nominal; Netto-/Nutzkapazität schriftlich klären. FoxESS dokumentiert Netzladen. Im Preis steckt Ziegeldachmaterial, keine Bitumenbefestigung; Austausch/Gutschrift nicht zugesagt.",
-        "valueTitle": "Preis und Bestand belegt, AT-Endpreis offen",
-        "value": "5.988 € inklusive der auf der Produktseite angegebenen MwSt.; niedriger Bestand und Lieferung ab 24.11.2026. AT-Steuerbehandlung und Versandklasse offen; die Bitumen-Planungsvariante für 13 Module kostet 617,92 € Material plus Versand.",
-        "checked": "2026-11-22",
+        "type": "open",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: 13 × Sunpro SPDG460-N96R12 mit zusammen 5.980 Wp, FoxESS H3-6.0-M (6 kW, dreiphasig), Smart Meter und EPS. Die Variante ist mit 10,36 kWh ausgewählt, die Stückliste nennt 1 × EK12 Plus mit 11,52 kWh nominal; Netto-/Nutzkapazität schriftlich klären. FoxESS dokumentiert Netzladen. Im Preis steckt Ziegeldachmaterial, keine Bitumenbefestigung; Austausch/Gutschrift nicht zugesagt. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 5 988,00 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Exakte FoxESS-Variante und Stückliste",
+            "label": "Tepto: Angebot und Lieferliste",
             "url": "https://www.tepto.at/6kWp-FoxEss-PV-Anlage-13x-460Wp-Glas-Glas-Fullblack-Schraegdachmontage-10-kWh-Speicher-inkl.-Smart-Meter"
           },
           {
-            "label": "FoxESS H3-Handbuch · Netzladung",
+            "label": "FoxESS: H3-M Handbuch, Netzladung",
             "url": "https://nltest.fox-ess.com/Public/Uploads/uploadfile/files/20251231/ENH3SmartP3SManualV1.3.pdf"
           },
           {
-            "label": "Tepto Österreich · Versandtarife",
+            "label": "Tepto: Versandbedingungen",
             "url": "https://www.tepto.at/Versand/"
+          },
+          {
+            "label": "FoxESS EK12 Datenblatt",
+            "url": "https://www.tepto.at/docs/366870-FOXESS-EK-12-DE-Datenblatt.pdf"
           }
         ]
       },
@@ -1325,8 +1335,9 @@
         ]
       },
       "preorder": false,
-      "stale": false,
-      "availabilityUnconfirmed": false
+      "stale": true,
+      "availabilityUnconfirmed": true,
+      "needsReview": true
     },
     {
       "id": "tepto-foxess-506-1152",
@@ -1342,15 +1353,15 @@
       "price": 5398.8,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Archivierter Preis – heute nicht für die exakte Variante verifiziert",
-      "shippingText": "Nicht als aktuelles kaufbares Angebot verwenden. Exact 5.06-kWp/11.52-kWh variant and current availability not confirmed today; separate from the live 5.98-kWp listing.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.06,
       "storage": 11.52,
       "grid": "Ja · zeitgesteuert; Leistung prüfen",
       "output": "5.000 W AC · dreiphasig",
       "meter": "FoxESS Smart Meter laut Händler enthalten",
-      "warning": "Am 20.11.2026: 11,52-kWh-Variante laut Shop derzeit nicht verfügbar. Dachbefestigung laut separater Stückliste nicht enthalten.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Am 20.11.2026: 11,52-kWh-Variante laut Shop derzeit nicht verfügbar. Dachbefestigung laut separater Stückliste nicht enthalten.",
       "specs": {
         "Konfiguration / Status": "Artikel PVST5400.5.10; die 11,52-kWh-Auswahl ist laut Händler derzeit nicht verfügbar.",
         "Solarmodule": "11 × Trina Vertex S+ TSM-NEG9R.25, 460 Wp = 5.060 Wp, Glas-Glas Fullblack",
@@ -1380,23 +1391,23 @@
       "needsReview": true,
       "review": {
         "type": "open",
-        "productTitle": "Archiviert · heute nicht als aktueller Treffer bestätigt",
-        "product": "Heute erneut direkt geprüft: Die genaue 5,06-kWp-/11,52-kWh-Variante ist beim Händler als derzeit nicht verfügbar („Bald wieder da“) ausgewiesen. Archiviert; nicht als aktuelles Angebot gezählt.",
-        "valueTitle": "Kein aktueller AT-Endpreis",
-        "value": "Kein aktuelles Angebot. 5.398,80 € ist nur der ältere gespeicherte Preis; Verfügbarkeit heute nicht gegeben.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Heute erneut direkt geprüft: Die genaue 5,06-kWp-/11,52-kWh-Variante ist beim Händler als derzeit nicht verfügbar („Bald wieder da“) ausgewiesen. Archiviert; nicht als aktuelles Angebot gezählt. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 5 398,80 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "FoxESS-Handbuch",
+            "label": "FoxESS H3 Smart: Handbuch",
             "url": "https://de.fox-ess.com/Public/Uploads/uploadfile/files/20260228/DEH3SmartUserBenutzerhandbuchV1.0.120250212.pdf"
           },
           {
-            "label": "Tepto-Angebot",
+            "label": "Tepto: Angebot, Preis und Verfügbarkeit",
             "url": "https://www.tepto.at/5-kWp-FoxEss-PV-Anlage-11x-460Wp-Fullblack-11-52Wh-Speicher-Notstromfaehig-Speicher-erweiterbar"
           },
           {
-            "label": "Prüfstand 22.11.2026 · genaue Produktseite/Verfügbarkeit nicht erneut belegbar",
-            "url": "https://www.tepto.at/5-kWp-FoxEss-PV-Anlage-11x-460Wp-Fullblack-11-52Wh-Speicher-Notstromfaehig-Speicher-erweiterbar"
+            "label": "FoxESS EK12 Datenblatt",
+            "url": "https://www.tepto.at/docs/366870-FOXESS-EK-12-DE-Datenblatt.pdf"
           }
         ]
       },
@@ -1454,95 +1465,102 @@
       "price": 4078.8,
       "shipping": 175,
       "currency": "EUR",
-      "priceLabel": "Österreich-Endpreis inkl. USt. und bestätigtem Speditionsversand",
-      "shippingText": "Österreich-Versand 175,00 € bestätigt; Dachmontage, Kabel und Installation nicht enthalten.",
-      "checked": "2026-11-22",
+      "priceLabel": "Produktpreis inkl. 20 % USt.; bestätigte Österreich-Spedition separat eingerechnet",
+      "shippingText": "175,00 € Speditionsversand nach Österreich bestätigt. Montage, Dachbefestigung, PV-Kabel/Stecker und Elektroinstallation zusätzlich.",
+      "checked": "2026-11-29",
       "pv": 7.44,
       "storage": 10.24,
-      "grid": "Ja · zeitabhängiger Betriebsmodus",
+      "grid": "Nur Sicherheitsladen bei Netzausfall laut Herstellerbrief; geplante Zeit-/Tarif-Netzladung nicht belegt",
       "output": "6.000 W AC · dreiphasig",
       "meter": "Nicht in Set-Stückliste aufgeführt",
       "warning": "Deutlich größer als die gewünschten etwa 5 kWp: 16 Module brauchen ca. 32 m² reine Modulfläche. Unterkonstruktion, Kabel und Installation sind extra; Eignung mit Netzbetreiber und Elektrofachbetrieb prüfen.",
       "specs": {
-        "Artikel / Bestand": "PV10710766; laut ACTEC auf Lager",
+        "Artikel / Bestand": "PV-Code PV10710766; heute erneut auf Lager, 10,24-kWh-Variante geprüft.",
         "Solarmodule": "16 × Trina Vertex S+ TSM-465NEG9R.28, 465 Wp, Glas-Glas; 7,44 kWp, ca. 32 m² reine Modulfläche",
         "Speicher": "4 × Trina TRBM-2.5K-H mit je 2,56 kWh plus 1 × TRBC-2.5K-H BMS = 10,24 kWh nominal; nutzbare Kapazität prüfen",
         "Zellchemie / Erweiterung": "LiFePO₄; je Turm laut Händler bis 8 Module / 20,48 kWh",
         "Wechselrichter": "Trina Nexeos TRH-6K-T2, dreiphasig, 6 kW AC-Nennleistung",
-        "Netzladung": "Herstellerhandbuch beschreibt freigegebenes Laden aus dem Netz und zeitabhängige Nutzung; Grenzwerte, Firmware und Tarifsteuerung vor Bestellung prüfen",
+        "Netzladung": "Trina-Herstellerbrief beschränkt den AC-Netzladestrom aus Sicherheitsgründen auf Netzausfall. Reguläres geplantes Netzladen für Tarif-/Zeitverschiebung ist nicht belegt; Firmware-/Freigabestatus vor Kauf klären.",
         "PV-Eingang": "2 MPPT; 150–950 V; max. 9.000 Wp laut Anbieter",
         "Messung": "Smart Meter nicht als eigene Position in der Setliste; mit Händler klären, ob Stromwandler oder Messgerät beim Wechselrichter enthalten sind",
         "Notstrom": "Wechselrichter mit dreiphasigem EPS-Ausgang; tatsächliche Hausversorgung und Zusatzteile mit Elektrofachbetrieb klären",
         "Schutz / Maße": "Wechselrichter IP66; 548 × 458 × 224 mm, 27 kg laut Händler",
         "Montage / Kabel": "Unterkonstruktion, Solarkabel und Installation extra; Ziegeldach-K2 optional 959,88 €, Trapez optional 359,88 €; zusätzliche Kabel/Stecker und Elektriker kommen hinzu.",
-        "Garantie": "2 Jahre gesetzliche Gewährleistung; konkrete Herstellergarantie der Komponenten und Bedingungen prüfen"
+        "Garantie": "2 Jahre gesetzliche Gewährleistung; konkrete Herstellergarantie der Komponenten und Bedingungen prüfen",
+        "Preis / AT-Endpreis": "Preis inkl. österreichischer 20 % USt. plus bestätigte 175 € Spedition. Montage, Unterkonstruktion, Kabel/Stecker und Elektroanschluss sind zusätzlich."
       },
       "sources": [
         {
-          "label": "ACTEC Angebot, Preis und Lieferumfang",
+          "label": "ACTEC · exakte Variante, Preis und Stückliste",
           "url": "https://actec.eu/at/pv10710766-pv-set-7440wp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-6k-6161.html"
         },
         {
-          "label": "Trina: Handbuch Netzladung",
+          "label": "Trina · Herstellerbrief zur Netzladung",
+          "url": "https://densys-pv5.de/SupplyImages/import/Trina-A05634-WER-CONFOR-DEU.pdf"
+        },
+        {
+          "label": "Trina · Nexeos Handbuch",
           "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/08/TRH-5-12K-T2-T3-User-Manual_rev_02_DE_26.07.24.pdf"
         },
         {
-          "label": "Trina: Systemdatenblatt",
-          "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/11/Nexeos-Residential-Energy-Storage-SystemThree-Phase_2024_B_DE_ONLINE-1.pdf"
+          "label": "ACTEC · Österreich-Versand",
+          "url": "https://actec.eu/at/versandkosten"
         }
       ],
       "review": {
         "type": "mixed",
-        "productTitle": "Gut, aber deutlich größer",
-        "product": "Modulares Trina-Hybridsystem mit Netzladung und 10,24 kWh Speicher; 7,44 kWp brauchen deutlich mehr Fläche als gewünscht.",
-        "valueTitle": "Günstigste größere Alternative",
-        "value": "4.253,80 € inkl. 20 % USt. und bestätigter Österreich-Spedition für 7,44 kWp/10,24 kWh; 1.908 € unter ACTECs 5,58-kWp-Set, obwohl vier Module mehr enthalten sind. Dachmontage/Kabel extra; nur im Größere-Anlagen-Filter.",
-        "checked": "2026-11-22",
+        "productTitle": "Netzladung nur als Sicherheitsfunktion bestätigt",
+        "product": "16 × Trina 465 Wp = 7,44 kWp, dazu 10,24 kWh nominal (4 × 2,56-kWh-Batteriemodule mit BMS) und dreiphasiger Nexeos-Hybridwechselrichter. Herstellerbrief belegt nur Sicherheitsladen bei Netzausfall, kein normales Tarif-/Zeit-Netzladen; deshalb technische Eignung eingeschränkt.",
+        "valueTitle": "AT-Endpreis für das Set belegt",
+        "value": "4 078,80 € + 175 € bestätigte Spedition = 4 253,80 € inkl. 20 % USt. Größer als Wunsch; separater Größenfilter. Aktionspreis laut Händler bis 30.11.2026. Montagematerial und Installation extra.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Trina-Daten",
-            "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/11/Nexeos-Residential-Energy-Storage-SystemThree-Phase_2024_B_DE_ONLINE-1.pdf"
+            "label": "ACTEC Angebot",
+            "url": "https://actec.eu/at/pv10710766-pv-set-7440wp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-6k-6161.html"
           },
           {
-            "label": "Angebot",
-            "url": "https://actec.eu/at/pv10710766-pv-set-7440wp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-6k-6161.html"
+            "label": "Trina Herstellerbrief",
+            "url": "https://densys-pv5.de/SupplyImages/import/Trina-A05634-WER-CONFOR-DEU.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 16,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "Keine Bitumen-Unterkonstruktion in der ACTEC-Stückliste nachgewiesen; die unten genannten K2-Materialsets sind separat. Montage/Elektrik nicht enthalten.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
-            "title": "K2 SingleRail · 2 × 8 Module",
-            "price": "356,69 € inkl. 20 % USt.; Versand nach Österreich im Checkout extra, Betrag offen.",
-            "detail": "Separates K2 SingleRail-SpliceFoot-Materialset für 8 Module, laut Händler für geneigte Bitumendächer; keine Montageleistung. Die Produktseite nennt bei diesem System die Befestigung mit Schrauben/Dichtscheibe. Tragfähigen Untergrund bzw. Sparren, Dachaufbau, Abdichtung, Modulklemmzonen und projektbezogene Schnee-/Windstatik vor Bestellung nachweisen. Bei ungerader Modulzahl String-/MPPT-Aufteilung und reale Reihenanordnung separat planen. Österreich-Versand wird im Checkout berechnet und ist hier nicht bestätigt.",
+            "title": "K2 SingleRail/SpliceFoot · 2 × 8 Module",
+            "price": "713,38 € Materialsumme inkl. 20 % USt. (2 × 356,69 €); AT-Versand und Montage extra/offen.",
+            "detail": "Separates K2 SingleRail/SpliceFoot-Materialset für geneigte Bitumendächer; keine Montage. Produktsets sind für Modulbreite 1.134 mm, Geschosshöhe 3 und Windlastzone 4 gerechnet. Tragenden Untergrund/Sparren, Dachaufbau, Abdichtung, Modulklemmzonen sowie örtliche Schnee-/Windstatik fachlich prüfen. Strings/MPPT und Felder projektbezogen auslegen. AT-Versand wird im Checkout berechnet.",
             "links": [
               {
-                "label": "8er-Montageset · 2×",
+                "label": "8er Bitumendachset · 2×",
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-8-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
             "title": "K2 D-Dome · 2 × 8 Module",
-            "price": "319,45 € inkl. 20 % USt.; Österreich-Versand, Ballast und Montage extra bzw. offen.",
-            "detail": "D-Dome 6.10 Ost/West; K2 nennt Bitumen als geeigneten Untergrund. Kein Ballast im Lieferumfang. Dachneigung, Tragfähigkeit, Verträglichkeit der Auflagen sowie Modulformat und Klemmzonen standortspezifisch prüfen. Zwei 8er-Sets à 319,45 €; Aufteilung, Preisvariante und Auslegung bestätigen. Separates Materialset, keine Installationsleistung; Österreich-Versand separat und mangels bestätigtem Warenkorbpreis offen.",
+            "price": "638,90 € Materialsumme inkl. 20 % USt. (2 × 319,45 € Black-Friday-Aktionspreis); AT-Versand, Ballast und Montage extra/offen.",
+            "detail": "Separates K2 D-Dome-Material für Bitumen-Flachdächer. Ballast fehlt. Modulabmessungen/Klemmzonen, Ost-West-Feldaufbau, Bitumen-Auflagenverträglichkeit, Dachneigung, Untergrund, Ballast und Statik vor Ort planen; kein Montage-/Auslegungsplan und keine Installationsleistung. AT-Versand offen.",
             "links": [
               {
-                "label": "8er-D-Dome · 2×",
+                "label": "D-Dome 8er-Set · 2×",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-8-module"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
       "stale": false,
-      "availabilityUnconfirmed": false
+      "availabilityUnconfirmed": false,
+      "compatibilityUnconfirmed": true,
+      "needsReview": true
     },
     {
       "id": "actec-trina-1023-1024-large",
@@ -1558,99 +1576,106 @@
       "price": 4798.8,
       "shipping": 175,
       "currency": "EUR",
-      "priceLabel": "Österreich-Endpreis inkl. USt. und bestätigtem Speditionsversand",
-      "shippingText": "Österreich-Versand 175,00 € bestätigt; Dachmontage, Kabel und Installation nicht enthalten.",
-      "checked": "2026-11-22",
+      "priceLabel": "Produktpreis inkl. 20 % USt.; bestätigte Österreich-Spedition separat eingerechnet",
+      "shippingText": "175,00 € Speditionsversand nach Österreich bestätigt. Montage, Dachbefestigung, PV-Kabel/Stecker und Elektroinstallation zusätzlich.",
+      "checked": "2026-11-29",
       "pv": 10.23,
       "storage": 10.24,
-      "grid": "Ja · zeitabhängiger Betriebsmodus",
+      "grid": "Nur Sicherheitsladen bei Netzausfall laut Herstellerbrief; geplante Zeit-/Tarif-Netzladung nicht belegt",
       "output": "8.000 W AC · dreiphasig",
       "meter": "Nicht in Set-Stückliste aufgeführt",
       "warning": "Deutlich größer als die gewünschten etwa 5 kWp: 22 Module brauchen ca. 44 m² reine Modulfläche. Unterkonstruktion, Kabel und Installation sind extra; Eignung mit Netzbetreiber und Elektrofachbetrieb prüfen.",
       "specs": {
-        "Artikel / Bestand": "PV10710868; laut ACTEC auf Lager",
+        "Artikel / Bestand": "PV-Code PV10710868; heute erneut auf Lager, 10,24-kWh-Variante geprüft.",
         "Solarmodule": "22 × Trina Vertex S+ TSM-465NEG9R.28, 465 Wp, Glas-Glas; 10,23 kWp, ca. 44 m² reine Modulfläche",
         "Speicher": "4 × Trina TRBM-2.5K-H mit je 2,56 kWh plus 1 × TRBC-2.5K-H BMS = 10,24 kWh nominal; nutzbare Kapazität prüfen",
         "Zellchemie / Erweiterung": "LiFePO₄; je Turm laut Händler bis 8 Module / 20,48 kWh",
         "Wechselrichter": "Trina Nexeos TRH-8K-T3, dreiphasig, 8 kW AC-Nennleistung",
-        "Netzladung": "Herstellerhandbuch beschreibt freigegebenes Laden aus dem Netz und zeitabhängige Nutzung; Grenzwerte, Firmware und Tarifsteuerung vor Bestellung prüfen",
+        "Netzladung": "Trina-Herstellerbrief beschränkt den AC-Netzladestrom aus Sicherheitsgründen auf Netzausfall. Reguläres geplantes Netzladen für Tarif-/Zeitverschiebung ist nicht belegt; Firmware-/Freigabestatus vor Kauf klären.",
         "PV-Eingang": "3 MPPT; max. 12.000 Wp laut Anbieter; Datenblatt und Stringplanung prüfen",
         "Messung": "Smart Meter nicht als eigene Position in der Setliste; mit Händler klären, ob Stromwandler oder Messgerät beim Wechselrichter enthalten sind",
         "Notstrom": "Wechselrichter mit dreiphasigem EPS-Ausgang; tatsächliche Hausversorgung und Zusatzteile mit Elektrofachbetrieb klären",
         "Schutz / Maße": "Wechselrichter IP66; 548 × 458 × 224 mm, 27 kg laut Händler",
         "Montage / Kabel": "Unterkonstruktion, Solarkabel und Installation extra; Ziegeldach-K2 optional 1.283,88 €, Trapez optional 479,88 €; zusätzliche Kabel/Stecker und Elektriker kommen hinzu.",
-        "Garantie": "2 Jahre gesetzliche Gewährleistung; konkrete Herstellergarantie der Komponenten und Bedingungen prüfen"
+        "Garantie": "2 Jahre gesetzliche Gewährleistung; konkrete Herstellergarantie der Komponenten und Bedingungen prüfen",
+        "Preis / AT-Endpreis": "Preis inkl. österreichischer 20 % USt. plus bestätigte 175 € Spedition. Montage, Unterkonstruktion, Kabel/Stecker und Elektroanschluss sind zusätzlich."
       },
       "sources": [
         {
-          "label": "ACTEC Angebot, Preis und Lieferumfang",
+          "label": "ACTEC · exakte Variante, Preis und Stückliste",
           "url": "https://actec.eu/at/pv10710868-pv-set-10-2-kwp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-8k-6269.html"
         },
         {
-          "label": "Trina: Handbuch Netzladung",
+          "label": "Trina · Herstellerbrief zur Netzladung",
+          "url": "https://densys-pv5.de/SupplyImages/import/Trina-A05634-WER-CONFOR-DEU.pdf"
+        },
+        {
+          "label": "Trina · Nexeos Handbuch",
           "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/08/TRH-5-12K-T2-T3-User-Manual_rev_02_DE_26.07.24.pdf"
         },
         {
-          "label": "Trina: Systemdatenblatt",
-          "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/11/Nexeos-Residential-Energy-Storage-SystemThree-Phase_2024_B_DE_ONLINE-1.pdf"
+          "label": "ACTEC · Österreich-Versand",
+          "url": "https://actec.eu/at/versandkosten"
         }
       ],
       "review": {
         "type": "mixed",
-        "productTitle": "Gut, aber mehr als doppelt so groß",
-        "product": "10,23 kWp mit dreiphasigem Trina-Hybrid und 10,24 kWh LFP-Speicher; rund 44 m² reine Modulfläche nötig.",
-        "valueTitle": "Preiswert, aber sehr groß",
-        "value": "4.973,80 € inkl. 20 % USt. und bestätigter Österreich-Spedition für 10,23 kWp/10,24 kWh. 720 € mehr als das ACTEC-7,44-kWp-Set, bei 2,79 kWp zusätzlicher Modulleistung; Unterkonstruktion/Montage extra.",
-        "checked": "2026-11-22",
+        "productTitle": "Netzladung nur als Sicherheitsfunktion bestätigt",
+        "product": "22 × Trina 465 Wp = 10,23 kWp, dazu 10,24 kWh nominal (4 × 2,56-kWh-Batteriemodule mit BMS) und dreiphasiger Nexeos-Hybridwechselrichter. Herstellerbrief belegt nur Sicherheitsladen bei Netzausfall, kein normales Tarif-/Zeit-Netzladen; deshalb technische Eignung eingeschränkt.",
+        "valueTitle": "AT-Endpreis für das Set belegt",
+        "value": "4 798,80 € + 175 € bestätigte Spedition = 4 973,80 € inkl. 20 % USt. Größer als Wunsch; separater Größenfilter. Aktionspreis laut Händler bis 30.11.2026. Montagematerial und Installation extra.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Trina-Daten",
-            "url": "https://residentialstorage.trinasolar.com/wp-content/uploads/2024/11/Nexeos-Residential-Energy-Storage-SystemThree-Phase_2024_B_DE_ONLINE-1.pdf"
+            "label": "ACTEC Angebot",
+            "url": "https://actec.eu/at/pv10710868-pv-set-10-2-kwp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-8k-6269.html"
           },
           {
-            "label": "Angebot",
-            "url": "https://actec.eu/at/pv10710868-pv-set-10-2-kwp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-8k-6269.html"
+            "label": "Trina Herstellerbrief",
+            "url": "https://densys-pv5.de/SupplyImages/import/Trina-A05634-WER-CONFOR-DEU.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 22,
-        "included": "Pappdach-Montage im ursprünglichen Angebot nicht nachgewiesen; die Vorschläge unten sind separat.",
+        "included": "Keine Bitumen-Unterkonstruktion in der ACTEC-Stückliste nachgewiesen; die unten genannten K2-Materialsets sind separat. Montage/Elektrik nicht enthalten.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
-            "title": "K2 SingleRail · 2 × 11 Module",
-            "price": "481,09 € inkl. 20 % USt.; Versand nach Österreich im Checkout extra, Betrag offen.",
-            "detail": "Separates K2 SingleRail-SpliceFoot-Materialset für 11 Module, laut Händler für geneigte Bitumendächer; keine Montageleistung. Die Produktseite nennt bei diesem System die Befestigung mit Schrauben/Dichtscheibe. Tragfähigen Untergrund bzw. Sparren, Dachaufbau, Abdichtung, Modulklemmzonen und projektbezogene Schnee-/Windstatik vor Bestellung nachweisen. Bei ungerader Modulzahl String-/MPPT-Aufteilung und reale Reihenanordnung separat planen. Österreich-Versand wird im Checkout berechnet und ist hier nicht bestätigt.",
+            "title": "K2 SingleRail/SpliceFoot · 2 × 11 Module",
+            "price": "962,18 € Materialsumme inkl. 20 % USt. (2 × 481,09 €); AT-Versand und Montage extra/offen.",
+            "detail": "Separates K2 SingleRail/SpliceFoot-Materialset für geneigte Bitumendächer; keine Montage. Produktsets sind für Modulbreite 1.134 mm, Geschosshöhe 3 und Windlastzone 4 gerechnet. Tragenden Untergrund/Sparren, Dachaufbau, Abdichtung, Modulklemmzonen sowie örtliche Schnee-/Windstatik fachlich prüfen. Strings/MPPT und Felder projektbezogen auslegen. AT-Versand wird im Checkout berechnet.",
             "links": [
               {
-                "label": "11er-Montageset · 2×",
+                "label": "11er Bitumendachset · 2×",
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-11-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
-            "title": "K2 D-Dome · 12 + 10 Module",
-            "price": "447,42 € inkl. 20 % USt.; Österreich-Versand, Ballast und Montage extra bzw. offen.",
-            "detail": "D-Dome 6.10 Ost/West; K2 nennt Bitumen als geeigneten Untergrund. Kein Ballast im Lieferumfang. Die aktuellen Produktpreise wurden am 21.11.2026 geprüft: 447,42 € für das 12er-Set und 383,44 € für das 10er-Set. Zusammen 830,86 € Material; Österreich-Versand wird im Checkout berechnet und bleibt hier offen. Dachneigung, Tragfähigkeit, Verträglichkeit der Auflagen, Modulformat/Klemmzonen sowie zwei getrennte Felder und deren Auslegung projektbezogen prüfen. Separate Sets, keine Installationsleistung; Ballast und Montage extra.",
+            "title": "K2 D-Dome 12 + 10 · 22 Module",
+            "price": "830,86 € Materialsumme inkl. 20 % USt. (447,42 € + 383,44 €); AT-Versand, Ballast und Montage extra/offen.",
+            "detail": "Separates K2 D-Dome-Material für Bitumen-Flachdächer. Ballast fehlt. Modulabmessungen/Klemmzonen, Ost-West-Feldaufbau, Bitumen-Auflagenverträglichkeit, Dachneigung, Untergrund, Ballast und Statik vor Ort planen; kein Montage-/Auslegungsplan und keine Installationsleistung. AT-Versand offen.",
             "links": [
               {
-                "label": "12er-D-Dome",
+                "label": "D-Dome 12er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-12-module"
               },
               {
-                "label": "10er-D-Dome",
+                "label": "D-Dome 10er-Set",
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-10-module"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
       "stale": false,
-      "availabilityUnconfirmed": false
+      "availabilityUnconfirmed": false,
+      "compatibilityUnconfirmed": true,
+      "needsReview": true
     },
     {
       "id": "woba-fox-cube-517-96",
@@ -1663,15 +1688,15 @@
       "price": 5345,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Archivierter Preis – heute nicht für die exakte Variante verifiziert",
-      "shippingText": "Nicht als aktuelles kaufbares Angebot verwenden. Current Austrian delivery, exact battery/variant price and full technical documents not confirmed.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.17,
       "storage": 9.6,
       "grid": "Ja · laut FoxESS-Handbuch im Peak-Shaving-Modus",
       "output": "5 kW · 3-phasig",
       "meter": "Fox ESS Gridmeter inkl. Stromwandler",
-      "warning": "Unbedingt „9,6 kWh (3 × EQ3300)“ wählen. Der bei Öffnen zunächst sichtbare Preis gehört zur kleineren 6,4-kWh-Variante. Der 0-%-Deutschlandpreis ist kein bestätigter Preis für Österreich.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Unbedingt „9,6 kWh (3 × EQ3300)“ wählen. Der bei Öffnen zunächst sichtbare Preis gehört zur kleineren 6,4-kWh-Variante. Der 0-%-Deutschlandpreis ist kein bestätigter Preis für Österreich.",
       "specs": {
         "Solarmodule": "11 × Trina Vertex S+ TSM-470-NEG9RP.25Z, je 470 Wp = 5.170 Wp; Glas-Glas, 1.762 × 1.134 × 30 mm laut Händler.",
         "Speicher": "3 × Fox ESS EQ3300 à 3,2 kWh = 9,6 kWh nominal; LiFePO₄. Nutzbare Kapazität offen; 90 % Entladungstiefe entsprechen rechnerisch 8,64 kWh.",
@@ -1700,22 +1725,22 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "Archiviert · heute nicht als aktueller Treffer bestätigt",
-        "product": "Heute ließ sich die WOBA-Produktseite über die öffentliche Quelle nicht neu verifizieren. Lieferumfang, Variantenpreis und Verfügbarkeit bleiben offen; archiviert.",
-        "valueTitle": "Kein aktueller AT-Endpreis",
-        "value": "Der gespeicherte Auslandspreis ist nicht aktuell bestätigt und enthält keinen belegten Österreich-Endpreis.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Heute ließ sich die WOBA-Produktseite über die öffentliche Quelle nicht neu verifizieren. Lieferumfang, Variantenpreis und Verfügbarkeit bleiben offen; archiviert. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 5 345,00 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "WOBA-Angebot",
+            "label": "WOBA: 9,6-kWh-Variante auswählen",
             "url": "https://www.woba-solar.de/products/pv-komplettset-5-kwp-11-trina-vertex-s-470-w-full-black-fox-ess-power-cube-5-0-kw-all-in-one-mit-speicher"
           },
           {
-            "label": "FoxESS-Herstellerhandbuch",
+            "label": "FoxESS HQ3-Handbuch · Netzladung",
             "url": "https://de.fox-ess.com/Public/Uploads/uploadfile/files/20261112/DEHQ3ManualV1.0.020261110.pdf"
           },
           {
-            "label": "Versandbedingungen",
+            "label": "WOBA Versandbedingungen",
             "url": "https://www.woba-solar.de/policies/shipping-policy"
           },
           {
@@ -1761,7 +1786,8 @@
         ]
       },
       "stale": true,
-      "availabilityUnconfirmed": true
+      "availabilityUnconfirmed": true,
+      "needsReview": true
     },
     {
       "id": "solarhandel-anker-x1-5000",
@@ -1776,15 +1802,15 @@
       "price": 5808.04,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Gewählte X1-10-kWh-Variante im aktuellen Blitzdeal inkl. 20 % USt.; AT-Versand offen. Unterkonstruktion und Montage extra bzw. offen.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5,
       "storage": 10,
       "grid": "Ja · Einstellungen prüfen",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Enthaltensein nicht bestätigt",
-      "warning": "Exakt 5.000 Wp, 10-kWh-Speicher gewählt. Am 20.11. wurde für diese Auswahl die Anker SOLIX V1 Smart Wallbox 22 kW mit Ladekabel im Warenkorb als 0-€-Zugabe angezeigt; Aktion und Bestand erneut prüfen. Smart Meter, Notstromzubehör, Versand und Installation sind offen bzw. extra.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Exakt 5.000 Wp, 10-kWh-Speicher gewählt. Am 20.11. wurde für diese Auswahl die Anker SOLIX V1 Smart Wallbox 22 kW mit Ladekabel im Warenkorb als 0-€-Zugabe angezeigt; Aktion und Bestand erneut prüfen. Smart Meter, Notstromzubehör, Versand und Installation sind offen bzw. extra.",
       "specs": {
         "Solarmodule": "10 × AIKO-A500-MAH60Db Neostar 2S+ à 500 Wp = exakt 5.000 Wp; 1.954 × 1.134 × 30 mm, Impp 13,21 A laut Moduldatenblatt.",
         "Speicher": "2 × Anker X1-B5-H à 5 kWh = 10 kWh nominal; nutzbare Kapazität im konkreten Set offen.",
@@ -1813,19 +1839,19 @@
         }
       ],
       "review": {
-        "type": "mixed",
-        "productTitle": "Dreiphasig, Netzladen belegt",
-        "product": "10 × AIKO-A500-MAH60Db (5.000 Wp), Anker X1-H5K-T 5-kW-Dreiphasenhybrid und zwei X1-B5-H-Speicher mit zusammen 10 kWh nominal; Anker dokumentiert Netzladen. Nutzbare Energie, Smart Meter und Ersatzstrom-Umschaltung prüfen.",
-        "valueTitle": "Blitzdeal, Versand offen",
-        "value": "5.808,04 € inkl. 20 % USt. für 10 × AIKO 500 W und 10-kWh-X1-Auswahl; 1.362,14 € mehr als Solarvie-Deye/Trina, bei anderer Wechselrichter-/Speicherklasse. AT-Versand und Montage offen.",
-        "checked": "2026-11-22",
+        "type": "open",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: 10 × AIKO-A500-MAH60Db (5.000 Wp), Anker X1-H5K-T 5-kW-Dreiphasenhybrid und zwei X1-B5-H-Speicher mit zusammen 10 kWh nominal; Anker dokumentiert Netzladen. Nutzbare Energie, Smart Meter und Ersatzstrom-Umschaltung prüfen. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 5 808,04 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
             "label": "Gewähltes 10-kWh-Angebot",
             "url": "https://solarhandel24.at/products/pv-komplettset-5-kwp-aiko-500w-anker-x1-h5k-t-speicher?variant=56069840830850"
           },
           {
-            "label": "Anker X1 Handbuch",
+            "label": "Anker X1: Handbuch",
             "url": "https://venturama-solar.de/wp-content/uploads/2025/12/Anker-SOLIX-X1-Power-Module_X1-H512K-T_Bedienungsanleitung.pdf"
           },
           {
@@ -1867,8 +1893,8 @@
         ]
       },
       "needsReview": true,
-      "availabilityUnconfirmed": false,
-      "stale": false
+      "availabilityUnconfirmed": true,
+      "stale": true
     },
     {
       "id": "solarvie-huawei-map0-5115-10",
@@ -1885,15 +1911,15 @@
       "price": 6123.14,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Ausgewählte 10-kWh-Variante, Bruttopreis inkl. USt.; AT-Versand offen. Unterkonstruktion und Montage extra bzw. offen.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.115,
       "storage": 10,
       "grid": "Ja · Netzladung laut Huawei-Speicheranleitung",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Nicht eindeutig in der Stückliste bestätigt",
-      "warning": "Stückliste nennt 11 × 465 Wp, Überschrift 470 Wp: mindestens 5.115 Wp nach diesen Angaben. Exakte Module und Batterievariante sowie Smart Meter und AT-Versand vor Kauf bestätigen.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Stückliste nennt 11 × 465 Wp, Überschrift 470 Wp: mindestens 5.115 Wp nach diesen Angaben. Exakte Module und Batterievariante sowie Smart Meter und AT-Versand vor Kauf bestätigen.",
       "specs": {
         "Solarmodule": "11 × Trina Vertex S+ Black Frame, Stückliste 465 Wp, Titel 470 Wp; mindestens 5.115 Wp. Genaues Modell vor Kauf bestätigen.",
         "Speicher": "10-kWh-LUNA2000-Variante im Shop ausgewählt; genaue Batteriegeneration, Anzahl und nutzbare Kapazität nicht eindeutig bestätigt.",
@@ -1916,11 +1942,11 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "Huawei-Variante und Modulleistung klären",
-        "product": "11 Trina-Module und Huawei SUN2000-5K-MAP0 mit ausgewählter 10-kWh-LUNA-Option. Der Seitentitel nennt 470-Wp-Module, der vorherige Stücklistentext 465 Wp; beide ergeben mehr als 5.000 Wp. Generation/Anzahl der LUNA-Batteriemodule und Smart Meter bleiben unklar; Netzladen laut SUN2000-MAP0-Unterlagen.",
-        "valueTitle": "Gerätepreis, AT-Versand offen",
-        "value": "6.123,14 € inkl. USt. für die gewählte 10-kWh-Stufe; 883,66 € unter dem PVmarkt-Huawei-Paket, aber die Komponenten-/Lieferlisten unterscheiden sich und Österreich-Versand bleibt offen.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: 11 Trina-Module und Huawei SUN2000-5K-MAP0 mit ausgewählter 10-kWh-LUNA-Option. Der Seitentitel nennt 470-Wp-Module, der vorherige Stücklistentext 465 Wp; beide ergeben mehr als 5.000 Wp. Generation/Anzahl der LUNA-Batteriemodule und Smart Meter bleiben unklar; Netzladen laut SUN2000-MAP0-Unterlagen. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 6 123,14 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
             "label": "Gewählte Variante",
@@ -1968,8 +1994,8 @@
           }
         ]
       },
-      "availabilityUnconfirmed": false,
-      "stale": false
+      "availabilityUnconfirmed": true,
+      "stale": true
     },
     {
       "id": "solaroutlet-goodwe-esa-5335-10",
@@ -1982,15 +2008,15 @@
       "price": 4999,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Archivierter Preis – heute nicht für die exakte Variante verifiziert",
-      "shippingText": "Nicht als aktuelles kaufbares Angebot verwenden. Current variant and Austrian tax/shipping not confirmed; German price is not an Austrian end price.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.335,
       "storage": 10,
       "grid": "Netzladen für ESA-Baureihe dokumentiert; konkretes Modell bestätigen",
       "output": "Modell und AC-Nennleistung im Set offen",
       "meter": "Lieferumfang offen",
-      "warning": "Shop bewirbt 11 × 485 Wp und 10 kWh, aber exaktes ESA-Wechselrichtermodell, Batteriemodulzahl und teils widersprüchliche Detailtexte sind unklar. Ausführung und AT-Lieferbarkeit vor Kauf schriftlich bestätigen.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Shop bewirbt 11 × 485 Wp und 10 kWh, aber exaktes ESA-Wechselrichtermodell, Batteriemodulzahl und teils widersprüchliche Detailtexte sind unklar. Ausführung und AT-Lieferbarkeit vor Kauf schriftlich bestätigen.",
       "specs": {
         "Solarmodule": "11 × AIKO 485 Wp = 5.335 Wp laut Angebot; exakte Modellgeneration schriftlich bestätigen.",
         "Speicher / Wechselrichter": "GoodWe ESA All-in-one mit 10 kWh beworben; exakte ESA-Modellnummer und Batteriemodulzahl aus der Angebotsseite nicht eindeutig bestimmbar.",
@@ -2013,11 +2039,11 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "Archiviert · heute nicht als aktueller Treffer bestätigt",
-        "product": "Heute ließ sich die SolarOutlet-Seite über die öffentliche Quelle nicht neu verifizieren. Exakte Variante, Lieferumfang und Verfügbarkeit bleiben offen; archiviert.",
-        "valueTitle": "Kein aktueller AT-Endpreis",
-        "value": "Der gespeicherte Deutschlandpreis ist kein aktueller Preis und kein österreichischer Endpreis.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Heute ließ sich die SolarOutlet-Seite über die öffentliche Quelle nicht neu verifizieren. Exakte Variante, Lieferumfang und Verfügbarkeit bleiben offen; archiviert. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 4 999,00 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
             "label": "Händlerangebot",
@@ -2026,10 +2052,6 @@
           {
             "label": "GoodWe ESA: Handbuch Netzladen",
             "url": "https://en.goodwe.com/Ftp/EN/Downloads/User%20Manual/GW_ESA-3-10kW_User-Manual-EN.pdf"
-          },
-          {
-            "label": "Prüfstand 22.11.2026 · genaue Produktseite/Verfügbarkeit nicht erneut belegbar",
-            "url": "https://solaroutlet.de/collections/pv-komplettset-5-kwp/products/pv-komplettset-5-kwp-11-x-aiko-485-w-full-black-goodwe-esa-all-in-one-system-10-kwh-speicher"
           }
         ]
       },
@@ -2086,17 +2108,17 @@
       "price": 7546.8,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Preis der gewählten Variante inkl. MwSt.; Österreich-Versand offen",
-      "shippingText": "Angebot inkl. 20 % USt.; auf Lager angezeigt, Versand nach Österreich offen. Unterkonstruktion und Montage extra bzw. offen.",
-      "checked": "2026-11-22",
+      "priceLabel": "Preis der gewählten Variante inkl. 20 % USt.; Österreich-Versand offen",
+      "shippingText": "7.546,80 € inkl. 20 % USt.; heute als lagernd geprüft. Österreich-Spedition/Versand im Checkout nicht bestätigt. Unterkonstruktion, Kabel, Montage und Elektroanschluss extra bzw. offen.",
+      "checked": "2026-11-29",
       "pv": 5.64,
       "storage": 10.24,
       "grid": "Ja · Time-of-Use / Netzladen laut Fronius",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Fronius Smart Meter TS 65A-3 enthalten",
-      "warning": "Die Händlerliste nennt 12 × Trina 470 Wp; ein Produktbild nennt 450 Wp. Gelieferte Variante schriftlich bestätigen; auch 12 × 450 Wp ergeben mindestens 5.400 Wp. Full Backup ist beim GEN24 Plus 5.0 laut Fronius nicht verfügbar; PV Point benötigt eine eigene Installation.",
+      "warning": "Preis und Lagerstatus heute erneut geprüft; Österreich-Fracht offen. Händlerstückliste nennt 12 × Trina 470 Wp, Produktbild nennt 450 Wp. Full Backup ist beim GEN24 Plus 5.0 nicht verfügbar.",
       "specs": {
-        "Solarmodule": "12 × Trina Solar Vertex S+ TSM-NEG9R.28 à 470 Wp = 5.640 Wp laut Stückliste; Produktbild nennt 450 Wp. Exakte Version, Maße, Klemmzonen, Impp und Isc bestätigen.",
+        "Solarmodule": "12 × Trina Solar Vertex S+ laut Händlerstückliste mit je 470 Wp = 5.640 Wp. Das Artikelbild nennt 450 Wp; selbst dann wären es 5.400 Wp. Exakte Modulversion/Abmessungen/Klemmzonen bestätigen.",
         "Speicher": "1 × BYD Battery-Box HVS+ 10.2 mit 4 × HVS+ à 2,56 kWh = 10,24 kWh nutzbare Energie nach BYD-Datenblatt; Steuer-/Sockeleinheit im Paketmodell beim Händler bestätigen.",
         "Wechselrichter": "1 × Fronius Symo GEN24 5.0 Plus, 5.000 W netzgekoppelte AC-Nennleistung, dreiphasig.",
         "Netzladung": "Fronius dokumentiert im GEN24 Plus Time-of-Use mit Netzladung. Konkrete AC-Netzladeleistung, Freischaltung und Tarifsteuerung im geplanten System prüfen; 5.200 W Batterie-DC-Daten sind kein bestätigter AC-Netzlade-Wert.",
@@ -2105,7 +2127,7 @@
         "Schutz / Ausbau": "Wechselrichter IP66 und −25 bis +60 °C; BYD HVS+ IP55, −10 bis +50 °C. BYD-Turm auf bis zu 5 Module / 12,8 kWh erweiterbar; weitere Konfiguration und Firmware-Freigabe prüfen.",
         "Garantie": "Komponenten- und Garantiebedingungen der exakten Ausführung beim Verkäufer bestätigen.",
         "Lieferumfang / Montage": "Händler nennt Module, Wechselrichter, BYD HVS+ und Smart Meter. Dach-Unterkonstruktion, PV-Kabel, Stecker, Fachmontage und Netzanschluss in der Liste nicht bestätigt.",
-        "Preis / Bestand": "7.546,80 € inkl. 20 % USt.; laut Händler auf Lager. Versandpreis nach Österreich für dieses Paket offen."
+        "Preis / Bestand": "7.546,80 € inkl. 20 % USt.; live am 29.11.2026 als auf Lager geprüft. Versand nach Österreich für diese Variante offen."
       },
       "sources": [
         {
@@ -2131,33 +2153,29 @@
       ],
       "review": {
         "type": "mixed",
-        "productTitle": "Netzladen und Smart Meter belegt",
-        "product": "12 Trina Vertex S+ laut Stückliste mit 5.640 Wp, Fronius GEN24 Plus 5.0, BYD HVS+ 10.2 (10,24 kWh) und Smart Meter. Fronius dokumentiert Netzladung; Bilder weichen bei Modul-/WR-Bezeichnung ab. PV Point möglich, Full Backup beim 5.0 nicht verfügbar.",
-        "valueTitle": "Höherer Gerätepreis, Versand offen",
-        "value": "7.546,80 € inkl. 20 % USt.; 540 € über dem Huawei-Angebot desselben Shops. BYD HVS+ und Fronius-Smart-Meter sind andere Komponenten; Österreich-Versand und Bitumenmontage offen.",
-        "checked": "2026-11-22",
+        "productTitle": "Netzladen und Smart Meter belegt; Produktbilder weichen ab",
+        "product": "12 Trina-Module laut Stückliste (5.640 Wp; bei 450 Wp wären es 5.400 Wp), Fronius GEN24 Plus 5.0, BYD HVS+ 10.2 mit 10,24 kWh und Smart Meter. Fronius dokumentiert Time-of-Use-Netzladung. Produktbilder/Modul-Wp und BYD-Generation vor Bestellung schriftlich bestätigen; PV Point möglich, Full Backup beim 5.0 nicht verfügbar.",
+        "valueTitle": "Höherer Gerätepreis; Versand offen",
+        "value": "7.546,80 € inkl. 20 % USt.; 540 € mehr als das Huawei-Paket desselben Händlers. Komponenten unterscheiden sich; Österreich-Versand und Bitumenmontage offen, daher kein vollständiger AT-Endpreis.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Angebot",
+            "label": "PVmarkt · Angebot und Stückliste",
             "url": "https://pvmarkt.shop/produkt/komplettpaket-5kwp-mit-10kwh-speicher-fronius-byd/"
           },
           {
-            "label": "Fronius: Netzladen",
+            "label": "Fronius · Netzladung",
             "url": "https://www.fronius.com/de/help-center/solar-energie/solarwechselrichter/support-gen24"
           },
           {
-            "label": "Fronius: Kompatibilität",
-            "url": "https://www.fronius.com/de-at/austria/solarenergie/installateure-partner/technische-daten/alle-produkte/kompatible-batterien/kompatible-batterien"
-          },
-          {
-            "label": "BYD: Kapazität",
+            "label": "BYD · HVS+ Datenblatt",
             "url": "https://www.bydenergy.com/material/__CN/energy_stroage/serviceandsupport/downloadcenter/pdf/pl/hvm%EF%BC%8B/datasheet/s%2Bv1.2/Datasheet_Battery-Box%20HVS%2B_V1.2_EN.pdf"
           }
         ]
       },
       "roof": {
         "moduleCount": 12,
-        "included": "In der Händler-Stückliste ist keine Pappdach- oder andere Unterkonstruktion aufgeführt. Die folgenden Montagesets sind separate Planungsvarianten.",
+        "included": "In der geprüften Händler-Stückliste ist keine Bitumen-Unterkonstruktion enthalten. Die folgenden K2-Materialsets sind separat; Montage, Ballast (Flachdach) und Dachplanung sind nicht eingerechnet.",
         "options": [
           {
             "kind": "Geneigtes Pappdach",
@@ -2170,7 +2188,7 @@
                 "url": "https://solarhandel24.at/products/k2-systems-bitumendach-montageset-12-module-hochkant"
               }
             ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           },
           {
             "kind": "Bitumen-Flachdach",
@@ -2183,20 +2201,7 @@
                 "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-12-module"
               }
             ],
-            "checked": "2026-11-22"
-          },
-          {
-            "kind": "Geneigtes Pappdach",
-            "title": "Aerocompact CompactPITCH XW · 12 Module (4 × 3)",
-            "price": "629,99 € inkl. USt. laut Solarvie-Shop bei Österreich-Auswahl; Preisangabe in der indexierten Seite weicht ab, Checkout bestätigen. Österreich-Versand und Montage offen.",
-            "detail": "Separates Materialset über Solarvie, tatsächliches System Aerocompact CompactPITCH XW, SKU Bitumendach_4x3; Variante 4 Module in 3 Reihen für 12 Module. Die Shopseite nennt Bitumendach-Eignung, beliebige Modulmaße bei Rahmenhöhe 30–46 mm bzw. rahmenlos und Dachneigung bis 60°. Die AT-Auswahl zeigte 629,99 € inkl. USt.; die indexierte Seite enthält eine abweichende Preisangabe, deshalb Endbetrag vor Kauf im Warenkorb bestätigen. Versand nach Österreich und Installationsleistung extra/offen. Tragenden Untergrund, Stockschrauben, Abdichtung, Klemmzonen, statische Auslegung sowie Wind-/Schneelasten und tatsächliche Modulpositionen vom Fachbetrieb prüfen. Nicht im Anlagenpreis enthalten.",
-            "links": [
-              {
-                "label": "Aerocompact Bitumendachset · 12 Module (Solarvie)",
-                "url": "https://www.solarvie.at/products/12-module-bitumendach-unterkonstruktion-5kwp"
-              }
-            ],
-            "checked": "2026-11-22"
+            "checked": "2026-11-29"
           }
         ]
       },
@@ -2217,15 +2222,15 @@
       "price": 4962.14,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Deutschlandpreis inkl. 19 % USt.; Österreich-Lieferung und AT-Endpreis offen · archiviert",
-      "shippingText": "Der deutsche Shop weist für Deutschland kostenlosen Versand aus. Versand nach Österreich und dortige Steuerbehandlung nicht bestätigt.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.52,
       "storage": 10.24,
       "grid": "Ja · AC-Ladefunktion laut Growatt",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Growatt TPM-E laut Stückliste enthalten",
-      "warning": "Widersprüchliche PV-Angaben: 12 × 460 Wp laut Lieferliste ergeben 5.520 Wp; Eigenschaften nennen 5.330 W und Beschreibung 5,2 kWp. Marke, Modell und Maße der Module vor Bestellung bestätigen. Österreich-Versand und Steuer offen.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Widersprüchliche PV-Angaben: 12 × 460 Wp laut Lieferliste ergeben 5.520 Wp; Eigenschaften nennen 5.330 W und Beschreibung 5,2 kWp. Marke, Modell und Maße der Module vor Bestellung bestätigen. Österreich-Versand und Steuer offen.",
       "specs": {
         "Solarmodule": "Laut Stückliste 12 × TopCon Full Black Glas-Glas à 460 Wp = 5.520 Wp; das Angebot nennt daneben 5,2 kWp und 5.330 W. Modulhersteller, Typ und Maße ungenannt, daher konkrete Ausführung schriftlich bestätigen.",
         "Speicher": "4 × Growatt ARK 2.5H-A2 zu je 2,56 kWh = 10,24 kWh nominal, dazu HVC 60050-C2, Basis und Batteriekabel laut Händler; nutzbare Kapazität offen.",
@@ -2255,27 +2260,23 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "Modulmodell und Österreich-Lieferung offen",
-        "product": "Die aktuelle deutsche Seite zeigt 5.330 W PV-Leistung und 10,2 kWh Speicher, aber kein eindeutig belegtes Modulmodell samt Anzahl. Deutscher Shop weist 19%-Preis, Lagerstatus und 2–5 Tage aus; Österreich-Versand und AT-Steuerbehandlung bleiben ungeklärt. Daher archiviert und nicht als aktuelles AT-Angebot gezählt.",
-        "valueTitle": "Nur Deutschlandpreis belegbar",
-        "value": "4.962,14 € laut DE-Shop mit 19 % USt.; kostenloser Versand wird für Deutschland angezeigt. Österreich-Versand und österreichische Steuerbehandlung sind nicht bestätigt; daher kein österreichischer Endpreis.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Die aktuelle deutsche Seite zeigt 5.330 W PV-Leistung und 10,2 kWh Speicher, aber kein eindeutig belegtes Modulmodell samt Anzahl. Deutscher Shop weist 19%-Preis, Lagerstatus und 2–5 Tage aus; Österreich-Versand und AT-Steuerbehandlung bleiben ungeklärt. Daher archiviert und nicht als aktuelles AT-Angebot gezählt. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 4 962,14 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Angebot",
+            "label": "Growatt-Angebot und Stückliste",
             "url": "https://online-batterien.de/a/growatt-5kwp-pv-komplettanlage-mit-glas-glas-modulen-und-10-2kwh-speicher/9890224"
           },
           {
-            "label": "Growatt-Handbuch",
+            "label": "Growatt-Handbuch: Netzladung",
             "url": "https://de.growatt.com/upload/file/SPH_4_10KTL3_BH_UP_Handbuch_DE_202412.pdf"
           },
           {
-            "label": "Versandbedingungen",
+            "label": "Händler: Versandbedingungen",
             "url": "https://online-batterien.de/services/versand-zahlung/"
-          },
-          {
-            "label": "Online Batterien · aktuelle deutsche Produktseite, Preis-/Bestands- und Versandangaben; Modulmodell und AT-Versand offen",
-            "url": "https://online-batterien.de/a/growatt-5kwp-pv-komplettanlage-mit-glas-glas-modulen-und-10-2kwh-speicher/9890224"
           }
         ]
       },
@@ -2341,15 +2342,15 @@
       "price": 7799,
       "shipping": null,
       "currency": "EUR",
-      "priceLabel": "Archivierter Preis – heute nicht für die exakte Variante verifiziert",
-      "shippingText": "Nicht als aktuelles kaufbares Angebot verwenden. Marketplace listing’s exact selection, tax and delivery to Austria were not verifiable; Germany delivery is not an Austrian price.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 5.7,
       "storage": 10,
       "grid": "Ja · laut Huawei MAP0",
       "output": "5.000 W AC · dreiphasig",
       "meter": "Huawei Smart Power Sensor 100A-T0 enthalten",
-      "warning": "Das eBay-Merkmal nennt 5.160 W, die aktuelle Händler-Stückliste 12 × 475 W = 5.700 Wp. Exakt gelieferte Module bestätigen. Der eBay-Versand nennt nur Deutschland; kein bestätigtes Angebot nach Österreich. Standard-Ziegeldach-Montageset, keine nachgewiesene Bitumenbefestigung.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Das eBay-Merkmal nennt 5.160 W, die aktuelle Händler-Stückliste 12 × 475 W = 5.700 Wp. Exakt gelieferte Module bestätigen. Der eBay-Versand nennt nur Deutschland; kein bestätigtes Angebot nach Österreich. Standard-Ziegeldach-Montageset, keine nachgewiesene Bitumenbefestigung.",
       "specs": {
         "Solarmodule": "12 × Jinko Tiger Neo 3 JKM475N-48QL6-DV à 475 Wp = 5.700 Wp laut aktueller Händler-Stückliste; 1.762 × 1.134 × 30 mm. eBay-Attribut nennt abweichend 5.160 W.",
         "Speicher": "Im Dropdown ausgewählt: 1 × Huawei LUNA2000-10-S1, 10 kWh nutzbar laut Angebot. Huawei beschreibt 10-S1 mit 2 × 5-kWh-E1-Batteriemodulen und einem Leistungsmodul; genaue Packstücke und Generation beim Verkäufer bestätigen.",
@@ -2378,27 +2379,23 @@
       ],
       "review": {
         "type": "open",
-        "productTitle": "Archiviert · heute nicht als aktueller Treffer bestätigt",
-        "product": "Heute ließ sich die konkrete eBay-Variante nicht erneut verifizieren. Speicherstufe, Gesamtstückliste, Verfügbarkeit und Zustellung nach Österreich sind offen; archiviert.",
-        "valueTitle": "Kein aktueller AT-Endpreis",
-        "value": "Der gespeicherte eBay-Preis ist nicht als aktueller Preis oder AT-Endpreis verwendbar.",
-        "checked": "2026-11-22",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: Heute ließ sich die konkrete eBay-Variante nicht erneut verifizieren. Speicherstufe, Gesamtstückliste, Verfügbarkeit und Zustellung nach Österreich sind offen; archiviert. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 7 799,00 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "eBay-Angebot",
+            "label": "eBay: gewählte 10-kWh-Variante",
             "url": "https://www.ebay.de/itm/256979537686?var=558306443251"
           },
           {
-            "label": "Huawei MAP0",
+            "label": "Huawei: MAP0 und Netzladung",
             "url": "https://solar.huawei.com/at/products/sun2000-5-12k-map0/specs/"
           },
           {
-            "label": "Huawei S1",
+            "label": "Huawei: aktuelles S1-Datenblatt",
             "url": "https://solar.huawei.com/en/products/luna2000-7-14-21-s1/specs/"
-          },
-          {
-            "label": "Prüfstand 22.11.2026 · genaue Produktseite/Verfügbarkeit nicht erneut belegbar",
-            "url": "https://www.ebay.de/itm/256979537686?var=558306443251"
           }
         ]
       },
@@ -2464,15 +2461,15 @@
       "price": 8086.95,
       "shipping": 0,
       "currency": "EUR",
-      "priceLabel": "8.086,95 € inkl. 20 % USt. bei Vorkasse mit Code VORKASSE (2 %); Gratisversand ab 7.900 €",
-      "shippingText": "Grundpreis 8.251,99 € inkl. USt.; bei Vorkasse mit Code VORKASSE 8.086,95 €. Beide Beträge liegen über der bestätigten Gratisversandgrenze von 7.900 €; Lumix liefert in ganz Österreich. Montage und Elektroanschluss sind nicht enthalten.",
+      "priceLabel": "Archivpreis · Stand 2026-11-22, heute nicht verifiziert",
+      "shippingText": "Preis, exakte Variante und Verfügbarkeit wurden am 29.11.2026 nicht erneut bestätigt. Frühere Angaben bleiben historisch; nicht als aktuellen AT-Endpreis verwenden.",
       "checked": "2026-11-22",
       "pv": 10.34,
       "storage": 10.24,
       "grid": "Ja · ToU Battery Charge lädt laut Solinteg-Handbuch aus PV und Netz; max. Batterieladeleistung 10 kW.",
       "output": "10.000 W AC · dreiphasig",
       "meter": "Solinteg RMM-MA Smart Meter und R2MD-DuoCom enthalten",
-      "warning": "Deutlich größer als der 5-kWp-Wunsch und daher nur im Filter „Größere Anlagen“. Gewählte Variante ist Bitumen-/Verbundschindeldach mit K2-Unterkonstruktion; genaue Befestigungspunkte, Dachaufbau/Statik und Installationskosten vor Kauf klären.",
+      "warning": "Archiviert: konkrete Variante, Preis und Verfügbarkeit am 29.11.2026 nicht erneut bestätigt. Deutlich größer als der 5-kWp-Wunsch und daher nur im Filter „Größere Anlagen“. Gewählte Variante ist Bitumen-/Verbundschindeldach mit K2-Unterkonstruktion; genaue Befestigungspunkte, Dachaufbau/Statik und Installationskosten vor Kauf klären.",
       "specs": {
         "Solarmodule": "22 × Trina Solar Vertex S+ TSM-470NEG9R.28, 470 Wp je Modul = 10.340 Wp Mindestleistung. Lumix behält sich bei Verfügbarkeit ein stärkeres Modul derselben Baureihe mit gleichen Maßen vor; niemals weniger als 10.340 Wp laut Angebot. Maße 1.762 × 1.134 × 30 mm, je ca. 21 kg.",
         "Speicher": "Ausgewählt: Pylontech Force H3 10,2 kWh; exakt 2 Batteriemodule plus Steuerung. 10,24 kWh nominal, laut Pylontech-Datenblatt 9,69 kWh nutzbar.",
@@ -2517,32 +2514,44 @@
         }
       ],
       "review": {
-        "type": "mixed",
-        "productTitle": "Netzladen und Bitumen-Material im Set",
-        "product": "22 Trina Vertex S+ Module mit mindestens 10,34 kWp, Solinteg MHT-10K-25 mit belegtem Laden aus dem Netz und Pylontech Force H3 mit 10,24 kWh nominal/9,69 kWh nutzbar. Die gewählte K2-Unterkonstruktion ist für Bitumen-/Verbundschindeldach vorgesehen. Das erfüllt die Dachanforderung als Materialkonfiguration, ist aber etwa doppelt so groß wie gewünscht; Dachaufbau, Statik, genaue K2-Befestigung und elektrische Montage bleiben zu planen.",
-        "valueTitle": "AT-Endpreis hoch, Dachmaterial enthalten",
-        "value": "8.086,95 € bei Vorkasse (sonst 8.251,99 €), jeweils inkl. 20 % USt. und Gratisversand; die ausgewählte K2-Bitumen-Unterkonstruktion ist im Set. Das sind 3.113,15 € über ACTECs 10,23-kWp-/10,24-kWh-Set samt AT-Versand (4.973,80 €); Lieferumfang ist wegen enthaltenem Bitumen-Material nicht gleich.",
-        "checked": "2026-11-22",
+        "type": "open",
+        "productTitle": "Heute nicht erneut verifiziert",
+        "product": "Letzte gespeicherte Produktprüfung 2026-11-22: 22 Trina Vertex S+ Module mit mindestens 10,34 kWp, Solinteg MHT-10K-25 mit belegtem Laden aus dem Netz und Pylontech Force H3 mit 10,24 kWh nominal/9,69 kWh nutzbar. Die gewählte K2-Unterkonstruktion ist für Bitumen-/Verbundschindeldach vorgesehen. Das erfüllt die Dachanforderung als Materialkonfiguration, ist aber etwa doppelt so groß wie gewünscht; Dachaufbau, Statik, genaue K2-Befestigung und elektrische Montage bleiben zu planen. Exakte Variante und Bestand wurden in diesem Lauf nicht neu bestätigt; daher keine aktuelle Eignungsaussage.",
+        "valueTitle": "Nur historischer Preis, heute offen",
+        "value": "Der gespeicherte Preis von 8 086,95 € bleibt im Datensatz und Preisverlauf erhalten, ist aber kein aktuelles Kaufangebot. Preis, Bestand, Variante und AT-Steuer/Versand wurden heute nicht verifiziert.",
+        "checked": "2026-11-29",
         "sources": [
           {
-            "label": "Exakte Variante, Preis und gewählte Dachart",
+            "label": "Exakte Auswahl · Bitumendach + Pylontech 10,2 kWh",
             "url": "https://lumix-pvshop.at/products/pv-anlage-10-kwp-komplettset-solinteg?variant=59172962074955"
           },
           {
-            "label": "Österreich-Versand und Gratisgrenze",
+            "label": "Lumix: Lieferung österreichweit und Versandgrenze",
             "url": "https://lumix-pvshop.at/pages/versand-lieferung"
           },
           {
-            "label": "Solinteg-Handbuch · Netzladung",
+            "label": "Solinteg MHT-Handbuch · Netzladung und AC/PV-Daten",
             "url": "https://docs.solinteg.com/uploads/11/01_Integ%20M%20series/02_MHT-4-20K/MHT-4~20K-UMEN_9b0a7558-a7ed-4932-a31d-2bbd21c21442.pdf"
           },
           {
-            "label": "Pylontech Force H3 Datenblatt",
+            "label": "Pylontech Force H3 · Kapazität und Spezifikation",
             "url": "https://pylonwebs3.s3.amazonaws.com/upload/2024/09/26/Force-H3_20240926105617A025.pdf"
           },
           {
             "label": "ACTEC AT 10,23 kWp · Preisvergleich",
             "url": "https://actec.eu/at/pv10710868-pv-set-10-2-kwp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-8k-6269.html"
+          },
+          {
+            "label": "Solinteg MHT-4/5/6/8/10/12K-25 · technische Daten",
+            "url": "https://www.solinteg.com/de/integ-m/231d38aa49dd18499a051e5e47cb2f82.html"
+          },
+          {
+            "label": "Trina TSM-NEG9R.28 · Datenblatt",
+            "url": "https://cdn.estg.eu/p/c/d/6/0/cd60a00cb061e862c618c667209498b0e63831ce_Trina_Vertex_S__Black_Frame__NEG9R.28_Datasheet.pdf"
+          },
+          {
+            "label": "K2 Dome 6 · Bitumen-Flachdach und Modulfreigabe",
+            "url": "https://catalogue.k2-systems.com/en-uk/mounting-systems/flat-roof-systems/k2-dome-6-system/"
           }
         ]
       },
@@ -2586,7 +2595,263 @@
           }
         ]
       },
-      "stale": false
+      "stale": true,
+      "needsReview": true,
+      "availabilityUnconfirmed": true
+    },
+    {
+      "id": "lumix-deye-846-1024-bitumen",
+      "group": "gross",
+      "status": "gesamt",
+      "needsReview": true,
+      "seller": "Lumix PV-Shop · Österreich",
+      "name": "Größer: Deye + Trina · 8,46 kWp / 10,24 kWh",
+      "subtitle": "18 × 470 Wp = 8,46 kWp · 2 × Deye SE-F5 Pro-C",
+      "url": "https://lumix-pvshop.at/products/pv-anlage-8-kwp-komplettset-deye?variant=59172844536139",
+      "image": "",
+      "imageAlt": "",
+      "imageCaption": "Produktabbildung des Sets · Variante/Dachart prüfen",
+      "price": 6341.88,
+      "shipping": 269,
+      "currency": "EUR",
+      "priceLabel": "Exakte Bitumen-Variante inkl. 20 % USt.; bestätigte Österreich-Spedition 269 €",
+      "shippingText": "6 341,88 € inkl. 20 % USt. + 269 € bestätigte AT-Spedition = 6 610,88 € Set-Endpreis. Bitumen-K2-Material ausgewählt; Montage/Elektroanschluss extra.",
+      "checked": "2026-11-29",
+      "pv": 8.46,
+      "storage": 10.24,
+      "grid": "Ja · Deye-Handbuch unterstützt Netzladung; genaue AC-Netzladeleistung für dieses Set offen",
+      "output": "10.000 W AC · dreiphasig",
+      "meter": "Deye SUN-SMART-CT01 im Set enthalten",
+      "warning": "Deutlich größer als der 5-kWp-Wunsch und daher ausschließlich im Filter „Größere Anlagen“. Netzladefunktion ist belegt, konkrete AC-Ladeleistung offen. Der Wechselrichter ist in Österreich nur mit Firmware-Auflage gelistet; Main/HMI-Version vor Anschluss prüfen. K2-Material laut ausgewählter Dachvariante enthalten, Montage nicht.",
+      "specs": {
+        "Exakte Variante / Lieferstatus": "SET-PV-DEY-8-BIT-102; Dachart Bitumen-/Verbundschindeldach – K2 Systems und 10,2-kWh-Speicher ausgewählt. Lumix zeigt Lieferung in 5–10 Tagen/verfügbar. Preis inkl. 20 % österreichischer USt.; 269 € AT-Spedition laut Versandstaffel (Gewicht 500–900 kg). Gesamt 6 610,88 €.",
+        "Solarmodule": "18 × Trina Solar Vertex S+ Glas-Glas TSM-470NEG9R.28, jeweils mindestens 470 Wp; 8460 Wp gesamt. Händler behält stärkeres Modul gleicher Baureihe/Maße bei Verfügbarkeit vor, nicht weniger Leistung. Maße 1.762 × 1.134 × 30 mm, ca. 21 kg je Modul.",
+        "Speicher / Batteriemodell": "2 × Deye SE-F5 Pro-C, je 5,12 kWh LFP/48 V; insgesamt 10,24 kWh nominal, 9,2 kWh nutzbar bei 90 % DoD. Ein Batterieturm.",
+        "Wechselrichter / AC": "Deye SUN-10K-SG05LP3-EU-SM2; dreiphasiger Hybridwechselrichter, 10 kW AC-Nennleistung.",
+        "Netzladung": "Deye SG05LP3-Handbuch belegt programmierbare Netzladung. Maximale AC-Netzladeleistung des konkreten Systems nicht aus den Quellen isoliert bestätigt; nicht mit Wechselrichter-AC-Ausgangsleistung gleichsetzen.",
+        "PV-Eingang / MPPT": "2 MPPT. Deye-Datenblatt: 10-kW-Ausführung PV-Array bis 16 kWp; max. Eingangsspannung 800 V, MPPT 200–650 V, 2 Tracker mit 2+2 Stringeingängen. Stringspannung, Strom und Dachausrichtung projektbezogen prüfen.",
+        "Temperatur / Schutz": "Wechselrichter IP65, −40 bis +60 °C (oberhalb 45 °C Leistungsderating). SE-F5 Pro-C IP21, Laden 0 bis +55 °C, Entladen −20 bis +55 °C; trockener Innenraum.",
+        "Erweiterung / Garantie": "SE-F5 Pro-C-System laut Lumix mit 2 bis 6 Einheiten je Turm/parallel ausbaubar; genaue System-/BMS-Grenzen im Deye-Kompatibilitätsblatt beachten. Händler nennt 10 Jahre WR/Batterie laut Komponentenangaben; Garantiebedingungen prüfen. Trina-Module 25 Jahre Produkt- und 30 Jahre Leistungsgarantie laut Setseite.",
+        "Smart Meter / Notstrom": "Deye SUN-SMART-CT01 Smart Meter enthalten. Eingebauter dreiphasiger Notstromausgang laut Setbeschreibung; Notstromkreis und Schutzorgane fachlich planen.",
+        "Dach / Lieferumfang": "K2 Systems-Unterkonstruktion für die im Set gewählte Bitumen-/Verbundschindeldach-Variante enthalten, stückgenau für die Modulanzahl. 100 m KBE 6-mm²-Solarkabel und 10 Paar Stäubli MC4 laut Shopseite enthalten. K2-Einzelteile/Schrauben und Abdichtungsdetail nicht vollständig im öffentlichen Variantenbeleg; Montage, Elektriker, Netzanschluss, AC-Schutz-/Überspannungsteile separat.",
+        "Österreichische Netzzulassung": "Deye SUN-10K-SG05LP3-EU-SM2 in Lumix TOR-Liste mit Einschränkung; geforderte Firmware Main 2107-1174-1807 / HMI 1001-C050 vor Installation prüfen.",
+        "Preis-Leistung": "Günstig ausgewiesener Komplettsetpreis im 8-/10-kWp-Segment; aber deutlich über gewünschter PV-Leistung. Bitumen-Material ist enthalten, Montage bleibt extra. Kein unabhängiger Praxistest für dieses konkrete Set belegt."
+      },
+      "sources": [
+        {
+          "label": "Lumix · exakte Bitumen-/10,2-kWh-Variante und Stückliste",
+          "url": "https://lumix-pvshop.at/products/pv-anlage-8-kwp-komplettset-deye?variant=59172844536139"
+        },
+        {
+          "label": "Lumix · Versand nach Österreich",
+          "url": "https://lumix-pvshop.at/pages/versand-lieferung"
+        },
+        {
+          "label": "Deye · SUN-(3–12)K-SG05LP3-EU-SM2 Daten/Netzladen",
+          "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-3-12K-SG05LP3-EU-SM2_20251115_de.pdf"
+        },
+        {
+          "label": "Deye · SE-F5 Pro Datenblatt",
+          "url": "https://deye.com/wp-content/uploads/2026/02/deye-se-f5-pro-serie_broschure-20260203v1.0-deutsch.pdf"
+        },
+        {
+          "label": "Lumix · Deye-Firmware und österreichische Zulassung",
+          "url": "https://lumix-pvshop.at/pages/wechselrichter-zulassung-oesterreich"
+        },
+        {
+          "label": "K2 · D-Dome 6 System und Bitumen-Untergrund",
+          "url": "https://catalogue.k2-systems.com/en-uk/mounting-systems/flat-roof-systems/k2-dome-6-system/"
+        }
+      ],
+      "review": {
+        "type": "mixed",
+        "productTitle": "Speicher, Netzladen und Bitumen-Material belegt; Firmwareauflage beachten",
+        "product": "18 × Trina 470 Wp = 8460 Wp, Deye 10-kW-Dreiphasenhybrid, 2 × SE-F5 Pro-C mit 10,24 kWh nominal/9,2 kWh nutzbar, Smart Meter und K2-Bitumendach-Unterkonstruktion im Set. Handbuch belegt Netzladung; Netzladeleistung bleibt offen. Österreich-Zulassung für genau den WR ist an eine Firmware gebunden. Montage nicht enthalten.",
+        "valueTitle": "AT-Setpreis inkl. bestätigter Spedition; deutlich größer als gewünscht",
+        "value": "6 341,88 € + 269 € bestätigte AT-Spedition = 6 610,88 € inkl. 20 % USt. Bitumen-Befestigungsmaterial enthalten, Montage/Elektroanschluss extra. 8,46 kWp statt etwa 5 kWp; nur große Alternative.",
+        "checked": "2026-11-29",
+        "sources": [
+          {
+            "label": "Lumix · exakte Variante/Preis/Lieferumfang",
+            "url": "https://lumix-pvshop.at/products/pv-anlage-8-kwp-komplettset-deye?variant=59172844536139"
+          },
+          {
+            "label": "Deye · Netzladung und Wechselrichter",
+            "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-3-12K-SG05LP3-EU-SM2_20251115_de.pdf"
+          },
+          {
+            "label": "Deye · Speicher-Nutzkapazität/IP/Temperatur",
+            "url": "https://deye.com/wp-content/uploads/2026/02/deye-se-f5-pro-serie_broschure-20260203v1.0-deutsch.pdf"
+          },
+          {
+            "label": "Lumix · Versandstaffel",
+            "url": "https://lumix-pvshop.at/pages/versand-lieferung"
+          }
+        ]
+      },
+      "roof": {
+        "moduleCount": 18,
+        "included": "Im ausgewählten Set ist „Bitumen-/Verbundschindeldach – K2 Systems“ gewählt; die Shopseite nennt eine für die Modulzahl stückgenau zusammengestellte K2-Unterkonstruktion im Lieferumfang. Das ist Montagematerial, keine Montageleistung. Schrauben-/Schienenliste und Abdichtungslösung des konkreten Dachaufbaus vor Kauf bestätigen.",
+        "options": [
+          {
+            "kind": "Geneigtes Pappdach",
+            "title": "K2 Systems · Bitumen-/Verbundschindeldach · im Set gewählt",
+            "price": "Im Setpreis enthalten (Material); Montage/Elektroanschluss extra",
+            "detail": "Lumix führt die ausgewählte Bitumen-/Verbundschindeldach-Variante mit K2-Systems-Unterkonstruktion für 18 Module. Die genaue Einzelteilliste und der Nachweis für tragenden Untergrund/Sparren, Dachneigung, Abdichtungsdetail, Modulklemmzonen sowie örtliche Schnee-/Windstatik sind auf der öffentlichen Produktseite nicht vollständig dokumentiert; vor Bestellung/Installation mit Händler und Fachbetrieb klären.",
+            "links": [
+              {
+                "label": "Exakt ausgewählte Bitumen-Variante",
+                "url": "https://lumix-pvshop.at/products/pv-anlage-8-kwp-komplettset-deye?variant=59172844536139"
+              }
+            ],
+            "checked": "2026-11-29"
+          },
+          {
+            "kind": "Bitumen-Flachdach",
+            "title": "K2 D-Dome 6 · 18 Module (3 × 6) · Planungsvariante",
+            "price": "766,38 € Materialsumme inkl. 20 % USt. (3 × K2 D-Dome 6 à 255,46 €); Österreich-Versand, Ballast und Montage extra/offen.",
+            "detail": "Separates K2-Material für Bitumen-Flachdach, nicht Bestandteil der geneigten Bitumen-Variante und nicht im Anlagenpreis. Die Zusammensetzung deckt 18 Module ab; Ballast, Versand und Montage kommen extra und sind nicht bestätigt. Nur Planungsvariante: reale Ausrichtung, Feld-/Mindestgröße, Klemmbereiche, Dachneigung, Auflagenverträglichkeit, tragenden Untergrund, Ballast/Schnee-/Windstatik sowie String-/MPPT-Aufteilung fachlich nachweisen.",
+            "links": [
+              {
+                "label": "D-Dome 6er-Materialset · je 6 Module, Menge 3",
+                "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-6-module"
+              }
+            ],
+            "checked": "2026-11-29"
+          }
+        ]
+      },
+      "availabilityUnconfirmed": false,
+      "compatibilityUnconfirmed": true
+    },
+    {
+      "id": "lumix-deye-1034-1024-bitumen",
+      "group": "gross",
+      "status": "gesamt",
+      "needsReview": true,
+      "seller": "Lumix PV-Shop · Österreich",
+      "name": "Größer: Deye + Trina · 10,34 kWp / 10,24 kWh",
+      "subtitle": "22 × 470 Wp = 10,34 kWp · 2 × Deye SE-F5 Pro-C",
+      "url": "https://lumix-pvshop.at/products/pv-anlage-10-kwp-komplettset-deye?variant=59172847845707",
+      "image": "",
+      "imageAlt": "",
+      "imageCaption": "Produktabbildung des Sets · Variante/Dachart prüfen",
+      "price": 6873.04,
+      "shipping": 269,
+      "currency": "EUR",
+      "priceLabel": "Exakte Bitumen-Variante inkl. 20 % USt.; bestätigte Österreich-Spedition 269 €",
+      "shippingText": "6 873,04 € inkl. 20 % USt. + 269 € bestätigte AT-Spedition = 7 142,04 € Set-Endpreis. Bitumen-K2-Material ausgewählt; Montage/Elektroanschluss extra.",
+      "checked": "2026-11-29",
+      "pv": 10.34,
+      "storage": 10.24,
+      "grid": "Ja · Deye-Handbuch unterstützt Netzladung; genaue AC-Netzladeleistung für dieses Set offen",
+      "output": "10.000 W AC · dreiphasig",
+      "meter": "Deye SUN-SMART-CT01 im Set enthalten",
+      "warning": "Deutlich größer als der 5-kWp-Wunsch und daher ausschließlich im Filter „Größere Anlagen“. Netzladefunktion ist belegt, konkrete AC-Ladeleistung offen. Der Wechselrichter ist in Österreich nur mit Firmware-Auflage gelistet; Main/HMI-Version vor Anschluss prüfen. K2-Material laut ausgewählter Dachvariante enthalten, Montage nicht.",
+      "specs": {
+        "Exakte Variante / Lieferstatus": "SET-PV-DEY-10-BIT-102; Dachart Bitumen-/Verbundschindeldach – K2 Systems und 10,2-kWh-Speicher ausgewählt. Lumix zeigt Lieferung in 5–10 Tagen/verfügbar. Preis inkl. 20 % österreichischer USt.; 269 € AT-Spedition laut Versandstaffel (Gewicht 500–900 kg). Gesamt 7 142,04 €.",
+        "Solarmodule": "22 × Trina Solar Vertex S+ Glas-Glas TSM-470NEG9R.28, jeweils mindestens 470 Wp; 10340 Wp gesamt. Händler behält stärkeres Modul gleicher Baureihe/Maße bei Verfügbarkeit vor, nicht weniger Leistung. Maße 1.762 × 1.134 × 30 mm, ca. 21 kg je Modul.",
+        "Speicher / Batteriemodell": "2 × Deye SE-F5 Pro-C, je 5,12 kWh LFP/48 V; insgesamt 10,24 kWh nominal, 9,2 kWh nutzbar bei 90 % DoD. Ein Batterieturm.",
+        "Wechselrichter / AC": "Deye SUN-10K-SG05LP3-EU-SM2; dreiphasiger Hybridwechselrichter, 10 kW AC-Nennleistung.",
+        "Netzladung": "Deye SG05LP3-Handbuch belegt programmierbare Netzladung. Maximale AC-Netzladeleistung des konkreten Systems nicht aus den Quellen isoliert bestätigt; nicht mit Wechselrichter-AC-Ausgangsleistung gleichsetzen.",
+        "PV-Eingang / MPPT": "2 MPPT. Deye-Datenblatt: 10-kW-Ausführung PV-Array bis 16 kWp; max. Eingangsspannung 800 V, MPPT 200–650 V, 2 Tracker mit 2+2 Stringeingängen. Stringspannung, Strom und Dachausrichtung projektbezogen prüfen.",
+        "Temperatur / Schutz": "Wechselrichter IP65, −40 bis +60 °C (oberhalb 45 °C Leistungsderating). SE-F5 Pro-C IP21, Laden 0 bis +55 °C, Entladen −20 bis +55 °C; trockener Innenraum.",
+        "Erweiterung / Garantie": "SE-F5 Pro-C-System laut Lumix mit 2 bis 6 Einheiten je Turm/parallel ausbaubar; genaue System-/BMS-Grenzen im Deye-Kompatibilitätsblatt beachten. Händler nennt 10 Jahre WR/Batterie laut Komponentenangaben; Garantiebedingungen prüfen. Trina-Module 25 Jahre Produkt- und 30 Jahre Leistungsgarantie laut Setseite.",
+        "Smart Meter / Notstrom": "Deye SUN-SMART-CT01 Smart Meter enthalten. Eingebauter dreiphasiger Notstromausgang laut Setbeschreibung; Notstromkreis und Schutzorgane fachlich planen.",
+        "Dach / Lieferumfang": "K2 Systems-Unterkonstruktion für die im Set gewählte Bitumen-/Verbundschindeldach-Variante enthalten, stückgenau für die Modulanzahl. 100 m KBE 6-mm²-Solarkabel und 10 Paar Stäubli MC4 laut Shopseite enthalten. K2-Einzelteile/Schrauben und Abdichtungsdetail nicht vollständig im öffentlichen Variantenbeleg; Montage, Elektriker, Netzanschluss, AC-Schutz-/Überspannungsteile separat.",
+        "Österreichische Netzzulassung": "Deye SUN-10K-SG05LP3-EU-SM2 in Lumix TOR-Liste mit Einschränkung; geforderte Firmware Main 2107-1174-1807 / HMI 1001-C050 vor Installation prüfen.",
+        "Preis-Leistung": "Günstig ausgewiesener Komplettsetpreis im 8-/10-kWp-Segment; aber deutlich über gewünschter PV-Leistung. Bitumen-Material ist enthalten, Montage bleibt extra. Kein unabhängiger Praxistest für dieses konkrete Set belegt."
+      },
+      "sources": [
+        {
+          "label": "Lumix · exakte Bitumen-/10,2-kWh-Variante und Stückliste",
+          "url": "https://lumix-pvshop.at/products/pv-anlage-10-kwp-komplettset-deye?variant=59172847845707"
+        },
+        {
+          "label": "Lumix · Versand nach Österreich",
+          "url": "https://lumix-pvshop.at/pages/versand-lieferung"
+        },
+        {
+          "label": "Deye · SUN-(3–12)K-SG05LP3-EU-SM2 Daten/Netzladen",
+          "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-3-12K-SG05LP3-EU-SM2_20251115_de.pdf"
+        },
+        {
+          "label": "Deye · SE-F5 Pro Datenblatt",
+          "url": "https://deye.com/wp-content/uploads/2026/02/deye-se-f5-pro-serie_broschure-20260203v1.0-deutsch.pdf"
+        },
+        {
+          "label": "Lumix · Deye-Firmware und österreichische Zulassung",
+          "url": "https://lumix-pvshop.at/pages/wechselrichter-zulassung-oesterreich"
+        },
+        {
+          "label": "K2 · D-Dome 6 System und Bitumen-Untergrund",
+          "url": "https://catalogue.k2-systems.com/en-uk/mounting-systems/flat-roof-systems/k2-dome-6-system/"
+        }
+      ],
+      "review": {
+        "type": "mixed",
+        "productTitle": "Speicher, Netzladen und Bitumen-Material belegt; Firmwareauflage beachten",
+        "product": "22 × Trina 470 Wp = 10340 Wp, Deye 10-kW-Dreiphasenhybrid, 2 × SE-F5 Pro-C mit 10,24 kWh nominal/9,2 kWh nutzbar, Smart Meter und K2-Bitumendach-Unterkonstruktion im Set. Handbuch belegt Netzladung; Netzladeleistung bleibt offen. Österreich-Zulassung für genau den WR ist an eine Firmware gebunden. Montage nicht enthalten.",
+        "valueTitle": "AT-Setpreis inkl. bestätigter Spedition; deutlich größer als gewünscht",
+        "value": "6 873,04 € + 269 € bestätigte AT-Spedition = 7 142,04 € inkl. 20 % USt. Bitumen-Befestigungsmaterial enthalten, Montage/Elektroanschluss extra. 10,34 kWp statt etwa 5 kWp; nur große Alternative.",
+        "checked": "2026-11-29",
+        "sources": [
+          {
+            "label": "Lumix · exakte Variante/Preis/Lieferumfang",
+            "url": "https://lumix-pvshop.at/products/pv-anlage-10-kwp-komplettset-deye?variant=59172847845707"
+          },
+          {
+            "label": "Deye · Netzladung und Wechselrichter",
+            "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-3-12K-SG05LP3-EU-SM2_20251115_de.pdf"
+          },
+          {
+            "label": "Deye · Speicher-Nutzkapazität/IP/Temperatur",
+            "url": "https://deye.com/wp-content/uploads/2026/02/deye-se-f5-pro-serie_broschure-20260203v1.0-deutsch.pdf"
+          },
+          {
+            "label": "Lumix · Versandstaffel",
+            "url": "https://lumix-pvshop.at/pages/versand-lieferung"
+          }
+        ]
+      },
+      "roof": {
+        "moduleCount": 22,
+        "included": "Im ausgewählten Set ist „Bitumen-/Verbundschindeldach – K2 Systems“ gewählt; die Shopseite nennt eine für die Modulzahl stückgenau zusammengestellte K2-Unterkonstruktion im Lieferumfang. Das ist Montagematerial, keine Montageleistung. Schrauben-/Schienenliste und Abdichtungslösung des konkreten Dachaufbaus vor Kauf bestätigen.",
+        "options": [
+          {
+            "kind": "Geneigtes Pappdach",
+            "title": "K2 Systems · Bitumen-/Verbundschindeldach · im Set gewählt",
+            "price": "Im Setpreis enthalten (Material); Montage/Elektroanschluss extra",
+            "detail": "Lumix führt die ausgewählte Bitumen-/Verbundschindeldach-Variante mit K2-Systems-Unterkonstruktion für 22 Module. Die genaue Einzelteilliste und der Nachweis für tragenden Untergrund/Sparren, Dachneigung, Abdichtungsdetail, Modulklemmzonen sowie örtliche Schnee-/Windstatik sind auf der öffentlichen Produktseite nicht vollständig dokumentiert; vor Bestellung/Installation mit Händler und Fachbetrieb klären.",
+            "links": [
+              {
+                "label": "Exakt ausgewählte Bitumen-Variante",
+                "url": "https://lumix-pvshop.at/products/pv-anlage-10-kwp-komplettset-deye?variant=59172847845707"
+              }
+            ],
+            "checked": "2026-11-29"
+          },
+          {
+            "kind": "Bitumen-Flachdach",
+            "title": "K2 D-Dome 6.10 · 22 Module (12 + 10) · Planungsvariante",
+            "price": "830,86 € Materialsumme inkl. 20 % USt. (D-Dome 12: 447,42 € + D-Dome 10: 383,44 €); Österreich-Versand, Ballast und Montage extra/offen.",
+            "detail": "Separat zu kaufende K2-Materialsets D-Dome 12 + D-Dome 10 decken zusammen 22 Module ab; Materialsumme im heutigen Preischeck 830,86 € inkl. 20 % USt. Ballast, Versand und Montage kommen extra und sind nicht bestätigt. Nur Planungsvariante: reale Ausrichtung, Mindestfeldgröße, Klemmbereiche, Dachneigung, Auflagenverträglichkeit, tragenden Untergrund, Ballast-/Schnee-/Windstatik sowie String-/MPPT-Aufteilung fachlich nachweisen.",
+            "links": [
+              {
+                "label": "D-Dome 12er-Materialset",
+                "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-12-module"
+              },
+              {
+                "label": "D-Dome 10er-Materialset",
+                "url": "https://solarhandel24.at/products/k2-systems-flachdach-d-dome-montageset-fur-10-module"
+              }
+            ],
+            "checked": "2026-11-29"
+          }
+        ]
+      },
+      "availabilityUnconfirmed": false,
+      "compatibilityUnconfirmed": true
     }
   ],
   "history": [
@@ -3210,11 +3475,88 @@
       "price": 4962.14,
       "shipping": null,
       "note": "Echter Stand des deutschen Shops mit 19 % USt.; Versandkostenfrei nur laut deutscher Angebotsseite. Österreich-Versand/AT-Steuer und genaue PV-Modulmodell-/Stückliste offen; archiviert, kein AT-Endpreis."
+    },
+    {
+      "id": "solarvie-deye-jolywood-506-102",
+      "date": "2026-11-29",
+      "price": 3784.81,
+      "shipping": null,
+      "note": "29.11.2026 · Exakt ausgewählte 10,2-kWh-Variante live geprüft, MwSt./Shoppreis bestätigt; AT-Versand offen."
+    },
+    {
+      "id": "solarvie-deye-trina-517-102",
+      "date": "2026-11-29",
+      "price": 3859.8,
+      "shipping": null,
+      "note": "29.11.2026 · Exakt ausgewählte 10,2-kWh-Variante live geprüft, MwSt./Shoppreis bestätigt; AT-Versand offen."
+    },
+    {
+      "id": "solarvie-deye-aiko-528-102",
+      "date": "2026-11-29",
+      "price": 4313.3,
+      "shipping": null,
+      "note": "29.11.2026 · Exakt ausgewählte 10,2-kWh-Variante live geprüft, MwSt./Shoppreis bestätigt; AT-Versand offen."
+    },
+    {
+      "id": "solarhandel-anker-x1-5335",
+      "date": "2026-11-29",
+      "price": 5923.66,
+      "shipping": null,
+      "note": "29.11.2026 · Gewählte 10-kWh-Anker-X1-Ausführung live geprüft, 20 % USt. und Lagerstatus bestätigt; AT-Fracht offen."
+    },
+    {
+      "id": "actec-trina-558-1024",
+      "date": "2026-11-29",
+      "price": 5986.8,
+      "shipping": 175,
+      "note": "29.11.2026 · ACTEC-Variante auf Lager; 20 % USt. und 175 € Österreich-Spedition bestätigt. Netzladen laut Trina nur Sicherheitsfunktion."
+    },
+    {
+      "id": "actec-trina-744-1024-large",
+      "date": "2026-11-29",
+      "price": 4078.8,
+      "shipping": 175,
+      "note": "29.11.2026 · ACTEC-Variante auf Lager; 20 % USt. und 175 € Österreich-Spedition bestätigt. Netzladen laut Trina nur Sicherheitsfunktion."
+    },
+    {
+      "id": "actec-trina-1023-1024-large",
+      "date": "2026-11-29",
+      "price": 4798.8,
+      "shipping": 175,
+      "note": "29.11.2026 · ACTEC-Variante auf Lager; 20 % USt. und 175 € Österreich-Spedition bestätigt. Netzladen laut Trina nur Sicherheitsfunktion."
+    },
+    {
+      "id": "pvmarkt-fronius-byd-564-1024",
+      "date": "2026-11-29",
+      "price": 7546.8,
+      "shipping": null,
+      "note": "29.11.2026 · Exakte Produktseite erneut geprüft: 20 % USt. und Lagerstatus bestätigt; Österreich-Versand/Spedition offen."
+    },
+    {
+      "id": "pvmarkt-huawei-564",
+      "date": "2026-11-29",
+      "price": 7006.8,
+      "shipping": null,
+      "note": "29.11.2026 · Exakte Produktseite erneut geprüft: 20 % USt. und Lagerstatus bestätigt; Österreich-Versand/Spedition offen."
+    },
+    {
+      "id": "lumix-deye-846-1024-bitumen",
+      "date": "2026-11-29",
+      "price": 6341.88,
+      "shipping": 269,
+      "note": "29.11.2026 · Exakte 10,24-kWh-Bitumenvariante live geprüft; 20 % USt., Verfügbarkeit und 269 € Österreich-Spedition bestätigt."
+    },
+    {
+      "id": "lumix-deye-1034-1024-bitumen",
+      "date": "2026-11-29",
+      "price": 6873.04,
+      "shipping": 269,
+      "note": "29.11.2026 · Exakte 10,24-kWh-Bitumenvariante live geprüft; 20 % USt., Verfügbarkeit und 269 € Österreich-Spedition bestätigt."
     }
   ],
   "research": {
-    "checked": "2026-11-22",
-    "text": "Recherche am 22.11.2026 in mehreren voneinander unabhängigen Runden: österreichische Fachhändler und Hersteller (ACTEC, Solarvie, PVmarkt, Tepto, Solarhandel24, Lumix), Solarangebote und exakte Varianten direkt auf Händlerseiten, außerdem Idealo.at, Geizhals, Auspreiser, eBay und Kaufland-Suche. Amazon.de einschließlich Marketplace wurde direkt live gesucht, blockiert diese Browser-Sitzung jedoch mit einer Meldung, dass Client/Sitzung nicht unterstützt wird; deshalb keine Amazon-Variante als aktuelles Angebot übernommen. Preisvergleichstreffer nur dann aktuell geführt, wenn die konkrete Speicher-/Modulvariante und Verfügbarkeit direkt oder belastbar bestätigt sind. Die aktuelle Hauptansicht enthält nur Sets mit mindestens 5.000 Wp tatsächlich gelieferter Module; größere Anlagen bleiben im Filter „Größere Anlagen“, nicht verifizierbare Angebote im Archiv. Österreich-Endpreise stehen nur dort, wo Steuer und Versand für die exakte Variante bestätigt sind; unbekannte Versandkosten bleiben offen. Für Bitumendächer wurden getrennte Materialoptionen für geneigte und flache Dächer erneut geprüft; keine Montagekosten sind in Setpreise eingerechnet.",
+    "checked": "2026-11-29",
+    "text": "Recherche am 29.11.2026 in mehreren unabhängigen Runden: österreichische Fachhändler und Hersteller (ACTEC, Solarvie, PVmarkt, Lumix, Solarhandel24, Online-Batterien/Geizhals), exakte Varianten und verfügbare Speicherstufen direkt geprüft; außerdem Idealo.at, Geizhals, eBay, Kaufland und Amazon.de einschließlich Marketplace gezielt nach Sets mit mindestens 5.000 Wp und rund 10 kWh durchsucht. Elf konkrete Konfigurationen sind aktuell in den Angebotsfiltern: sieben ungefähr 5-kWp-Sets und vier größere Alternativen; nur Varianten mit tatsächlich ausgewiesener PV-Leistung über 5.000 Wp. Nicht verifizierbare oder nicht mehr belegte Datensätze bleiben als veraltet archiviert, alte Preise/Verläufe unverändert. Vollständige Österreich-Endpreise nur bei bestätigter Umsatzsteuer und Versand der exakten Variante. Bei den Solarvie-, Anker- und PVmarkt-Angeboten ist Österreich-Versand offen; bei ACTEC und Lumix Deye sind Produktpreis und bestätigte Österreich-Spedition getrennt ausgewiesen. Amazon.de lieferte in dieser Sitzung keinen belastbar prüfbaren passenden Gesamtpreis/Marketplace-Verkäufer; eBay/Kaufland/Idealo-Treffer mit ungeklärter Variante, Preis oder Versand werden nicht als aktuelle Angebote geführt. Geneigte Bitumen- und Bitumen-Flachdachoptionen sind getrennt ausgewiesen; Materialpreise zählen nicht zum Setpreis, Ballast/Versand/Montage bleiben offen, sofern nicht ausdrücklich nachgewiesen.",
     "notes": [
       {
         "label": "Amazon.de: Suche und Marketplace in dieser Browser-Sitzung nicht vollständig zugänglich",
@@ -3367,6 +3709,42 @@
       {
         "label": "22.11.2026 · Geizhals/Idealo und Fachhändlersuche erneut abgeglichen; Preisvergleichs- und Landingpage-Angaben allein gelten nicht als exakter Variantenpreis. Growatt/Idealo-Eintrag bleibt archiviert, bis Händlerseite, Stückliste, Bestand und AT-Versand belegbar sind.",
         "url": "https://www.idealo.at/preisvergleich/Liste/124172761/photovoltaikanlage-5kw.html"
+      },
+      {
+        "label": "29.11.2026 · Lumix Deye 8-kWp-Set: genaue 18×470-Wp/10,24-kWh-/Bitumenvariante, Zubehör und Preis live geprüft",
+        "url": "https://lumix-pvshop.at/products/pv-anlage-8-kwp-komplettset-deye?variant=59172844536139"
+      },
+      {
+        "label": "29.11.2026 · Lumix Deye 10-kWp-Set: genaue 22×470-Wp/10,24-kWh-/Bitumenvariante, Zubehör und Preis live geprüft",
+        "url": "https://lumix-pvshop.at/products/pv-anlage-10-kwp-komplettset-deye?variant=59172847845707"
+      },
+      {
+        "label": "Lumix Deye 8 kWp: Trina-Stückliste, 10,24-kWh-Stufe und K2-Dachart",
+        "url": "https://lumix-pvshop.at/products/pv-anlage-8-kwp-komplettset-deye"
+      },
+      {
+        "label": "Lumix Deye 10 kWp: 22 × 470 Wp, 10,24-kWh-Speicherstufe und Bitumen-K2",
+        "url": "https://lumix-pvshop.at/products/pv-anlage-10-kwp-komplettset-deye"
+      },
+      {
+        "label": "Deye SE-F5 Pro: 5,12 kWh je Gerät, 90 % empfohlene DoD, IP21 und Temperatur",
+        "url": "https://deye.com/wp-content/uploads/2026/02/deye-se-f5-pro-serie_broschure-20260203v1.0-deutsch.pdf"
+      },
+      {
+        "label": "Lumix Österreich-Versandstaffel: Komplettanlagen, 500–900 kg 269 € inkl. USt.",
+        "url": "https://lumix-pvshop.at/pages/versand-lieferung"
+      },
+      {
+        "label": "29.11.2026 · Geizhals Österreich zeigt Online-Batterien 5-kW-Growatt-Hybrid + 10,2-kWh-Speicher für 5.109,48 € zzgl. 192 € Versand, aber dies ist der Wechselrichter-/Speicherartikel, keine belegte PV-Modullieferung; daher kein vollständiges Setangebot.",
+        "url": "https://geizhals.at/growatt-sph-5000tl3-bh-up-a2797911.html"
+      },
+      {
+        "label": "Online-Batterien 5,59-kWp-Komplettpaket ohne Speicher: Stückliste widersprüchlich (13 × 440 W wären 5,72 kWp, Produkt nennt 5,59); Speicher/AT-Endpreis nicht sauber auswählbar, deshalb nicht aufgenommen.",
+        "url": "https://online-batterien.at/b2b/13238/growatt-5kwp-pv-anlage-ohne-speicher-mit-sph5000tl3-bh-up"
+      },
+      {
+        "label": "29.11.2026 · ACTEC 5-kWp-Kategorie: verfügbare Angebote geprüft; 5,58-kWp Trina-Set im Hauptfilter, 4,65-kWp Varianten wegen Mindestgrenze ausgeschlossen.",
+        "url": "https://actec.eu/at/pv-komplettsets/pv-anlage-5-kwp.html"
       }
     ]
   }
