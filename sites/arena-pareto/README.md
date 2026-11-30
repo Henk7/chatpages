@@ -1,6 +1,6 @@
 # AI Pareto Explorer
 
-A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel and Arena WebDev. Each benchmark uses its own score scale.
+A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel and Arena WebDev, plus ten standalone coding benchmark charts. Each benchmark uses its own score scale.
 
 ## Agent Arena snapshot
 
@@ -39,6 +39,15 @@ The explorer is an independent reproduction of public Arena and AgentDuel data a
 - `coding-data.json` holds the full ranked snapshot. `coding.js` draws a separate interactive chart and searchable table for code-only agent tasks.
 - To refresh, capture the full coding leaderboard and Pareto view from one generation; retain missing and preliminary values, update the source frontier and capture date, then bump the cache versions in `index.html` and `coding.js`. This is a dated snapshot, not a live feed.
 
+## Standalone coding benchmark charts
+
+The page adds one interactive Pareto chart for each of these coding benchmarks: Aider Polyglot, SWE-bench Verified, SWE-bench Pro V2, SWE-bench Multilingual, SWE-bench Multimodal, Terminal-Bench 4.0, LiveCodeBench, BigCodeBench, HumanEval+ and MBPP+.
+
+- `coding-benchmarks.json` stores the dated score and cost snapshots, source links and a note describing each x-axis metric. `coding-benchmarks.js` builds the charts, model tables and tooltips.
+- Cost per run or per task is used where the benchmark source publishes it. LiveCodeBench, BigCodeBench, HumanEval+ and MBPP+ use the public output-token price per million tokens as a proxy; those x-axes are not benchmark execution costs.
+- Each chart calculates its frontier only from the plotted rows. Source snapshots and harnesses differ, and score scales and cost measures should not be compared across charts.
+- To refresh a chart, capture a new set of scores and its stated cost basis, update the source date and links, and then bump both coding benchmark cache versions in `index.html`. These snapshots do not update automatically.
+
 ## AgentDuel comparison
 
 The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated November 30, 2026, at 07:20 UTC (08:20 CET). Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
@@ -50,11 +59,11 @@ The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard>
 
 ## WebDev comparison
 
-The fourth chart is a separate Arena WebDev overall leaderboard snapshot for November 23, 2026. The full model/cost table was captured November 24; the current 13-model published frontier and its prices were checked November 29. Other non-frontier costs retain the November 24 capture date. WebDev ratings use their own scale.
+The Arena WebDev chart is a separate overall leaderboard snapshot for November 23, 2026. The full model/cost table was captured November 24; the current 13-model published frontier and its prices were checked November 29. Other non-frontier costs retain the November 24 capture date. WebDev ratings use their own scale.
 
 - `webdev-data.json` contains all 163 ranked models: 114 have published costs and are plotted, while the other 49 remain in the searchable table as N/A. Arena also lists one unranked AutoEval entry, which is not included.
 - The current 13-model frontier membership is copied from Arena's WebDev Pareto view and stored in `sourceFrontier`. Do not recompute it from displayed prices: Arena rounds values to cents and unrounded prices can distinguish entries that look equal.
 - `webdev.js` draws the labels and source frontier, builds the table, and supports highlighting, pan, pinch, zoom, Fit and full-screen mode.
 - To update the snapshot, capture the full overall leaderboard and Pareto view together. Update the board date, capture time, all values, missing costs and source frontier, then bump the data and script cache versions. Check that all plotted labels remain visible and the published frontier agrees.
 
-The four charts are dated snapshots; they do not refresh automatically.
+The Arena, WebDev, AgentDuel and coding benchmark charts are dated snapshots; they do not refresh automatically.
