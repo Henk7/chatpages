@@ -687,9 +687,9 @@
         $("#snapshot-strip").innerHTML = `
           <span><i class="snapshot-dot" aria-hidden="true"></i><strong>${data.length} models with cost data</strong></span>
           <span><strong>${sessions}</strong> Arena sessions</span>
-          <span>Leaderboard date <strong>${meta.pageDate}</strong></span>\n          <span>Full table captured <strong>${meta.capturedDate}</strong></span>\n          <span>Published frontier checked <strong>${meta.frontierCapturedAt}</strong></span>
+          <span>Leaderboard date <strong>${meta.pageDate}</strong></span>\n          <span>Full table captured <strong>${meta.capturedDate}</strong></span>\n          <span>Cost availability checked <strong>${meta.costAvailabilityCheckedAt}</strong></span>\n          <span>Published frontier checked <strong>${meta.frontierCapturedAt}</strong></span>
         `;
-        $("#snapshot-note").innerHTML = `Arena's Agent leaderboard showed <strong>${meta.boardModels} models</strong> and ${sessions} sessions, dated <strong>${meta.pageDate}</strong>. Full table captured ${meta.capturedDate}: ${data.length} models have a cost and appear on the chart; ${missing} lack a published cost and are listed as N/A. The published frontier prices were checked ${meta.frontierCapturedAt}; non-frontier costs retain their full-table capture date, shown per row in the CSV. The green line follows Arena’s published frontier, which may use unrounded values. Costs cover the last 14 days. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
+        $("#snapshot-note").innerHTML = `Arena's Agent leaderboard showed <strong>${meta.boardModels} models</strong> and ${sessions} sessions, dated <strong>${meta.pageDate}</strong>. Rankings were captured ${meta.capturedDate}; cost availability was rechecked ${meta.costAvailabilityCheckedAt}: ${data.length} models have a published cost and appear on the chart; ${missing} lack a published cost and are listed as N/A. The published frontier prices were checked ${meta.frontierCapturedAt}; non-frontier costs retain their full-table capture date, shown per row in the CSV. The green line follows Arena’s published frontier, which may use unrounded values. Costs cover the last 14 days. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
       }
     function renderFrontier() {
         const holder = $("#frontier-list");
@@ -1135,7 +1135,7 @@
         URL.revokeObjectURL(url);
       });
 
-      fetch("./data.json?v=20261129")
+      fetch("./data.json?v=20261130")
         .then((response) => { if (!response.ok) throw new Error("Could not load the model snapshot."); return response.json(); })
         .then((snapshot) => {
           allData = snapshot.records;
@@ -1160,9 +1160,9 @@
         });
     })();
   </script>
-  <script src="./agentduel.js?v=20261129a"></script>
+  <script src="./agentduel.js?v=20261130a"></script>
   <script src="./webdev.js?v=20261129a"></script>
-<script src="./coding.js?v=20261129a"></script>
+<script src="./coding.js?v=20261130a"></script>
   <script>
     (() => {
       const charts = [
