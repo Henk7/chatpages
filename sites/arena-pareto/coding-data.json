@@ -5,7 +5,7 @@
   "capturedAt": "November 24, 2026",
   "sessions": 1064228,
   "rankedModels": 69,
-  "withoutCost": 9,
+  "withoutCost": 13,
   "metric": "Coding Index; median cost per task (P50, last 14 days)",
   "currency": "USD",
   "sourceFrontier": [
@@ -28,30 +28,30 @@
       "rank": 1,
       "model": "Claude Fable 5.2 (Max)",
       "score": 1487,
-      "cost": 29.76,
-      "costCapturedAt": "2026-11-29"
+      "cost": 28.55,
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 2,
       "model": "Claude Opus 5.5 (Max)",
       "score": 1380,
-      "cost": 8.29,
-      "costCapturedAt": "2026-11-29"
+      "cost": 7.99,
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 3,
       "model": "Claude Sonnet 5.5 (Max)",
       "score": 1329,
-      "cost": 8.64,
-      "costCapturedAt": "2026-11-24"
+      "cost": null,
+      "costCapturedAt": ""
     },
     {
       "rank": 4,
       "model": "Gemini 4 Neon (xHigh)",
       "score": 1327,
-      "cost": 4.36,
+      "cost": 4.38,
       "preliminary": true,
-      "costCapturedAt": "2026-11-29"
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 5,
@@ -71,8 +71,8 @@
       "rank": 7,
       "model": "Gemini 4 Carbon (High)",
       "score": 1291,
-      "cost": 2.52,
-      "costCapturedAt": "2026-11-24"
+      "cost": null,
+      "costCapturedAt": ""
     },
     {
       "rank": 8,
@@ -85,8 +85,8 @@
       "rank": 9,
       "model": "GPT-6.1 Terra (Max)",
       "score": 1275,
-      "cost": 1.7,
-      "costCapturedAt": "2026-11-29"
+      "cost": 1.68,
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 10,
@@ -106,8 +106,8 @@
       "rank": 12,
       "model": "Claude Sonnet 5.5 (High)",
       "score": 1244,
-      "cost": 1.34,
-      "costCapturedAt": "2026-11-29"
+      "cost": 1.32,
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 13,
@@ -120,16 +120,16 @@
       "rank": 14,
       "model": "GPT-6.1 Sol (Medium)",
       "score": 1232,
-      "cost": 0.85,
-      "costCapturedAt": "2026-11-29"
+      "cost": 0.81,
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 15,
       "model": "Gemini 4 Hydrogen (xHigh)",
       "score": 1229,
-      "cost": 2.49,
+      "cost": null,
       "preliminary": true,
-      "costCapturedAt": "2026-11-24"
+      "costCapturedAt": ""
     },
     {
       "rank": 16,
@@ -156,9 +156,9 @@
       "rank": 19,
       "model": "Hy4",
       "score": 1203,
-      "cost": 0.52,
+      "cost": 0.51,
       "preliminary": true,
-      "costCapturedAt": "2026-11-29"
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 20,
@@ -180,7 +180,7 @@
       "model": "GPT-6.1 Terra (Medium)",
       "score": 1190,
       "cost": 0.22,
-      "costCapturedAt": "2026-11-29"
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 23,
@@ -237,7 +237,7 @@
       "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
       "score": 1127,
       "cost": 0.2,
-      "costCapturedAt": "2026-11-29"
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 31,
@@ -251,7 +251,7 @@
       "model": "GPT-6 Luna (Max)",
       "score": 1122,
       "cost": 0.14,
-      "costCapturedAt": "2026-11-29"
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 33,
@@ -299,8 +299,8 @@
       "rank": 39,
       "model": "MiMo-V2.6-Flash",
       "score": 1100,
-      "cost": 0.1,
-      "costCapturedAt": "2026-11-29"
+      "cost": 0.09,
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 40,
@@ -314,7 +314,7 @@
       "model": "Muse Ember (Max)",
       "score": 1093,
       "cost": 0.02,
-      "costCapturedAt": "2026-11-29"
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 42,
@@ -369,8 +369,8 @@
       "rank": 49,
       "model": "Step 5 Preview",
       "score": 1061,
-      "cost": 2.14,
-      "costCapturedAt": "2026-11-24"
+      "cost": null,
+      "costCapturedAt": ""
     },
     {
       "rank": 50,
@@ -391,7 +391,7 @@
       "model": "GPT-6 Luna (Low)",
       "score": 1034,
       "cost": 0.01,
-      "costCapturedAt": "2026-11-29"
+      "costCapturedAt": "2026-11-30"
     },
     {
       "rank": 53,
@@ -513,5 +513,6 @@
       "costCapturedAt": "2026-11-24"
     }
   ],
-  "frontierCapturedAt": "November 29, 2026"
+  "frontierCapturedAt": "November 30, 2026",
+  "costAvailabilityCheckedAt": "November 30, 2026"
 }
