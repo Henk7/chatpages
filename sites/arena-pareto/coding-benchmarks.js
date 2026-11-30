@@ -189,6 +189,7 @@
     .then((response) => { if (!response.ok) throw new Error("Could not load the coding benchmark snapshots."); return response.json(); })
     .then((data) => {
       data.benchmarks.forEach(makeCard);
+      document.dispatchEvent(new Event("codingbenchmarksready"));
       const note = document.getElementById("coding-benchmark-note");
       if (note) note.textContent = data.benchmarks.length + " independent coding benchmark charts. Each chart uses its own score scale and shows its cost basis.";
     })
