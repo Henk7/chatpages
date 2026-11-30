@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f6f7">
-  <meta name="description" content="Compare dated Arena and AgentDuel snapshots with ten separate Pareto charts for coding benchmarks.">
+  <meta name="description" content="Compare dated Arena, coding-only, WebDev and AgentDuel snapshots.">
   <title>AI Pareto Explorer · Arena, coding and AgentDuel</title>
   <style>
     :root {
@@ -235,36 +235,6 @@
     .chart-card:is(:fullscreen, .chart-expanded) .developer-highlight-head { margin-bottom: 4px; }
     .chart-card:is(:fullscreen, .chart-expanded) .developer-chips { flex-wrap: nowrap; overflow-x: auto; padding: 2px 1px 4px; scrollbar-width: thin; }
     .icon-button:focus-visible { outline: 3px solid #8ba2fb; outline-offset: 2px; }
-    .coding-benchmark-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
-    .benchmark-method-note { margin: 0 0 16px; color: #526168; font-size: .9rem; }
-    .benchmark-source { padding: 0 24px 16px; }
-    .benchmark-source .button { margin: 0 7px 6px 0; }
-    .benchmark-chart-wrap { padding: 0 12px; }
-    .benchmark-plot-scroll { overflow-x: auto; overscroll-behavior-x: contain; background: var(--plot); }
-    .benchmark-plot { display: block; width: 100%; height: 480px; overflow: visible; }
-    .bench-grid-line { stroke: var(--plot-grid); stroke-width: 1; }
-    .bench-axis-line { stroke: #829097; stroke-width: 1.2; }
-    .bench-axis-tick { fill: #bfcbce; font-size: 12px; font-variant-numeric: tabular-nums; }
-    .bench-axis-title { fill: #f2f5f3; font-size: 14px; font-weight: 760; }
-    .bench-frontier-line { fill: none; stroke: #9ed54b; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
-    .bench-point { cursor: pointer; outline: none; }
-    .bench-point circle { fill: #d87954; stroke: #f5c1a8; stroke-width: 1.4; transition: r .12s ease, stroke-width .12s ease; }
-    .bench-point.is-frontier circle { fill: #9ed54b; stroke: #efffc8; }
-    .bench-point:hover circle, .bench-point:focus circle { stroke: #fff; stroke-width: 3; filter: drop-shadow(0 0 4px rgba(255,255,255,.4)); }
-    .bench-model-label { fill: #f2f6f3; font-size: 11px; font-weight: 720; pointer-events: none; }
-    .benchmark-count { margin-top: 4px !important; font-size: .8rem !important; }
-    .benchmark-tooltip { min-height: 46px; }
-    .coding-benchmark-card .coding-details { padding-top: 14px; }
-    .coding-benchmark-card .coding-list > summary { margin-bottom: 11px; }
-    .chart-card:is(:fullscreen, .chart-expanded) .benchmark-plot-scroll { width: 100%; height: 100%; overflow: auto; }
-    .chart-card:is(:fullscreen, .chart-expanded) .benchmark-plot { width: 100%; height: 100%; min-height: 380px; }
-    @media (max-width: 760px) {
-      .benchmark-source { padding: 0 16px 13px; }
-      .benchmark-chart-wrap { padding: 0 2px; }
-      .benchmark-plot { width: 760px; height: 430px; }
-      .benchmark-tooltip { padding: 12px 13px; }
-    }
-    @media (max-width: 430px) { .benchmark-plot { width: 760px; height: 410px; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
   </style>
 </head>
@@ -278,7 +248,7 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
-      <p class="intro">Compare Arena and AgentDuel snapshots alongside ten standalone coding benchmark charts. Every chart uses its benchmark’s own score scale and shows how its published cost data is measured.</p>
+      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots. Each chart uses its own score scale and reported cost measure.</p>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
@@ -370,14 +340,6 @@
         </table><div id="coding-empty" class="empty-state">No models match that search.</div></div>
         </details>
       </div>
-    </section>
-
-    <section class="section" aria-labelledby="coding-benchmark-heading">
-      <div class="section-heading">
-        <div><h2 id="coding-benchmark-heading">Other coding benchmarks</h2><p id="coding-benchmark-note" role="status" aria-live="polite">Loading separate benchmark charts…</p></div>
-      </div>
-      <p class="benchmark-method-note">Each chart has its own score scale. Where a source reports cost per run or per task, that measure is used; HumanEval+, MBPP+, LiveCodeBench and BigCodeBench use the published API output rate per million tokens because comparable run-cost data is unavailable. Those price-rate charts are proxies, not benchmark execution costs.</p>
-      <div id="coding-benchmark-grid" class="coding-benchmark-grid"></div>
     </section>
 
     <section class="section card chart-card" id="agentduel" aria-labelledby="duel-chart-title">
@@ -1201,7 +1163,6 @@
   <script src="./agentduel.js?v=20261130a"></script>
   <script src="./webdev.js?v=20261129a"></script>
 <script src="./coding.js?v=20261130a"></script>
-  <script src="./coding-benchmarks.js?v=20261130a"></script>
   <script>
     (() => {
       const charts = [
@@ -1244,15 +1205,6 @@
         chart.card.classList.add("chart-expanded");
         sync();
       }
-      document.addEventListener("codingbenchmarksready", () => {
-        for (const card of document.querySelectorAll("[data-benchmark-card]")) {
-          if (charts.some((chart) => chart.card === card)) continue;
-          const button = card.querySelector(".fullscreen-toggle");
-          const heading = card.querySelector("h2");
-          if (button && heading) charts.push({ card, button, name: heading.textContent.replace(" Pareto chart", "") });
-        }
-        sync();
-      });
       for (const chart of charts) {
         chart.button.addEventListener("click", () => isOpen(chart) ? close(chart) : open(chart));
       }
