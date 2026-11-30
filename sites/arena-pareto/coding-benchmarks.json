@@ -783,11 +783,6 @@
           "cost": 12
         },
         {
-          "model": "DeepSeek-Coder-V2 236B",
-          "score": 75.1,
-          "cost": 1.1
-        },
-        {
           "model": "Claude 3.5 Sonnet",
           "score": 74.3,
           "cost": 15
