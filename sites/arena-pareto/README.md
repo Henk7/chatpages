@@ -7,9 +7,9 @@ A mobile-friendly explorer of dated snapshots from the overall and coding-only A
 - Source: <https://arena.ai/leaderboard/agent/pareto>
 - Arena board date: November 22, 2026; captured November 24, 2026
 - Metric: Agent Arena Index, plotted against median task cost (50th percentile, last 14 days)
-- 69 ranked models; 63 with task costs are plotted; six without a cost remain in the table as N/A
+- 69 ranked models; 61 with published costs are plotted; eight without a cost remain in the table as N/A. Cost availability was rechecked November 30, 2026.
 - Sessions displayed by Arena: 3,175,883
-- The chart uses Arena's published 15-model cost frontier. Its current frontier prices were checked November 29, 2026; non-frontier costs retain the November 24 full-table capture. The CSV includes each cost capture date.
+- The chart uses Arena's published 14-model cost frontier. Frontier prices and cost availability were checked November 30, 2026; non-frontier costs retain the November 24 full-table capture. The CSV includes each cost capture date.
 
 Arena has replaced the earlier net-improvement percentage with the Agent Arena Index; the two metrics are not interchangeable. `data.json` stores the complete ranked table, preliminary status and the source-published cost frontier. Frontier membership is preserved from Arena instead of inferred from values rounded on screen. GPT-6.2 Astra, GPT-6.2 Sol and Inkling 2 Mini are included.
 
@@ -34,16 +34,16 @@ The explorer is an independent reproduction of public Arena and AgentDuel data a
 - Source: <https://arena.ai/leaderboard/agent/code/pareto>
 - Arena board date: November 22, 2026; captured November 24, 2026
 - Metric: Coding Index against median task cost (50th percentile, last 14 days)
-- 69 ranked models; 60 with cost data are plotted and nine without costs remain in the model table as N/A
-- The current chart uses Arena’s published 13-model source frontier, checked November 29, 2026. Keep membership exactly as published instead of recomputing it from rounded prices; non-frontier costs retain their November 24 capture date. Coding scores are on a separate scale from the overall Agent Arena Index and WebDev.
+- 69 ranked models; 56 with published costs are plotted and 13 without costs remain in the model table as N/A. Cost availability was rechecked November 30, 2026.
+- The current chart uses Arena’s published 13-model source frontier, checked November 30, 2026. Keep membership exactly as published instead of recomputing it from rounded prices; non-frontier costs retain their November 24 capture date. Coding scores are on a separate scale from the overall Agent Arena Index and WebDev.
 - `coding-data.json` holds the full ranked snapshot. `coding.js` draws a separate interactive chart and searchable table for code-only agent tasks.
 - To refresh, capture the full coding leaderboard and Pareto view from one generation; retain missing and preliminary values, update the source frontier and capture date, then bump the cache versions in `index.html` and `coding.js`. This is a dated snapshot, not a live feed.
 
 ## AgentDuel comparison
 
-The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated November 29, 2026, at 15:20 UTC. Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
+The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated November 30, 2026, at 07:20 UTC (08:20 CET). Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
 
-- `agentduel-data.json` contains 12 ranked models and no provisional models in this generation. Qwen 4 Max is rank 3, Gemini 4 Neon rank 4, GPT-6.2 Astra rank 5, and GPT-6.2 Sol rank 11.
+- `agentduel-data.json` contains 12 ranked models and no provisional models in this generation. Gemini 4 Neon is rank 3, Qwen 4 Max rank 4, GPT-6.2 Astra rank 6, GPT-6.2 Sol rank 10, and MiMo-V2.6 Flash rank 11.
 - `agentduel.js` draws a second independent, pannable and zoomable SVG and builds its table. The frontier is calculated only from ranked models.
 - To refresh it, capture a single current leaderboard generation; update its timestamp and all model values, retaining provisional status and missing values faithfully. Bump the `agentduel-data.json` cache version in `agentduel.js` and the `agentduel.js` cache version in `index.html`. Verify the frontier against the corresponding AgentDuel median-cost view.
 - These are dated snapshots, not automatic live feeds. The benchmarks use different tasks and scores and should not be interpreted as a shared scale.
