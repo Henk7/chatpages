@@ -1,0 +1,818 @@
+{
+  "snapshotDate": "2026-11-30",
+  "benchmarks": [
+    {
+      "id": "aider-polyglot",
+      "title": "Aider Polyglot",
+      "snapshot": "Aider leaderboard; selected runs dated June–August 2025",
+      "scoreLabel": "Percent correct",
+      "costLabel": "Cost for all 225 tasks (USD)",
+      "costUnit": "full 225-task run",
+      "costBasis": "Aider publishes the total API cost for each complete 225-exercise run. These totals are benchmark-run costs, not per-task prices.",
+      "sourceLabel": "Aider Polyglot leaderboard",
+      "sourceUrl": "https://aider.chat/docs/leaderboards/",
+      "records": [
+        {
+          "model": "GPT-5 high",
+          "score": 88,
+          "cost": 29.0829
+        },
+        {
+          "model": "GPT-5 medium",
+          "score": 86.7,
+          "cost": 17.693
+        },
+        {
+          "model": "o3-pro high",
+          "score": 84.9,
+          "cost": 146.3249
+        },
+        {
+          "model": "Gemini 2.5 Pro (32k think)",
+          "score": 83.1,
+          "cost": 49.8822
+        },
+        {
+          "model": "GPT-5 low",
+          "score": 81.3,
+          "cost": 10.3713
+        },
+        {
+          "model": "o3 high",
+          "score": 81.3,
+          "cost": 21.2259
+        },
+        {
+          "model": "Grok 4 high",
+          "score": 79.6,
+          "cost": 59.6182
+        },
+        {
+          "model": "Gemini 2.5 Pro (default)",
+          "score": 79.1,
+          "cost": 45.6
+        }
+      ]
+    },
+    {
+      "id": "swe-verified",
+      "title": "SWE-bench Verified",
+      "snapshot": "Vals AI; 1 September 2026 (archived benchmark)",
+      "scoreLabel": "Resolved tasks",
+      "costLabel": "Cost per test (USD)",
+      "costUnit": "USD per task",
+      "costBasis": "Vals AI ran these models with Mini-SWE-agent and reports average cost per test. The benchmark is archived; no new model releases are being tested.",
+      "sourceLabel": "Vals AI SWE-bench Verified",
+      "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
+      "records": [
+        {
+          "model": "Claude Opus 5",
+          "score": 97,
+          "cost": 1.29
+        },
+        {
+          "model": "DeepSeek V4 Pro 0813",
+          "score": 96.4,
+          "cost": 0.1
+        },
+        {
+          "model": "GPT-5.6 Sol",
+          "score": 96.2,
+          "cost": 1.15
+        },
+        {
+          "model": "Grok 4.6",
+          "score": 95.6,
+          "cost": 0.78
+        },
+        {
+          "model": "GPT-5.6 Terra",
+          "score": 95.4,
+          "cost": 0.4
+        },
+        {
+          "model": "GLM 5.3",
+          "score": 95.4,
+          "cost": 0.34
+        },
+        {
+          "model": "Claude Fable 5",
+          "score": 95,
+          "cost": 2.05
+        },
+        {
+          "model": "Kimi K3",
+          "score": 93.4,
+          "cost": 0.76
+        },
+        {
+          "model": "GPT-5.6 Luna",
+          "score": 93,
+          "cost": 0.04
+        },
+        {
+          "model": "GLM 5.3 Flash",
+          "score": 92,
+          "cost": 0.02
+        },
+        {
+          "model": "DeepSeek V4 Flash 0731",
+          "score": 88.8,
+          "cost": 0.01
+        },
+        {
+          "model": "Claude Opus 4.8 (Mini-SWE-agent)",
+          "score": 88.6,
+          "cost": 1.92
+        },
+        {
+          "model": "Grok 4.5",
+          "score": 86.6,
+          "cost": 0.54
+        },
+        {
+          "model": "Muse Spark 1.2",
+          "score": 86.6,
+          "cost": 0.55
+        },
+        {
+          "model": "Qwen 3.8 27B",
+          "score": 86,
+          "cost": 1.08
+        },
+        {
+          "model": "Qwen 3.8 Max",
+          "score": 85.6,
+          "cost": 1.13
+        },
+        {
+          "model": "GLM 5.2",
+          "score": 82.8,
+          "cost": 0.71
+        },
+        {
+          "model": "GPT-5.5",
+          "score": 82.6,
+          "cost": 1.36
+        },
+        {
+          "model": "Inkling Small",
+          "score": 82.2,
+          "cost": 0.13
+        },
+        {
+          "model": "Muse Spark 1.1",
+          "score": 82,
+          "cost": 0.35
+        },
+        {
+          "model": "Claude Opus 4.7",
+          "score": 82,
+          "cost": 2.42
+        },
+        {
+          "model": "Gemini 3.7 Flash",
+          "score": 80.8,
+          "cost": 1.44
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "score": 80,
+          "cost": 2.19
+        },
+        {
+          "model": "Gemini 3.6 Flash",
+          "score": 79.6,
+          "cost": 1.19
+        },
+        {
+          "model": "Claude Sonnet 5",
+          "score": 79.6,
+          "cost": 1.49
+        },
+        {
+          "model": "Gemini 3.5 Flash",
+          "score": 78.8,
+          "cost": 0.95
+        }
+      ]
+    },
+    {
+      "id": "swe-pro-v2",
+      "title": "SWE-bench Pro V2",
+      "snapshot": "Fireworks index snapshot; 13 November 2026",
+      "scoreLabel": "Resolved tasks",
+      "costLabel": "Cost per task as published (USD)",
+      "costUnit": "USD per task",
+      "costBasis": "Fireworks labels the sparse cost figures as USD per task. The figures are shown as published; this cost field is not normalized to the Vals AI per-test methodology.",
+      "sourceLabel": "Scale AI score leaderboard",
+      "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+      "extraSourceLabel": "Fireworks cost table",
+      "extraSourceUrl": "https://fireworks.ai/specialized-intelligence-index/benchmarks/code-generation/swe-bench-pro-v2",
+      "records": [
+        {
+          "model": "Gemini 4 Argon",
+          "score": 99.2,
+          "cost": 991
+        },
+        {
+          "model": "Muse Wonder 1.0",
+          "score": 96.7,
+          "cost": 1232
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "score": 96.1,
+          "cost": 252
+        },
+        {
+          "model": "Claude Sonnet 5.5",
+          "score": 95.8,
+          "cost": 94
+        },
+        {
+          "model": "Muse Spark Open",
+          "score": 95,
+          "cost": 609
+        }
+      ]
+    },
+    {
+      "id": "swe-multilingual",
+      "title": "SWE-bench Multilingual",
+      "snapshot": "LLMBenchmark.ai; source read 19 November 2026",
+      "scoreLabel": "Resolved tasks",
+      "costLabel": "Reported cost per attempt (USD)",
+      "costUnit": "USD per attempt",
+      "costBasis": "Scores come from SWE-bench published results; cost per attempt is available for only some runs and is copied as reported by the source.",
+      "sourceLabel": "SWE-bench Multilingual score and cost table",
+      "sourceUrl": "https://llmbenchmark.ai/benchmarks/swe-bench-multilingual",
+      "records": [
+        {
+          "model": "Claude Opus 4.6",
+          "score": 72,
+          "cost": 0.663
+        },
+        {
+          "model": "Claude Opus 4.5",
+          "score": 70.7,
+          "cost": 0.8336
+        },
+        {
+          "model": "GLM 5",
+          "score": 69.7,
+          "cost": 0.6425
+        },
+        {
+          "model": "MiniMax M2.5",
+          "score": 68.3,
+          "cost": 0.1012
+        },
+        {
+          "model": "Kimi K2.5",
+          "score": 67.3,
+          "cost": 0.6928
+        },
+        {
+          "model": "Claude Sonnet 4.5",
+          "score": 67,
+          "cost": 0.6695
+        },
+        {
+          "model": "GPT-5.2",
+          "score": 66.7,
+          "cost": 0.5364
+        },
+        {
+          "model": "GPT-5.2 Codex",
+          "score": 66.3,
+          "cost": 0.6622
+        },
+        {
+          "model": "Claude Haiku 4.5",
+          "score": 64.7,
+          "cost": 0.3795
+        },
+        {
+          "model": "DeepSeek V3.2",
+          "score": 59,
+          "cost": 0.3838
+        },
+        {
+          "model": "GPT-5 Mini",
+          "score": 39.7,
+          "cost": 0.0516
+        }
+      ]
+    },
+    {
+      "id": "swe-multimodal",
+      "title": "SWE-bench Multimodal",
+      "snapshot": "Vals AI; 19 November 2026",
+      "scoreLabel": "Resolved tasks",
+      "costLabel": "Cost per test (USD)",
+      "costUnit": "USD per task",
+      "costBasis": "Vals AI ran Mini-SWE-agent with the benchmark's image inputs and reports average cost per test.",
+      "sourceLabel": "Vals AI SWE-bench Multimodal",
+      "sourceUrl": "https://www.vals.ai/benchmarks/swebench-multimodal",
+      "records": [
+        {
+          "model": "Claude Opus 5.5",
+          "score": 70.21,
+          "cost": 3.63
+        },
+        {
+          "model": "Claude Fable 5.2",
+          "score": 62.29,
+          "cost": 1.84
+        },
+        {
+          "model": "Claude Fable 5.1",
+          "score": 61.25,
+          "cost": 5.46
+        },
+        {
+          "model": "Claude Sonnet 5.5",
+          "score": 58.33,
+          "cost": 3.26
+        },
+        {
+          "model": "Gemini 4 Argon",
+          "score": 56.04,
+          "cost": 11.4
+        },
+        {
+          "model": "Wonder Full",
+          "score": 47.29,
+          "cost": 1.86
+        },
+        {
+          "model": "DeepSeek V4.1 Flash",
+          "score": 46.46,
+          "cost": 0.23
+        },
+        {
+          "model": "Wonder",
+          "score": 45.63,
+          "cost": 1.7
+        },
+        {
+          "model": "Kimi K3",
+          "score": 44.17,
+          "cost": 1.65
+        },
+        {
+          "model": "Claude Haiku 5.5",
+          "score": 43.96,
+          "cost": 0.7
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "score": 43.54,
+          "cost": 0.35
+        },
+        {
+          "model": "GPT-6 Astra",
+          "score": 43.33,
+          "cost": 1.81
+        },
+        {
+          "model": "Muse Spark 1.3 Max",
+          "score": 43.13,
+          "cost": 0.86
+        },
+        {
+          "model": "Inkling 2 Small",
+          "score": 43.13,
+          "cost": 0.3
+        },
+        {
+          "model": "Grok 4.7",
+          "score": 42.92,
+          "cost": 4.66
+        },
+        {
+          "model": "Qwen 3.8 Max",
+          "score": 42.5,
+          "cost": 0.99
+        },
+        {
+          "model": "MiMo V2.6 Pro",
+          "score": 41.25,
+          "cost": 0.12
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "score": 40.83,
+          "cost": 3.69
+        },
+        {
+          "model": "Step 5 Preview",
+          "score": 40.83,
+          "cost": 0.61
+        },
+        {
+          "model": "Inkling 2 Mini",
+          "score": 37.92,
+          "cost": 0.28
+        },
+        {
+          "model": "GPT-6 Luna",
+          "score": 37.5,
+          "cost": 0.03
+        },
+        {
+          "model": "MiniMax M3",
+          "score": 33.33,
+          "cost": 1.02
+        },
+        {
+          "model": "Mistral Large 4 Preview",
+          "score": 33.13,
+          "cost": 2.64
+        }
+      ]
+    },
+    {
+      "id": "terminal-bench-4",
+      "title": "Terminal-Bench 4.0",
+      "snapshot": "Vals AI; 19 November 2026",
+      "scoreLabel": "Task success",
+      "costLabel": "Cost per test (USD)",
+      "costUnit": "USD per task",
+      "costBasis": "Vals AI ran Mini-SWE-agent on Terminal-Bench 4.0 and reports average cost per test.",
+      "sourceLabel": "Vals AI Terminal-Bench 4.0",
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "records": [
+        {
+          "model": "Claude Fable 5.2",
+          "score": 65.15,
+          "cost": 14.56
+        },
+        {
+          "model": "Claude Opus 5.5",
+          "score": 65.15,
+          "cost": 12.04
+        },
+        {
+          "model": "Claude Sonnet 5.5",
+          "score": 64.14,
+          "cost": 10.75
+        },
+        {
+          "model": "Kimi K3.1 Pro",
+          "score": 63.64,
+          "cost": 4.57
+        },
+        {
+          "model": "GPT-6.2 Astra",
+          "score": 63.13,
+          "cost": 4.69
+        },
+        {
+          "model": "Gemini 4 Carbon",
+          "score": 63.13,
+          "cost": 7.45
+        },
+        {
+          "model": "Gemini 4 Neon",
+          "score": 61.62,
+          "cost": 6.42
+        },
+        {
+          "model": "GPT-6.2 Sol",
+          "score": 60.61,
+          "cost": 1.13
+        },
+        {
+          "model": "GPT-6 Astra",
+          "score": 59.6,
+          "cost": 9.58
+        },
+        {
+          "model": "Claude Fable 5.1",
+          "score": 58.08,
+          "cost": 17.18
+        },
+        {
+          "model": "Wonder Full",
+          "score": 58.08,
+          "cost": 10.53
+        },
+        {
+          "model": "Gemini 4 Argon",
+          "score": 57.58,
+          "cost": 17.64
+        },
+        {
+          "model": "GPT-6.1 Sol",
+          "score": 55.05,
+          "cost": 1.72
+        },
+        {
+          "model": "Gemini 4 Hydrogen",
+          "score": 54.04,
+          "cost": 7.56
+        },
+        {
+          "model": "Claude Opus 5",
+          "score": 53.53,
+          "cost": 18.6
+        },
+        {
+          "model": "GPT-6.1 Terra",
+          "score": 49.49,
+          "cost": 2.16
+        },
+        {
+          "model": "Wonder",
+          "score": 49.49,
+          "cost": 14.66
+        },
+        {
+          "model": "Qwen 4 Max",
+          "score": 48.48,
+          "cost": 3.9
+        },
+        {
+          "model": "GPT-6 Sol",
+          "score": 44.44,
+          "cost": 5.79
+        }
+      ]
+    },
+    {
+      "id": "livecodebench",
+      "title": "LiveCodeBench",
+      "snapshot": "Vals AI; 1 September 2026 (archived benchmark)",
+      "scoreLabel": "Accuracy",
+      "costLabel": "Output API rate (USD / 1M tokens)",
+      "costUnit": "USD per 1M output tokens",
+      "costBasis": "The Vals table publishes input/output token rates, not full benchmark spend. The x-axis uses the output-token rate only; it is a price proxy and does not include prompt tokens or completion lengths.",
+      "sourceLabel": "Vals AI LiveCodeBench",
+      "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
+      "records": [
+        {
+          "model": "Claude Fable 5.1",
+          "score": 90.52,
+          "cost": 50
+        },
+        {
+          "model": "Claude Fable 5",
+          "score": 89.78,
+          "cost": 50
+        },
+        {
+          "model": "Gemini 3.8 Flash",
+          "score": 89.48,
+          "cost": 3.75
+        },
+        {
+          "model": "Claude Opus 5",
+          "score": 89.03,
+          "cost": 25
+        },
+        {
+          "model": "Gemini 3.7 Flash",
+          "score": 88.65,
+          "cost": 7.5
+        },
+        {
+          "model": "Gemini 3.1 Pro Preview (02/26)",
+          "score": 88.48,
+          "cost": 12
+        },
+        {
+          "model": "Grok 4.6",
+          "score": 88.22,
+          "cost": 6
+        },
+        {
+          "model": "Gemini 3.6 Flash",
+          "score": 88.08,
+          "cost": 3.75
+        },
+        {
+          "model": "GPT-5.2 Codex",
+          "score": 87.99,
+          "cost": 14
+        },
+        {
+          "model": "Qwen 3.8 Max",
+          "score": 87.85,
+          "cost": 6
+        },
+        {
+          "model": "Claude Opus 4.8",
+          "score": 87.82,
+          "cost": 25
+        },
+        {
+          "model": "Gemini 3.5 Flash",
+          "score": 87.6,
+          "cost": 9
+        },
+        {
+          "model": "DeepSeek V4 Pro 0813",
+          "score": 87.53,
+          "cost": 3.96
+        },
+        {
+          "model": "DeepSeek V4",
+          "score": 87.48,
+          "cost": 3.96
+        },
+        {
+          "model": "Grok 4.5",
+          "score": 87.35,
+          "cost": 6
+        },
+        {
+          "model": "GPT-5.3 Codex",
+          "score": 87.31,
+          "cost": 14
+        },
+        {
+          "model": "DeepSeek V4 Flash 0731",
+          "score": 87.26,
+          "cost": 1.2
+        },
+        {
+          "model": "Kimi K3",
+          "score": 87.19,
+          "cost": 15
+        },
+        {
+          "model": "Qwen 3.7 Max",
+          "score": 87.06,
+          "cost": 7.5
+        },
+        {
+          "model": "Kimi K2.6",
+          "score": 86.77,
+          "cost": 4
+        },
+        {
+          "model": "GPT-5 Mini",
+          "score": 86.61,
+          "cost": 2
+        },
+        {
+          "model": "GPT-5.1",
+          "score": 86.49,
+          "cost": 10
+        },
+        {
+          "model": "Gemini 3 Pro (11/25)",
+          "score": 86.41,
+          "cost": 12
+        },
+        {
+          "model": "Qwen 3.6 Plus",
+          "score": 85.95,
+          "cost": 3
+        },
+        {
+          "model": "Inkling Small",
+          "score": 85.93,
+          "cost": 1.2
+        }
+      ]
+    },
+    {
+      "id": "bigcodebench",
+      "title": "BigCodeBench",
+      "snapshot": "AnotherWrapper; 29 November 2026",
+      "scoreLabel": "Published score",
+      "costLabel": "Output API rate (USD / 1M tokens)",
+      "costUnit": "USD per 1M output tokens",
+      "costBasis": "This index had two scored models on its latest BigCodeBench page. The x-axis is their listed output-token API rate, not measured spend for a benchmark run.",
+      "sourceLabel": "BigCodeBench score and pricing index",
+      "sourceUrl": "https://anotherwrapper.com/tools/llm-pricing/evals/bigcodebench",
+      "extraSourceLabel": "Official BigCodeBench leaderboard",
+      "extraSourceUrl": "https://bigcode-bench.github.io/",
+      "records": [
+        {
+          "model": "Gemini Diffusion",
+          "score": 45.4,
+          "cost": 2.5
+        },
+        {
+          "model": "Qwen2.5-Coder 7B Instruct",
+          "score": 41,
+          "cost": 0.3
+        }
+      ]
+    },
+    {
+      "id": "humaneval-plus",
+      "title": "HumanEval+",
+      "snapshot": "EvalPlus leaderboard; 27 November 2026 scores",
+      "scoreLabel": "pass@1",
+      "costLabel": "Output API rate (USD / 1M tokens)",
+      "costUnit": "USD per 1M output tokens",
+      "costBasis": "EvalPlus publishes pass@1 scores but no benchmark-run token counts. The x-axis uses the model's listed output-token rate, a price proxy rather than HumanEval+ completion cost. Open-weight models without one hosted API rate are omitted.",
+      "sourceLabel": "EvalPlus leaderboard scores",
+      "sourceUrl": "https://evalplus.github.io/leaderboard.html",
+      "extraSourceLabel": "Model API pricing snapshot",
+      "extraSourceUrl": "https://anotherwrapper.com/tools/llm-pricing/evals/evalplus",
+      "records": [
+        {
+          "model": "o1-mini",
+          "score": 89,
+          "cost": 12
+        },
+        {
+          "model": "o1-preview",
+          "score": 89,
+          "cost": 60
+        },
+        {
+          "model": "GPT-4o (Aug 2024)",
+          "score": 87.2,
+          "cost": 10
+        },
+        {
+          "model": "DeepSeek-V3",
+          "score": 86.6,
+          "cost": 1.1
+        },
+        {
+          "model": "GPT-4o mini (Jul 2024)",
+          "score": 83.5,
+          "cost": 0.6
+        },
+        {
+          "model": "DeepSeek-V2.5",
+          "score": 83.5,
+          "cost": 0.28
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "score": 81.7,
+          "cost": 30
+        },
+        {
+          "model": "Claude 3.5 Sonnet",
+          "score": 81.7,
+          "cost": 15
+        }
+      ]
+    },
+    {
+      "id": "mbpp-plus",
+      "title": "MBPP+",
+      "snapshot": "EvalPlus leaderboard; 27 November 2026 scores",
+      "scoreLabel": "pass@1",
+      "costLabel": "Output API rate (USD / 1M tokens)",
+      "costUnit": "USD per 1M output tokens",
+      "costBasis": "EvalPlus publishes pass@1 scores but no benchmark-run token counts. The x-axis uses the model's listed output-token rate, a price proxy rather than MBPP+ completion cost. Open-weight models without one hosted API rate are omitted.",
+      "sourceLabel": "EvalPlus leaderboard scores",
+      "sourceUrl": "https://evalplus.github.io/leaderboard.html",
+      "extraSourceLabel": "Model API pricing snapshot",
+      "extraSourceUrl": "https://anotherwrapper.com/tools/llm-pricing/evals/evalplus",
+      "records": [
+        {
+          "model": "o1-preview",
+          "score": 80.2,
+          "cost": 60
+        },
+        {
+          "model": "o1-mini",
+          "score": 78.8,
+          "cost": 12
+        },
+        {
+          "model": "DeepSeek-Coder-V2 236B",
+          "score": 75.1,
+          "cost": 1.1
+        },
+        {
+          "model": "Claude 3.5 Sonnet",
+          "score": 74.3,
+          "cost": 15
+        },
+        {
+          "model": "DeepSeek-V2.5",
+          "score": 74.1,
+          "cost": 0.28
+        },
+        {
+          "model": "GPT-4 Turbo",
+          "score": 73.3,
+          "cost": 30
+        },
+        {
+          "model": "Claude 3 Opus",
+          "score": 73.3,
+          "cost": 75
+        },
+        {
+          "model": "DeepSeek-V3",
+          "score": 73,
+          "cost": 1.1
+        }
+      ]
+    }
+  ]
+}
