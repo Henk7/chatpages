@@ -467,7 +467,7 @@
       <div class="card-head">
         <div>
           <h2 id="terminalbench-chart-title">Terminal-Bench 4.1 · Pareto frontier</h2>
-          <p>Resolution rate vs. total cost across all trials · separate benchmark</p>
+          <p>Resolution rate vs. total cost across all trials · logarithmic cost scale</p>
           <p id="terminalbench-snapshot">Loading Terminal-Bench snapshot…</p>
         </div>
         <div class="legend" aria-label="Terminal-Bench chart legend">
@@ -487,12 +487,12 @@
           <button class="icon-button reset" id="terminalbench-zoom-reset" type="button" title="Fit the whole Terminal-Bench chart">Fit</button>
           <button class="icon-button fullscreen-toggle" id="fullscreen-terminal-bench" type="button" aria-label="Open Terminal-Bench chart in full screen" aria-pressed="false" title="Open Terminal-Bench chart in full screen">⛶ Full screen</button>
         </div>
-        <svg id="terminalbench-plot" role="img" aria-label="Terminal-Bench 4.1 resolution rate against total cost across all trials. Every model label is shown. Drag or pinch to move and zoom."></svg>
+        <svg id="terminalbench-plot" role="img" aria-label="Terminal-Bench 4.1 resolution rate against total cost across all trials on a logarithmic cost scale. Every model label is shown. Drag or pinch to move and zoom."></svg>
       </div>
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
       <div id="terminalbench-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>This is a dated Terminal-Bench 4.1 snapshot captured December 1, 2026. The published leaderboard rounds total cost to $0.1k; entries shown as $0.0k are plotted at 0.0k, so their horizontal positions are approximate. The frontier is calculated from the rounded published costs and may differ from tbench.ai’s frontier, which can use unrounded values. The official total cost is summed across all trials, not a per-task median, so it should not be compared directly with the cost axes in the other charts. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official leaderboard and Pareto chart ↗</a></p>
+        <p>This is a dated Terminal-Bench 4.1 snapshot captured December 1, 2026. The published leaderboard rounds total cost to $0.1k. On the logarithmic axis ($0.05k to $20k), entries shown as $0.0k are placed at the $0.05k floor; treat those positions as approximate. The frontier is calculated from the rounded published costs and may differ from tbench.ai’s frontier, which can use unrounded values. The official total cost is summed across all trials, not a per-task median, so it should not be compared directly with the cost axes in the other charts. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official leaderboard and Pareto chart ↗</a></p>
         <details class="coding-list"><summary>Browse all 54 configurations</summary>
           <div class="table-controls">
             <div class="control-group">
