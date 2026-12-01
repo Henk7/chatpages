@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f6f7">
-  <meta name="description" content="Interactive Pareto charts for Arena, AgentDuel, WebDev, Terminal-Bench, SWE-bench Verified, and LiveBench 2.0.">
+  <meta name="description" content="Interactive Pareto charts for Arena, AgentDuel, WebDev, Terminal-Bench, and LiveBench 2.0.">
   <title>AI Pareto Explorer · Arena, coding, AgentDuel and benchmark charts</title>
   <style>
     :root {
@@ -223,11 +223,11 @@
     #terminalbench-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
     @media (max-width: 760px) { #terminalbench-plot { height: 500px; } }
     @media (max-width: 430px) { #terminalbench-plot { height: 460px; } }
-#swebench-plot, #livebench-plot { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
-#swebench-plot text, #livebench-plot text { font-family: inherit; }
-#swebench-plot .model-label:focus .label-bg, #livebench-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
-@media (max-width: 760px) { #swebench-plot, #livebench-plot { height: 500px; } }
-@media (max-width: 430px) { #swebench-plot, #livebench-plot { height: 460px; } }
+#livebench-plot { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
+#livebench-plot text { font-family: inherit; }
+#livebench-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
+@media (max-width: 760px) { #livebench-plot { height: 500px; } }
+@media (max-width: 430px) { #livebench-plot { height: 460px; } }
     /* Full-screen chart mode keeps zoom, fit, labels, and model details available. */
     .icon-button.fullscreen-toggle { width: auto; min-width: 100px; padding: 0 10px; font-size: .76rem; font-weight: 750; white-space: nowrap; }
     body.chart-fullscreen-open { overflow: hidden; overscroll-behavior: none; }
@@ -258,18 +258,17 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
-      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Terminal-Bench 4.1, SWE-bench Verified and LiveBench 2.0. Each benchmark keeps its own score scale and cost measure.</p>
+      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Terminal-Bench 4.1 and LiveBench 2.0. Each benchmark keeps its own score scale and cost measure.</p>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
-      <p class="availability-note"><strong>Snapshot update · Dec 1:</strong> Added Terminal-Bench 4.1, SWE-bench Verified and LiveBench 2.0 alongside the Arena snapshots. Inkling 2 Mini appears in the overall, coding-only and WebDev snapshots; Coding Index remains separate from WebDev.</p>
+      <p class="availability-note"><strong>Snapshot update · Dec 1:</strong> Added Terminal-Bench 4.1 and LiveBench 2.0 alongside the Arena snapshots. Inkling 2 Mini appears in the overall, coding-only and WebDev snapshots; Coding Index remains separate from WebDev.</p>
       <div class="hero-actions">
         <a class="button primary source-link" href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Open Arena source ↗</a>
         <a class="button" href="https://paraplouis.github.io/llm-pareto-frontier/" target="_blank" rel="noopener noreferrer">Text Arena Pareto chart ↗</a>
         <button id="download-csv" class="button" type="button">Download CSV ↓</button>
         <a class="button" href="#webdev">WebDev chart ↓</a>
         <a class="button" href="#terminal-bench">Terminal-Bench chart ↓</a>
-        <a class="button" href="#swe-bench">SWE-bench chart ↓</a>
         <a class="button" href="#livebench">LiveBench chart ↓</a>
       </div>
     </section>
@@ -517,53 +516,6 @@
       </div>
     </section>
 
-
-    <section class="section card chart-card" id="swe-bench" aria-labelledby="swebench-chart-title">
-      <div class="card-head">
-        <div>
-          <h2 id="swebench-chart-title">SWE-bench Verified · Pareto frontier</h2>
-          <p>Resolved issues vs. average cost per instance · logarithmic cost scale</p>
-          <p id="swebench-snapshot">Loading official SWE-bench snapshot…</p>
-        </div>
-        <div class="legend" aria-label="SWE-bench chart legend">
-          <span class="legend-item"><i class="legend-dot" aria-hidden="true"></i>Model name + provider mark</span>
-          <span class="legend-item"><i class="legend-line" aria-hidden="true"></i>Frontier from published costs</span>
-        </div>
-      </div>
-      <div class="developer-highlight" aria-label="SWE-bench developer highlights">
-        <div class="developer-highlight-head"><span class="developer-highlight-title">Highlight by developer</span><span id="swebench-highlight-status" class="developer-highlight-status" role="status" aria-live="polite">Loading developers…</span></div>
-        <div id="swebench-developer-chips" class="developer-chips" role="group" aria-label="Highlight SWE-bench models by developer"></div>
-      </div>
-      <div class="coding-source"><a class="button" href="https://www.swebench.com/" target="_blank" rel="noopener noreferrer">Open official swebench.com source ↗</a></div>
-      <div class="chart-wrap swebench-chart-wrap" id="swebench-chart-wrap">
-        <div class="chart-tools" aria-label="SWE-bench chart controls">
-          <button class="icon-button" id="swebench-zoom-in" type="button" aria-label="Zoom in on SWE-bench chart" title="Zoom in">+</button>
-          <button class="icon-button" id="swebench-zoom-out" type="button" aria-label="Zoom out on SWE-bench chart" title="Zoom out">−</button>
-          <button class="icon-button reset" id="swebench-zoom-reset" type="button" title="Fit the whole SWE-bench chart">Fit</button>
-          <button class="icon-button fullscreen-toggle" id="fullscreen-swebench" type="button" aria-label="Open SWE-bench chart in full screen" aria-pressed="false" title="Open SWE-bench chart in full screen">⛶ Full screen</button>
-        </div>
-        <svg id="swebench-plot" role="img" aria-label="SWE-bench Verified resolved percentage against average cost per instance on a logarithmic cost scale. Drag or pinch to pan and zoom."></svg>
-      </div>
-      <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
-      <div id="swebench-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
-      <div class="coding-details">
-        <p>This snapshot plots 20 cost-bearing submissions from the official SWE-bench Verified leaderboard. The score is the resolved share of the 500-instance set; cost is shown rounded as on the official leaderboard. Other submissions without a published cost are omitted from this cost chart. The rows retain the mini-SWE-agent release, since results from different harness versions are not directly comparable. The Pareto line is computed from the displayed prices. <a href="https://www.swebench.com/" target="_blank" rel="noopener noreferrer">View the official leaderboard ↗</a></p>
-        <details class="coding-list"><summary>Browse all 20 cost-bearing submissions</summary>
-          <div class="table-controls">
-            <div class="control-group">
-              <label class="search-box"><span class="sr-only">Search SWE-bench models</span><input id="swebench-search" class="control-input" type="search" placeholder="Search models, agents, or developers…" autocomplete="off"></label>
-              <select id="swebench-sort" class="control-input select-box" aria-label="Sort SWE-bench submissions"><option value="rank">Leaderboard rank</option><option value="score">Highest resolution rate</option><option value="cost">Lowest average cost</option></select>
-              <button id="swebench-frontier-toggle" class="filter-button" type="button" aria-pressed="false">Pareto frontier</button>
-            </div>
-            <span id="swebench-row-count" class="row-count"></span>
-          </div>
-          <div class="table-scroll"><table>
-            <thead><tr><th scope="col">Rank</th><th scope="col">Model / agent release</th><th scope="col" class="number-cell">Resolved</th><th scope="col" class="number-cell">Average cost / instance</th></tr></thead>
-            <tbody id="swebench-rows"></tbody>
-          </table><div id="swebench-empty" class="empty-state">No submissions match that search.</div></div>
-        </details>
-      </div>
-    </section>
 
     <section class="section card chart-card" id="livebench" aria-labelledby="livebench-chart-title">
       <div class="card-head">
@@ -1328,7 +1280,6 @@
         { card: document.getElementById("webdev-plot").closest(".chart-card"), button: document.getElementById("fullscreen-webdev"), name: "WebDev" },
         { card: document.getElementById("coding-plot").closest(".chart-card"), button: document.getElementById("fullscreen-coding"), name: "Arena Coding" },
         { card: document.getElementById("terminalbench-plot").closest(".chart-card"), button: document.getElementById("fullscreen-terminal-bench"), name: "Terminal-Bench" },
-        { card: document.getElementById("swebench-plot").closest(".chart-card"), button: document.getElementById("fullscreen-swebench"), name: "SWE-bench Verified" },
         { card: document.getElementById("livebench-plot").closest(".chart-card"), button: document.getElementById("fullscreen-livebench"), name: "LiveBench" },
       ];
       let fallbackScroll = null;

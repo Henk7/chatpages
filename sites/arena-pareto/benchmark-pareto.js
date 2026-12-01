@@ -184,6 +184,5 @@
       new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);
     }).catch(error=>{$("snapshot").textContent="Snapshot could not load. Open the official source to check the leaderboard.";tooltip.textContent=error.message;});
   }
-  init("swebench","swebench-data.json");
   init("livebench","livebench-data.json");
 })();

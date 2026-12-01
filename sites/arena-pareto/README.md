@@ -1,6 +1,6 @@
 # AI Pareto Explorer
 
-A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel, Arena WebDev, Terminal-Bench, SWE-bench Verified and LiveBench 2.0. Each chart uses its own score scale and cost measure.
+A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel, Arena WebDev, Terminal-Bench and LiveBench 2.0. Each chart uses its own score scale and cost measure.
 
 ## Agent Arena snapshot
 
@@ -66,15 +66,6 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 - The green frontier is calculated from the rounded source costs and may differ from tbench.ai's frontier, which can use unrounded values.
 - This is a dated snapshot and must be refreshed manually. The aggregate cost is not directly comparable with the per-task median cost used by other charts.
 
-
-## SWE-bench Verified Pareto chart
-
-- Source: <https://www.swebench.com/>
-- Snapshot captured December 1, 2026; the chart includes 20 cost-bearing entries from the Verified leaderboard.
-- Metric: resolved percentage on the 500-instance Verified set vs. the leaderboard's average cost per instance. Costs are rounded to cents in the source.
-- Only entries with published cost are plotted; the searchable table retains the mini-SWE-agent release for each point because harness versions differ.
-- The x-axis is logarithmic from $0.02 to $1. The frontier is calculated from the displayed costs.
-- swebench-data.json stores the published cost-bearing rows. benchmark-pareto.js draws the native SVG chart, developer highlights, searchable table, frontier filter, pan, pinch, zoom, Fit and full-screen controls.
 
 ## LiveBench 2.0 Pareto chart
 
