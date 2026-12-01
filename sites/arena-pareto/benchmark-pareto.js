@@ -40,7 +40,7 @@
     const onFrontier = (record) => frontierIds.has(record.id);
     function showItem(record) {
       const brand = brandFor(record.model);
-      const details = [record.agent, record.release ? "mini-SWE-agent " + record.release : "", record.date || ""].filter(Boolean).join(" · ");
+      const details = [record.agent, record.release ? "v" + record.release : "", record.date || ""].filter(Boolean).join(" · ");
       tooltip.textContent = record.model + " · " + (details || brand.name) + " · " + scoreText(record.score) + " · " + costText(record.cost) + " " + snapshot.costUnit + (onFrontier(record) ? " · Pareto frontier" : "");
     }
     function positionLabels(items) {
