@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f6f7">
-  <meta name="description" content="Compare dated Arena, coding-only, WebDev and AgentDuel snapshots.">
-  <title>AI Pareto Explorer · Arena, coding and AgentDuel</title>
+  <meta name="description" content="Compare Arena, coding-only, WebDev and AgentDuel snapshots, plus the official Terminal-Bench Pareto view.">
+  <title>AI Pareto Explorer · Arena, coding, AgentDuel and Terminal-Bench</title>
   <style>
     :root {
       color-scheme: light;
@@ -218,6 +218,9 @@
     .coding-list > summary { color: var(--forest); cursor: pointer; font-size: .9rem; font-weight: 750; }
     @media (max-width: 760px) { #coding-plot { height: 500px; } .coding-source { padding: 0 16px 13px; } .coding-details { padding: 14px 13px 18px; } }
     @media (max-width: 430px) { #coding-plot { height: 460px; } }
+    .terminal-bench-frame-wrap { padding: 0; background: #fff; }
+    .terminal-bench-frame { display: block; width: 100%; height: min(900px, 85vh); min-height: 650px; border: 0; background: #fff; }
+    @media (max-width: 760px) { .terminal-bench-frame { height: 80vh; min-height: 560px; } }
     /* Full-screen chart mode keeps zoom, fit, labels, and model details available. */
     .icon-button.fullscreen-toggle { width: auto; min-width: 100px; padding: 0 10px; font-size: .76rem; font-weight: 750; white-space: nowrap; }
     body.chart-fullscreen-open { overflow: hidden; overscroll-behavior: none; }
@@ -248,7 +251,7 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
-      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots. Each chart uses its own score scale and reported cost measure.</p>
+      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Terminal-Bench’s official Pareto view. Each benchmark uses its own score scale and cost measure.</p>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
@@ -258,6 +261,7 @@
         <a class="button" href="https://paraplouis.github.io/llm-pareto-frontier/" target="_blank" rel="noopener noreferrer">Text Arena Pareto chart ↗</a>
         <button id="download-csv" class="button" type="button">Download CSV ↓</button>
         <a class="button" href="#webdev">WebDev chart ↓</a>
+        <a class="button" href="#terminal-bench">Terminal-Bench chart ↓</a>
       </div>
     </section>
 
@@ -454,6 +458,23 @@
           </table>
           <div id="empty-state" class="empty-state">No models match that search.</div>
         </div>
+      </div>
+    </section>
+
+    <section class="section card chart-card" id="terminal-bench" aria-labelledby="terminal-bench-title">
+      <div class="card-head">
+        <div>
+          <h2 id="terminal-bench-title">Terminal-Bench · official Pareto view</h2>
+          <p>Current board: Terminal-Bench 4.1 · resolution rate vs. total cost across all trials</p>
+          <p>This official chart is served live by tbench.ai.</p>
+        </div>
+      </div>
+      <div class="coding-source"><a class="button" href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">Open tbench.ai Pareto chart ↗</a></div>
+      <div class="chart-wrap terminal-bench-frame-wrap">
+        <iframe class="terminal-bench-frame" src="https://www.tbench.ai/?view=pareto" title="Official Terminal-Bench Pareto chart" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <div class="coding-details">
+        <p>The embedded source shows resolution rate against total cost summed across all trials. Terminal-Bench is a separate benchmark, and this aggregate run cost is not directly comparable with the per-task median costs in the other charts. The source link opens the full official page, where you can select other benchmark versions. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official chart ↗</a></p>
       </div>
     </section>
 
