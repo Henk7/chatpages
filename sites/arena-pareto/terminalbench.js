@@ -5,7 +5,7 @@
   const wrap = document.querySelector(".terminal-bench-chart-wrap");
   const tooltip = $("terminalbench-tooltip");
   const ns = "http://www.w3.org/2000/svg";
-  const scene = {width:6800,height:4800,left:350,right:6450,top:200,bottom:4450,minScore:0,maxScore:75,maxCost:18};
+  const scene = {width:6800,height:4800,left:350,right:6450,top:200,bottom:4450,minScore:0,maxScore:75,minCost:0.05,maxCost:20,minLog:Math.log10(0.05),maxLog:Math.log10(20)};
   const brands = [
     {pattern:/^Copilot\b/i,name:"GitHub",mark:"GH",color:"#24292f"},
     {pattern:/^GPT\b/i,name:"OpenAI",mark:"O",color:"#12806a"},
@@ -33,14 +33,15 @@
     return el;
   };
   const costText = (k) => Number.isFinite(k) ? "$"+k.toFixed(1)+"k" : "N/A";
+  const tooltipCostText = (k) => Number.isFinite(k) ? (k===0 ? "$0.0k · plotted at $0.05k log floor" : costText(k)) : "N/A";
   let data=[],plotted=[],frontier=[],frontierIds=new Set(),selected=new Set(),placements=new Map(),view=null,dims={width:1,height:1};
   let pointers=new Map(),dragOrigin=null,pinchDistance=0,pointerMoved=false,tapItem=null,tableFrontier=false;
-  const xPos = (k) => scene.left+(k/scene.maxCost)*(scene.right-scene.left);
+  const xPos = (k) => scene.left+(Math.log10(Math.max(k,scene.minCost))-scene.minLog)/(scene.maxLog-scene.minLog)*(scene.right-scene.left);
   const yPos = (score) => scene.bottom-(score-scene.minScore)/(scene.maxScore-scene.minScore)*(scene.bottom-scene.top);
   const onFrontier = (r) => frontierIds.has(r.id);
   function showItem(r) {
     const ci=Number.isFinite(r.ci95) ? " ± "+r.ci95.toFixed(1)+"%" : "";
-    const cost=Number.isFinite(r.costK) ? costText(r.costK)+" total cost" : "cost N/A";
+    const cost=Number.isFinite(r.costK) ? tooltipCostText(r.costK)+" total cost" : "cost N/A";
     tooltip.textContent=r.model+" · "+r.agent+" · "+r.effort+" · rank "+r.rank+" · "+r.score.toFixed(1)+"%"+ci+" · "+cost+" · "+r.tokensB.toFixed(1)+"B tokens"+(onFrontier(r)?" · rounded-cost frontier":"");
   }
   function positionLabels(items) {
@@ -70,19 +71,19 @@
   }
   function drawScene() {
     svg.replaceChildren();
-    svg.append(make("title",{},"Terminal-Bench 4.1 resolution rate against total cost"));
+    svg.append(make("title",{},"Terminal-Bench 4.1 resolution rate against total cost on a logarithmic scale"));
     svg.append(make("rect",{x:0,y:0,width:scene.width,height:scene.height,fill:"#111a21"}));
-    for(const tick of [0,2,4,6,8,10,12,14,16,18]) {
-      const x=xPos(tick);
+    for(const tick of [0.05,0.1,0.2,0.5,1,2,5,10,20]) {
+      const x=xPos(tick),label="$"+(tick<1?tick.toFixed(tick===0.05?2:1):tick)+"k";
       svg.append(make("line",{x1:x,y1:scene.top,x2:x,y2:scene.bottom,stroke:"#36434b","stroke-width":3}));
-      svg.append(make("text",{x,y:scene.bottom+70,fill:"#becbcb","font-size":39,"text-anchor":"middle"},"$"+tick+"k"));
+      svg.append(make("text",{x,y:scene.bottom+70,fill:"#becbcb","font-size":39,"text-anchor":"middle"},label));
     }
     for(let tick=0;tick<=70;tick+=10) {
       const y=yPos(tick);
       svg.append(make("line",{x1:scene.left,y1:y,x2:scene.right,y2:y,stroke:"#36434b","stroke-width":3}));
       svg.append(make("text",{x:scene.left-28,y:y+13,fill:"#becbcb","font-size":39,"text-anchor":"end"},tick+"%"));
     }
-    svg.append(make("text",{x:(scene.left+scene.right)/2,y:scene.height-85,fill:"#d0d8d7","font-size":46,"text-anchor":"middle"},"Total cost across all trials (USD · thousands)"));
+    svg.append(make("text",{x:(scene.left+scene.right)/2,y:scene.height-85,fill:"#d0d8d7","font-size":46,"text-anchor":"middle"},"Total cost across all trials (USD · thousands · log scale)"));
     svg.append(make("text",{x:100,y:(scene.top+scene.bottom)/2,fill:"#d0d8d7","font-size":46,"text-anchor":"middle",transform:"rotate(-90 100 "+((scene.top+scene.bottom)/2)+")"},"Resolution rate"));
     if(frontier.length>1) {
       const points=[...frontier].sort((a,b)=>a.costK-b.costK||a.score-b.score).map(r=>xPos(r.costK)+","+yPos(r.score)).join(" ");
