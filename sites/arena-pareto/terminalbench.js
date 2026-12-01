@@ -91,7 +91,7 @@
     for(const r of plotted) {
       const brand=getBrand(r.model),box=placements.get(r.id),px=xPos(r.costK),py=yPos(r.score);
       const muted=selected.size>0&&!selected.has(brand.name);
-      const group=make("g",{class:"model-label terminal-bench-model","data-id":r.id,"data-developer":brand.name,tabindex:0,role:"button",opacity:muted?.35:1,"aria-label":r.model+", "+r.agent+", rank "+r.rank+", "+r.score.toFixed(1)+" percent, "+costText(r.costK)+" total cost"});
+      const group=make("g",{class:"model-label terminal-bench-model","data-id":r.id,"data-developer":brand.name,tabindex:0,role:"button",opacity:muted ? .35 : 1,"aria-label":r.model+", "+r.agent+", rank "+r.rank+", "+r.score.toFixed(1)+" percent, "+costText(r.costK)+" total cost"});
       group.append(make("line",{x1:px,y1:py,x2:Math.max(box.x,Math.min(box.x+box.width,px)),y2:box.y+box.height/2,stroke:"#768990","stroke-width":3}));
       group.append(make("circle",{cx:px,cy:py,r:13,fill:brand.color,stroke:onFrontier(r)?"#b7e66b":"#edf3f0","stroke-width":5}));
       group.append(make("rect",{class:"label-bg",x:box.x,y:box.y,width:box.width,height:box.height,rx:11,fill:"#24333a",stroke:onFrontier(r)?"#a9e45b":"#4b5d63","stroke-width":onFrontier(r)?3:2}));
@@ -106,7 +106,7 @@
   }
   function applyHighlights() {
     $("terminalbench-developer-chips").querySelectorAll("button").forEach((b)=>b.setAttribute("aria-pressed",String(b.dataset.developer?selected.has(b.dataset.developer):selected.size===0)));
-    svg.querySelectorAll(".terminal-bench-model").forEach((g)=>g.setAttribute("opacity",String(selected.size&&!selected.has(g.dataset.developer)?.35:1)));
+    svg.querySelectorAll(".terminal-bench-model").forEach((g)=>g.setAttribute("opacity",String(selected.size&&!selected.has(g.dataset.developer) ? .35 : 1)));
     $("terminalbench-highlight-status").textContent=selected.size
       ? "Highlighting "+[...selected].join(", ")+" · "+plotted.filter(r=>selected.has(getBrand(r.model).name)).length+" models"
       : plotted.length+" models across "+new Set(plotted.map(r=>getBrand(r.model).name)).size+" developers · choose a developer to highlight";
