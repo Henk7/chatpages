@@ -70,7 +70,7 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 ## SWE-bench Verified Pareto chart
 
 - Source: <https://www.swebench.com/>
-- Snapshot captured December 1, 2026; the chart contains the 20 Verified submissions with a published average cost per instance.
+- Snapshot captured December 1, 2026; the chart includes 20 cost-bearing entries from the Verified leaderboard.
 - Metric: resolved percentage on the 500-instance Verified set vs. the leaderboard's average cost per instance. Costs are rounded to cents in the source.
 - Only entries with published cost are plotted; the searchable table retains the mini-SWE-agent release for each point because harness versions differ.
 - The x-axis is logarithmic from $0.02 to $1. The frontier is calculated from the displayed costs.
