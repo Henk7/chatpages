@@ -57,12 +57,11 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 - `webdev.js` draws the labels and source frontier, builds the table, and supports highlighting, pan, pinch, zoom, Fit and full-screen mode.
 - To update the snapshot, capture the full overall leaderboard and Pareto view together. Update the board date, capture time, all values, missing costs and source frontier, then bump the data and script cache versions. Check that all plotted labels remain visible and the published frontier agrees.
 
-## Terminal-Bench Pareto view
+## Terminal-Bench 4.1 Pareto chart
 
-- Official view: <https://www.tbench.ai/?view=pareto>
-- The page embeds the official current chart directly from tbench.ai; Terminal-Bench 4.1 is selected currently.
-- Metric: resolution rate against total cost summed across all trials.
-- The embed is not mirrored or cached in this repository. It follows the version and chart displayed by tbench.ai.
-- Terminal-Bench's aggregate run cost is a different measure from the median per-task costs in the other charts, so its horizontal position should not be compared directly with them.
-
-The Arena, WebDev, AgentDuel and coding-only charts are dated snapshots; they do not refresh automatically. The Terminal-Bench chart is loaded live from its official source.
+- Source: <https://www.tbench.ai/?view=pareto>
+- The leaderboard snapshot was captured December 1, 2026: 54 configurations, 53 with a published cost.
+- Metric: resolution rate, with the published 95% confidence interval, plotted against total cost summed across all trials.
+- The source rounds costs to $0.1k. The chart uses those displayed values; entries shown as $0.0k plot at zero, so their horizontal positions are approximate.
+- The green frontier is calculated from the rounded source costs and may differ from tbench.ai's frontier, which can use unrounded values.
+- This is a dated snapshot and must be refreshed manually. The aggregate cost is not directly comparable with the per-task median cost used by other charts.
