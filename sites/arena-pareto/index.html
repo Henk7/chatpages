@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f6f7">
-  <meta name="description" content="Compare Arena, coding-only, WebDev and AgentDuel snapshots, plus the official Terminal-Bench Pareto view.">
+  <meta name="description" content="Compare Arena, coding-only, WebDev and AgentDuel snapshots, plus a Terminal-Bench 4.1 Pareto chart.">
   <title>AI Pareto Explorer · Arena, coding, AgentDuel and Terminal-Bench</title>
   <style>
     :root {
@@ -218,9 +218,11 @@
     .coding-list > summary { color: var(--forest); cursor: pointer; font-size: .9rem; font-weight: 750; }
     @media (max-width: 760px) { #coding-plot { height: 500px; } .coding-source { padding: 0 16px 13px; } .coding-details { padding: 14px 13px 18px; } }
     @media (max-width: 430px) { #coding-plot { height: 460px; } }
-    .terminal-bench-frame-wrap { padding: 0; background: #fff; }
-    .terminal-bench-frame { display: block; width: 100%; height: min(900px, 85vh); min-height: 650px; border: 0; background: #fff; }
-    @media (max-width: 760px) { .terminal-bench-frame { height: 80vh; min-height: 560px; } }
+    #terminalbench-plot { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
+    #terminalbench-plot text { font-family: inherit; }
+    #terminalbench-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
+    @media (max-width: 760px) { #terminalbench-plot { height: 500px; } }
+    @media (max-width: 430px) { #terminalbench-plot { height: 460px; } }
     /* Full-screen chart mode keeps zoom, fit, labels, and model details available. */
     .icon-button.fullscreen-toggle { width: auto; min-width: 100px; padding: 0 10px; font-size: .76rem; font-weight: 750; white-space: nowrap; }
     body.chart-fullscreen-open { overflow: hidden; overscroll-behavior: none; }
@@ -251,7 +253,7 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
-      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Terminal-Bench’s official Pareto view. Each benchmark uses its own score scale and cost measure.</p>
+      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus a Terminal-Bench 4.1 chart. Each benchmark uses its own score scale and cost measure.</p>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
@@ -461,20 +463,50 @@
       </div>
     </section>
 
-    <section class="section card chart-card" id="terminal-bench" aria-labelledby="terminal-bench-title">
+    <section class="section card chart-card" id="terminal-bench" aria-labelledby="terminalbench-chart-title">
       <div class="card-head">
         <div>
-          <h2 id="terminal-bench-title">Terminal-Bench · official Pareto view</h2>
-          <p>Current board: Terminal-Bench 4.1 · resolution rate vs. total cost across all trials</p>
-          <p>This official chart is served live by tbench.ai.</p>
+          <h2 id="terminalbench-chart-title">Terminal-Bench 4.1 · Pareto frontier</h2>
+          <p>Resolution rate vs. total cost across all trials · separate benchmark</p>
+          <p id="terminalbench-snapshot">Loading Terminal-Bench snapshot…</p>
+        </div>
+        <div class="legend" aria-label="Terminal-Bench chart legend">
+          <span class="legend-item"><i class="legend-dot" aria-hidden="true"></i>Model name + provider mark</span>
+          <span class="legend-item"><i class="legend-line" aria-hidden="true"></i>Frontier from rounded costs</span>
         </div>
       </div>
-      <div class="coding-source"><a class="button" href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">Open tbench.ai Pareto chart ↗</a></div>
-      <div class="chart-wrap terminal-bench-frame-wrap">
-        <iframe class="terminal-bench-frame" src="https://www.tbench.ai/?view=pareto" title="Official Terminal-Bench Pareto chart" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div class="developer-highlight" aria-label="Terminal-Bench developer highlights">
+        <div class="developer-highlight-head"><span class="developer-highlight-title">Highlight by developer</span><span id="terminalbench-highlight-status" class="developer-highlight-status" role="status" aria-live="polite">Loading developers…</span></div>
+        <div id="terminalbench-developer-chips" class="developer-chips" role="group" aria-label="Highlight Terminal-Bench models by developer"></div>
       </div>
+      <div class="coding-source"><a class="button" href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">Open official tbench.ai source ↗</a></div>
+      <div class="chart-wrap terminal-bench-chart-wrap">
+        <div class="chart-tools" aria-label="Terminal-Bench chart controls">
+          <button class="icon-button" id="terminalbench-zoom-in" type="button" aria-label="Zoom in on Terminal-Bench chart" title="Zoom in">+</button>
+          <button class="icon-button" id="terminalbench-zoom-out" type="button" aria-label="Zoom out on Terminal-Bench chart" title="Zoom out">−</button>
+          <button class="icon-button reset" id="terminalbench-zoom-reset" type="button" title="Fit the whole Terminal-Bench chart">Fit</button>
+          <button class="icon-button fullscreen-toggle" id="fullscreen-terminal-bench" type="button" aria-label="Open Terminal-Bench chart in full screen" aria-pressed="false" title="Open Terminal-Bench chart in full screen">⛶ Full screen</button>
+        </div>
+        <svg id="terminalbench-plot" role="img" aria-label="Terminal-Bench 4.1 resolution rate against total cost across all trials. Every model label is shown. Drag or pinch to move and zoom."></svg>
+      </div>
+      <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
+      <div id="terminalbench-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>The embedded source shows resolution rate against total cost summed across all trials. Terminal-Bench is a separate benchmark, and this aggregate run cost is not directly comparable with the per-task median costs in the other charts. The source link opens the full official page, where you can select other benchmark versions. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official chart ↗</a></p>
+        <p>This is a dated Terminal-Bench 4.1 snapshot captured December 1, 2026. The published leaderboard rounds total cost to $0.1k; entries shown as $0.0k are plotted at 0.0k, so their horizontal positions are approximate. The frontier is calculated from the rounded published costs and may differ from tbench.ai’s frontier, which can use unrounded values. The official total cost is summed across all trials, not a per-task median, so it should not be compared directly with the cost axes in the other charts. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official leaderboard and Pareto chart ↗</a></p>
+        <details class="coding-list"><summary>Browse all 54 configurations</summary>
+          <div class="table-controls">
+            <div class="control-group">
+              <label class="search-box"><span class="sr-only">Search Terminal-Bench models</span><input id="terminalbench-search" class="control-input" type="search" placeholder="Search models, agents, or developers…" autocomplete="off"></label>
+              <select id="terminalbench-sort" class="control-input select-box" aria-label="Sort Terminal-Bench configurations"><option value="rank">Terminal-Bench rank</option><option value="score">Highest resolution rate</option><option value="cost">Lowest total cost</option></select>
+              <button id="terminalbench-frontier-toggle" class="filter-button" type="button" aria-pressed="false">Rounded frontier</button>
+            </div>
+            <span id="terminalbench-row-count" class="row-count"></span>
+          </div>
+          <div class="table-scroll"><table>
+            <thead><tr><th scope="col">Rank</th><th scope="col">Model / agent</th><th scope="col" class="number-cell">Resolution rate · 95% CI</th><th scope="col" class="number-cell">Total cost</th><th scope="col" class="number-cell">Tokens</th></tr></thead>
+            <tbody id="terminalbench-rows"></tbody>
+          </table><div id="terminalbench-empty" class="empty-state">No configurations match that search.</div></div>
+        </details>
       </div>
     </section>
 
@@ -1184,6 +1216,7 @@
   <script src="./agentduel.js?v=20261130a"></script>
   <script src="./webdev.js?v=20261129a"></script>
 <script src="./coding.js?v=20261130a"></script>
+  <script src="./terminalbench.js?v=20261201a"></script>
   <script>
     (() => {
       const charts = [
@@ -1191,6 +1224,7 @@
         { card: document.getElementById("duel-plot").closest(".chart-card"), button: document.getElementById("fullscreen-duel"), name: "AgentDuel" },
         { card: document.getElementById("webdev-plot").closest(".chart-card"), button: document.getElementById("fullscreen-webdev"), name: "WebDev" },
         { card: document.getElementById("coding-plot").closest(".chart-card"), button: document.getElementById("fullscreen-coding"), name: "Arena Coding" },
+        { card: document.getElementById("terminalbench-plot").closest(".chart-card"), button: document.getElementById("fullscreen-terminal-bench"), name: "Terminal-Bench" },
       ];
       let fallbackScroll = null;
       const isOpen = ({ card }) => document.fullscreenElement === card || card.classList.contains("chart-expanded");
