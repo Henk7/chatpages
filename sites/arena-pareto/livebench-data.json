@@ -1,0 +1,366 @@
+{
+  "benchmark": "LiveBench 2.0",
+  "source": "https://livebench.ai/#/",
+  "releaseDate": "2026-11-06",
+  "lastUpdated": "2026-11-11",
+  "capturedAt": "2026-12-01",
+  "scoreLabel": "Overall",
+  "scoreAxisLabel": "Overall score",
+  "scoreDigits": 1,
+  "costLabel": "Cost per successful task",
+  "costAxisLabel": "Cost per successful task",
+  "costUnit": "per successful task",
+  "costDigits": 3,
+  "minCost": 0.1,
+  "maxCost": 10,
+  "xTicks": [
+    0.1,
+    0.2,
+    0.5,
+    1,
+    2,
+    5,
+    10
+  ],
+  "yTicks": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100
+  ],
+  "initialCost": 1,
+  "initialScore": 65,
+  "status": "LiveBench 2.0 release November 6, 2026 · captured December 1, 2026 · 41 models",
+  "records": [
+    {
+      "id": "live-01",
+      "rank": 1,
+      "model": "Gemini 4 Neon",
+      "score": 87.4,
+      "cost": 2.654,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-02",
+      "rank": 2,
+      "model": "Claude Fable 5.2 (xhigh)",
+      "score": 84.9,
+      "cost": 9.85,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-03",
+      "rank": 3,
+      "model": "GPT-6.2 Astra",
+      "score": 84.9,
+      "cost": 1.941,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-04",
+      "rank": 4,
+      "model": "GPT-6 Astra",
+      "score": 84.3,
+      "cost": 5.33,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-05",
+      "rank": 5,
+      "model": "Claude Fable 5.1",
+      "score": 84,
+      "cost": 8.364,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-06",
+      "rank": 6,
+      "model": "Claude Opus 5.5",
+      "score": 83.4,
+      "cost": 6.723,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-07",
+      "rank": 7,
+      "model": "Gemini 4 Carbon",
+      "score": 83.3,
+      "cost": 2.028,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-08",
+      "rank": 8,
+      "model": "GPT-6.1 Sol",
+      "score": 81.2,
+      "cost": 0.825,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-09",
+      "rank": 9,
+      "model": "GPT-6.2 Sol",
+      "score": 80.3,
+      "cost": 0.523,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-10",
+      "rank": 10,
+      "model": "GPT-6.1 Terra",
+      "score": 78.6,
+      "cost": 0.675,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-11",
+      "rank": 11,
+      "model": "Gemini 4 Argon",
+      "score": 77.7,
+      "cost": 1.822,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-12",
+      "rank": 12,
+      "model": "Gemini 4 Hydrogen",
+      "score": 77,
+      "cost": 1.924,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-13",
+      "rank": 13,
+      "model": "Claude Sonnet 5.5",
+      "score": 76.8,
+      "cost": 5.818,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-14",
+      "rank": 14,
+      "model": "Qwen4-Max",
+      "score": 73.1,
+      "cost": 0.694,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-15",
+      "rank": 15,
+      "model": "Muse Wonder 1.0",
+      "score": 70.7,
+      "cost": 2.457,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-16",
+      "rank": 16,
+      "model": "DeepSeek V4.1 Flash 1017",
+      "score": 70.3,
+      "cost": 0.195,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-17",
+      "rank": 17,
+      "model": "Claude Haiku 5.5",
+      "score": 68.9,
+      "cost": 1.264,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-18",
+      "rank": 18,
+      "model": "Kimi K3.1 Pro",
+      "score": 68.7,
+      "cost": 1.074,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-19",
+      "rank": 19,
+      "model": "Muse Spark 1.3",
+      "score": 68.6,
+      "cost": 1.416,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-20",
+      "rank": 20,
+      "model": "Grok 4.7",
+      "score": 67.9,
+      "cost": 4.175,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-21",
+      "rank": 21,
+      "model": "GPT-5.6 Terra",
+      "score": 67.2,
+      "cost": 2.088,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-22",
+      "rank": 22,
+      "model": "MiMo V2.6 Pro",
+      "score": 66.1,
+      "cost": 0.175,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-23",
+      "rank": 23,
+      "model": "Kimi K3",
+      "score": 65,
+      "cost": 2.17,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-24",
+      "rank": 24,
+      "model": "MiniMax M3.1 Flash",
+      "score": 63.7,
+      "cost": 0.173,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-25",
+      "rank": 25,
+      "model": "Grok 4.6",
+      "score": 63.5,
+      "cost": 1.922,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-26",
+      "rank": 26,
+      "model": "Inkling 2 Small",
+      "score": 62.8,
+      "cost": 0.295,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-27",
+      "rank": 27,
+      "model": "Qwen3.8 Max",
+      "score": 60.9,
+      "cost": 2.015,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-28",
+      "rank": 28,
+      "model": "GLM-5.3 Flash",
+      "score": 60.7,
+      "cost": 0.175,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-29",
+      "rank": 29,
+      "model": "GPT-6 Luna",
+      "score": 60.4,
+      "cost": 0.132,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-30",
+      "rank": 30,
+      "model": "Mistral Large 4 1029",
+      "score": 60.3,
+      "cost": 0.603,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-31",
+      "rank": 31,
+      "model": "Gemini 3.8 Flash",
+      "score": 57.3,
+      "cost": 1.601,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-32",
+      "rank": 32,
+      "model": "Inkling 2 Mini",
+      "score": 54.9,
+      "cost": 0.158,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-33",
+      "rank": 33,
+      "model": "Step 5 (Preview)",
+      "score": 54.9,
+      "cost": 1.36,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-34",
+      "rank": 34,
+      "model": "Qwen3.8 27B",
+      "score": 54,
+      "cost": 1.057,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-35",
+      "rank": 35,
+      "model": "Muse Spark Open",
+      "score": 48.5,
+      "cost": 1.138,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-36",
+      "rank": 36,
+      "model": "Smaug-Nemotron-3.5-NVFP4",
+      "score": 47,
+      "cost": 0.18,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-37",
+      "rank": 37,
+      "model": "Nemotron 3.5 Super VL",
+      "score": 47,
+      "cost": 0.308,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-38",
+      "rank": 38,
+      "model": "Inkling",
+      "score": 44.3,
+      "cost": 1.945,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-39",
+      "rank": 39,
+      "model": "Nemotron 3.5 Super VL (NVFP4)",
+      "score": 42.3,
+      "cost": 0.175,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-40",
+      "rank": 40,
+      "model": "Mistral Large 4",
+      "score": 40.9,
+      "cost": 1.04,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-41",
+      "rank": 41,
+      "model": "Gemma 4 31B",
+      "score": 32.4,
+      "cost": 0.218,
+      "agent": "LiveBench 2.0"
+    }
+  ]
+}
