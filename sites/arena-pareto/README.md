@@ -62,6 +62,6 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 - Source: <https://www.tbench.ai/?view=pareto>
 - The leaderboard snapshot was captured December 1, 2026: 54 configurations, 53 with a published cost.
 - Metric: resolution rate, with the published 95% confidence interval, plotted against total cost summed across all trials.
-- The source rounds costs to $0.1k. The chart uses those displayed values; entries shown as $0.0k plot at zero, so their horizontal positions are approximate.
+- The x-axis is logarithmic from $0.05k to $20k. Source costs are rounded to $0.1k; entries shown as $0.0k are placed at the $0.05k axis floor, so their horizontal positions are approximate.
 - The green frontier is calculated from the rounded source costs and may differ from tbench.ai's frontier, which can use unrounded values.
 - This is a dated snapshot and must be refreshed manually. The aggregate cost is not directly comparable with the per-task median cost used by other charts.
