@@ -1,6 +1,6 @@
 # AI Pareto Explorer
 
-A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel and Arena WebDev. Each chart uses its own score scale.
+A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel and Arena WebDev, plus the official Terminal-Bench Pareto view. Each chart uses its own score scale.
 
 ## Agent Arena snapshot
 
@@ -57,4 +57,12 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 - `webdev.js` draws the labels and source frontier, builds the table, and supports highlighting, pan, pinch, zoom, Fit and full-screen mode.
 - To update the snapshot, capture the full overall leaderboard and Pareto view together. Update the board date, capture time, all values, missing costs and source frontier, then bump the data and script cache versions. Check that all plotted labels remain visible and the published frontier agrees.
 
-The Arena, WebDev, AgentDuel and coding-only charts are dated snapshots; they do not refresh automatically.
+## Terminal-Bench Pareto view
+
+- Official view: <https://www.tbench.ai/?view=pareto>
+- The page embeds the official current chart directly from tbench.ai; Terminal-Bench 4.1 is selected currently.
+- Metric: resolution rate against total cost summed across all trials.
+- The embed is not mirrored or cached in this repository. It follows the version and chart displayed by tbench.ai.
+- Terminal-Bench's aggregate run cost is a different measure from the median per-task costs in the other charts, so its horizontal position should not be compared directly with them.
+
+The Arena, WebDev, AgentDuel and coding-only charts are dated snapshots; they do not refresh automatically. The Terminal-Bench chart is loaded live from its official source.
