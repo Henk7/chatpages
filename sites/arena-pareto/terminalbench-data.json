@@ -1,8 +1,8 @@
 {
   "benchmark": "Terminal-Bench 4.1",
   "source": "https://www.tbench.ai/?view=pareto",
-  "boardDate": "2026-12-01",
-  "capturedAt": "2026-12-01",
+  "boardDate": "2026-12-02",
+  "capturedAt": "2026-12-02",
   "sourceCostUnit": "USD thousands, rounded to one decimal",
   "records": [
     {
@@ -222,8 +222,20 @@
       "costK": 2.5
     },
     {
-      "id": "tb-19",
+      "id": "tb-qwen4-max",
       "rank": 19,
+      "model": "Qwen4 Max",
+      "agent": "mini-swe-agent",
+      "effort": "xhigh",
+      "score": 45.2,
+      "ci95": 3.5,
+      "releaseDate": "Nov 16, 2026",
+      "tokensB": 11.6,
+      "costK": 1.3
+    },
+    {
+      "id": "tb-19",
+      "rank": 20,
       "model": "Fable 5",
       "agent": "Claude Code",
       "effort": "max",
@@ -235,7 +247,7 @@
     },
     {
       "id": "tb-20",
-      "rank": 20,
+      "rank": 21,
       "model": "GLM-5.3",
       "agent": "Claude Code",
       "effort": "max",
@@ -247,7 +259,7 @@
     },
     {
       "id": "tb-21",
-      "rank": 21,
+      "rank": 22,
       "model": "Haiku 5.5",
       "agent": "Claude Code",
       "effort": "max",
@@ -259,7 +271,7 @@
     },
     {
       "id": "tb-22",
-      "rank": 22,
+      "rank": 23,
       "model": "Grok 4.7",
       "agent": "Grok Build",
       "effort": "xhigh",
@@ -271,7 +283,7 @@
     },
     {
       "id": "tb-23",
-      "rank": 23,
+      "rank": 24,
       "model": "GPT-5.6 Sol",
       "agent": "Codex",
       "effort": "max",
@@ -283,7 +295,7 @@
     },
     {
       "id": "tb-24",
-      "rank": 23,
+      "rank": 24,
       "model": "DeepSeek V4.1 Flash 1017",
       "agent": "Claude Code",
       "effort": "max",
@@ -295,7 +307,7 @@
     },
     {
       "id": "tb-25",
-      "rank": 25,
+      "rank": 26,
       "model": "Hy4",
       "agent": "Claude Code",
       "effort": "max",
@@ -307,7 +319,7 @@
     },
     {
       "id": "tb-26",
-      "rank": 26,
+      "rank": 27,
       "model": "GLM-5.3-Flash",
       "agent": "Claude Code",
       "effort": "max",
@@ -319,7 +331,7 @@
     },
     {
       "id": "tb-27",
-      "rank": 27,
+      "rank": 28,
       "model": "Muse Ember",
       "agent": "Muse Code",
       "effort": "xhigh",
@@ -331,7 +343,7 @@
     },
     {
       "id": "tb-28",
-      "rank": 28,
+      "rank": 29,
       "model": "Mistral Large 4",
       "agent": "Claude Code",
       "effort": "max",
@@ -343,7 +355,7 @@
     },
     {
       "id": "tb-29",
-      "rank": 29,
+      "rank": 30,
       "model": "Qwen3.8-Max-0902",
       "agent": "Claude Code",
       "effort": "max",
@@ -355,7 +367,7 @@
     },
     {
       "id": "tb-30",
-      "rank": 29,
+      "rank": 30,
       "model": "MiMo V2.6 Pro",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -367,7 +379,7 @@
     },
     {
       "id": "tb-31",
-      "rank": 31,
+      "rank": 32,
       "model": "Opus 4.8",
       "agent": "Claude Code",
       "effort": "max",
@@ -379,7 +391,7 @@
     },
     {
       "id": "tb-32",
-      "rank": 32,
+      "rank": 33,
       "model": "Kimi K3",
       "agent": "Claude Code",
       "effort": "max",
@@ -391,7 +403,7 @@
     },
     {
       "id": "tb-33",
-      "rank": 33,
+      "rank": 34,
       "model": "Ember-1",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -403,7 +415,7 @@
     },
     {
       "id": "tb-34",
-      "rank": 34,
+      "rank": 35,
       "model": "GPT-5.6 Terra",
       "agent": "Codex",
       "effort": "max",
@@ -415,7 +427,7 @@
     },
     {
       "id": "tb-35",
-      "rank": 35,
+      "rank": 36,
       "model": "Grok 4.6",
       "agent": "Grok Build",
       "effort": "high",
@@ -427,7 +439,7 @@
     },
     {
       "id": "tb-36",
-      "rank": 36,
+      "rank": 37,
       "model": "Hy4 Preview",
       "agent": "Claude Code",
       "effort": "max",
@@ -439,7 +451,7 @@
     },
     {
       "id": "tb-37",
-      "rank": 37,
+      "rank": 38,
       "model": "Gemini 3.8 Flash",
       "agent": "mini-SWE-agent",
       "effort": "high",
@@ -451,7 +463,7 @@
     },
     {
       "id": "tb-38",
-      "rank": 38,
+      "rank": 39,
       "model": "GPT-5.6 Luna",
       "agent": "Codex",
       "effort": "max",
@@ -463,7 +475,7 @@
     },
     {
       "id": "tb-39",
-      "rank": 39,
+      "rank": 40,
       "model": "MiMo V2.6 Flash",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -475,7 +487,7 @@
     },
     {
       "id": "tb-40",
-      "rank": 40,
+      "rank": 41,
       "model": "GPT-6 Luna",
       "agent": "Codex",
       "effort": "max",
@@ -487,7 +499,7 @@
     },
     {
       "id": "tb-41",
-      "rank": 41,
+      "rank": 42,
       "model": "Muse Spark 1.3",
       "agent": "Muse Code",
       "effort": "xhigh",
@@ -499,7 +511,7 @@
     },
     {
       "id": "tb-42",
-      "rank": 42,
+      "rank": 43,
       "model": "Inkling Small 2",
       "agent": "mini-swe-agent",
       "effort": "xhigh",
@@ -511,7 +523,7 @@
     },
     {
       "id": "tb-43",
-      "rank": 43,
+      "rank": 44,
       "model": "Gemini 3.7 Flash",
       "agent": "mini-SWE-agent",
       "effort": "high",
@@ -523,7 +535,7 @@
     },
     {
       "id": "tb-44",
-      "rank": 43,
+      "rank": 44,
       "model": "Grok 4.5",
       "agent": "Grok Build",
       "effort": "high",
@@ -535,7 +547,7 @@
     },
     {
       "id": "tb-45",
-      "rank": 45,
+      "rank": 46,
       "model": "Sonnet 5",
       "agent": "Claude Code",
       "effort": "max",
@@ -547,7 +559,7 @@
     },
     {
       "id": "tb-46",
-      "rank": 46,
+      "rank": 47,
       "model": "Hy4 Flash",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -559,7 +571,7 @@
     },
     {
       "id": "tb-47",
-      "rank": 47,
+      "rank": 48,
       "model": "MiniMax M3",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -571,7 +583,7 @@
     },
     {
       "id": "tb-48",
-      "rank": 48,
+      "rank": 49,
       "model": "DeepSeek V4 Pro 0813",
       "agent": "Claude Code",
       "effort": "max",
@@ -583,7 +595,7 @@
     },
     {
       "id": "tb-49",
-      "rank": 49,
+      "rank": 50,
       "model": "Beam 1.0",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -595,7 +607,7 @@
     },
     {
       "id": "tb-50",
-      "rank": 50,
+      "rank": 51,
       "model": "Gemini 3.1 Pro",
       "agent": "Antigravity CLI",
       "effort": "high",
@@ -607,7 +619,7 @@
     },
     {
       "id": "tb-51",
-      "rank": 51,
+      "rank": 52,
       "model": "GPT-5.4 Mini",
       "agent": "Codex",
       "effort": "xhigh",
@@ -619,7 +631,7 @@
     },
     {
       "id": "tb-52",
-      "rank": 52,
+      "rank": 53,
       "model": "Inkling Small",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -631,7 +643,7 @@
     },
     {
       "id": "tb-53",
-      "rank": 53,
+      "rank": 54,
       "model": "Nemotron 3.5 Super VL",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -643,7 +655,7 @@
     },
     {
       "id": "tb-54",
-      "rank": 54,
+      "rank": 55,
       "model": "Inkling",
       "agent": "mini-swe-agent",
       "effort": "none",
