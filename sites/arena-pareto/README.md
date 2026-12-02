@@ -2,6 +2,14 @@
 
 A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel, Arena WebDev, Terminal-Bench and LiveBench 2.0. Each chart uses its own score scale and cost measure.
 
+## Amazon Ergo status · December 2, 2026
+
+Arena announced that Ergo is available for testing in Agent Arena, Code Arena: WebDev and Text Arena, with scores forthcoming. The public Agent Arena and WebDev pages still show November 22 and November 23 leaderboard snapshots and do not list Ergo.
+
+Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. The tbench.ai snapshot used for this page's Terminal-Bench Pareto chart does not contain an Ergo run with both a score and comparable total run cost, so Ergo is not plotted there yet.
+
+Sources: [Arena Agent Arena](https://arena.ai/leaderboard/agent/pareto), [Arena WebDev](https://arena.ai/leaderboard/code/pareto), [Artificial Analysis Ergo results](https://artificialanalysis.ai/models/amazon-ergo).
+
 ## Agent Arena snapshot
 
 - Source: <https://arena.ai/leaderboard/agent/pareto>
