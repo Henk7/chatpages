@@ -1,11 +1,11 @@
 {
-  "checkedDate": "01.12.2026",
-  "checkedAt": "2026-12-01T21:31:39+01:00",
+  "checkedDate": "02.12.2026",
+  "checkedAt": "2026-12-02T01:21:14+01:00",
   "checked": true,
   "requiredCount": 10,
-  "confirmedCount": 10,
-  "shortfall": 0,
-  "statusNote": "Stand Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna): 10 von 10 Siebensitzer-Angeboten direkt am Inserat geprüft; Preis, Erstzulassung/Kilometer, sieben Sitze und ISOFIX bzw. Herstellerkonfiguration erneut kontrolliert. Filter: höchstens zwei Jahre alt und höchstens 50.000 km, Stichtag 1.12.2026.",
+  "confirmedCount": 9,
+  "shortfall": 1,
+  "statusNote": "Stand Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna): 9 von 10 7-Sitzer-Angebote direkt geprüft. 1 abgelaufenes Inserat wurde entfernt, weil seine URL nur noch auf eine allgemeine Kategorie weiterleitet. Filter am Prüftag neu berechnet: höchstens zwei Jahre alt und höchstens 50.000 km; nur einzeln bestätigte Inserate bleiben aktiv.",
   "offers": [
     {
       "model": "Opel Combo 1.5 Diesel",
@@ -33,11 +33,11 @@
         "3× ISOFIX Reihe 2 laut passender Opel-Sitzkonfiguration; Inserat bestätigt das Fahrzeug mit 7 Sitzen und ISOFIX",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
       "rank": 1,
       "rankLabel": "#1"
     },
@@ -67,11 +67,11 @@
         "3× ISOFIX Reihe 2 laut Opel-Konfiguration; Inserat nennt ISOFIX und sieben Sitze",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
       "rank": 2,
       "rankLabel": "#2"
     },
@@ -101,11 +101,11 @@
         "3× ISOFIX Reihe 2 laut Citroën-Produktblatt; Inserat nennt ISOFIX und drei Einzelsitze Reihe 2",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
       "rank": 3,
       "rankLabel": "#3"
     },
@@ -135,11 +135,11 @@
         "3× ISOFIX Reihe 2 laut Opel-Konfiguration; Inserat nennt ISOFIX und sieben Sitze",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
       "rank": 4,
       "rankLabel": "#4"
     },
@@ -169,11 +169,11 @@
         "3× ISOFIX Reihe 2 laut Opel-Konfiguration; Inserat nennt 7-Sitzer und ISOFIX",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
       "rank": 5,
       "rankLabel": "#5"
     },
@@ -203,11 +203,11 @@
         "ISOFIX-Halteösen laut VW in zweiter und dritter Sitzreihe; Ausstattung am konkreten Fahrzeug/FIN abgleichen",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
       "rank": 6,
       "rankLabel": "#6"
     },
@@ -237,47 +237,13 @@
         "3× ISOFIX in Reihe 2 laut VW MY26-Preisliste; Inserat bestätigt 7 Sitze und ISOFIX",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
       "rank": 7,
       "rankLabel": "#7"
-    },
-    {
-      "model": "Fiat Doblò Maxi Serie 3",
-      "trim": "XL · Automatik · 7-Sitzer",
-      "location": "Villach (Kärnten)",
-      "price": 32790,
-      "reg": "07/2025",
-      "km": 101,
-      "fuel": "Diesel",
-      "hp": 131,
-      "gearbox": "Automatik",
-      "android": "Nicht im Inserat belegt",
-      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/fiat-doblo-doblo-maxi-serie-3-automatik-xl-7-sitzer-1437470254/",
-      "source": "Willhaben · Auto Süd - MH GmbH",
-      "proof": "https://www.media.stellantis.com/at-de/fiat/press/der-neue-fiat-e-doblo-und-doblo-erfindungsreichtum-fuer-die-aufgaben-des-alltags",
-      "iso": "3× ISOFIX · drei Einzelsitze in Reihe 2 laut Fiat-Herstellerbeleg; Inserat bestätigt 7-Sitzer und ISOFIX",
-      "note": "Inserat bestätigt 7 Sitze, Automatik, EZ 07/2025, 101 km, Preis und ISOFIX; Fiat-Produktinformation bestätigt die ISOFIX-Halterungen an allen drei hinteren Sitzen.",
-      "basis": "Doblò Maxi XL · 7-Sitzer",
-      "country": "AT",
-      "atPrice": 32790,
-      "seats": "7",
-      "cost": "Inserierter österreichischer Bar-Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten vor Kauf klären.",
-      "features": [
-        "7 Sitze",
-        "3× ISOFIX · drei Einzelsitze in Reihe 2 laut Fiat-Herstellerbeleg; Inserat bestätigt 7-Sitzer und ISOFIX",
-        "Österreichisches Kaufangebot"
-      ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
-      "checked": true,
-      "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
-      "rank": 8,
-      "rankLabel": "#8"
     },
     {
       "model": "Opel Combo XL 1.5 Diesel 130",
@@ -305,13 +271,13 @@
         "3× ISOFIX Reihe 2 laut Opel-Konfiguration; Angebot weist 7 Sitze aus",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
-      "rank": 9,
-      "rankLabel": "#9"
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
+      "rank": 8,
+      "rankLabel": "#8"
     },
     {
       "model": "VW Caddy 2.0 TDI Maxi Style",
@@ -339,13 +305,13 @@
         "ISOFIX-Befestigungen auf allen Sitzen laut VW-7-Sitzer-Angabe; Inserat bestätigt Maxi/7 Sitze und ISOFIX",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "02.12.2026",
+      "checkedAt": "2026-12-02T01:21:14+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
-      "rank": 10,
-      "rankLabel": "#10"
+      "change": "Inserat am Mittwoch, 2. Dezember 2026 um 01:21:14 Uhr (Europe/Vienna) direkt geöffnet. Preis, Verfügbarkeit, Erstzulassung, Laufleistung, Sitzanzahl und ISOFIX-Angabe am konkreten Inserat bzw. passenden Herstellerbeleg geprüft. Filter neu berechnet: höchstens zwei Jahre und höchstens 50.000 km am 2.12.2026.",
+      "rank": 9,
+      "rankLabel": "#9"
     }
   ],
   "staleReferences": [
@@ -1015,6 +981,41 @@
       "rankLabel": "#8 · 7 Sitze",
       "lastCheckAttemptAt": "2026-11-22T01:37:47+01:00",
       "staleReferenceReason": "Am 22.11.2026 direkt erneut geprüft: das konkrete willhaben-Inserat ist abgelaufen und leitet auf eine allgemeine Suchseite um. Preis, Verfügbarkeit und Sitz-/ISOFIX-Ausstattung daher nicht mehr als aktuell bestätigt."
+    },
+    {
+      "model": "Fiat Doblò Maxi Serie 3",
+      "trim": "XL · Automatik · 7-Sitzer",
+      "location": "Villach (Kärnten)",
+      "price": 32790,
+      "reg": "07/2025",
+      "km": 101,
+      "fuel": "Diesel",
+      "hp": 131,
+      "gearbox": "Automatik",
+      "android": "Nicht im Inserat belegt",
+      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/fiat-doblo-doblo-maxi-serie-3-automatik-xl-7-sitzer-1437470254/",
+      "source": "Willhaben · Auto Süd - MH GmbH",
+      "proof": "https://www.media.stellantis.com/at-de/fiat/press/der-neue-fiat-e-doblo-und-doblo-erfindungsreichtum-fuer-die-aufgaben-des-alltags",
+      "iso": "3× ISOFIX · drei Einzelsitze in Reihe 2 laut Fiat-Herstellerbeleg; Inserat bestätigt 7-Sitzer und ISOFIX",
+      "note": "Inserat bestätigt 7 Sitze, Automatik, EZ 07/2025, 101 km, Preis und ISOFIX; Fiat-Produktinformation bestätigt die ISOFIX-Halterungen an allen drei hinteren Sitzen.",
+      "basis": "Doblò Maxi XL · 7-Sitzer",
+      "country": "AT",
+      "atPrice": 32790,
+      "seats": "7",
+      "cost": "Inserierter österreichischer Bar-Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten vor Kauf klären.",
+      "features": [
+        "7 Sitze",
+        "3× ISOFIX · drei Einzelsitze in Reihe 2 laut Fiat-Herstellerbeleg; Inserat bestätigt 7-Sitzer und ISOFIX",
+        "Österreichisches Kaufangebot"
+      ],
+      "checkedDate": "01.12.2026",
+      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checked": false,
+      "lowestMatchingTrim": false,
+      "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
+      "rank": 8,
+      "rankLabel": "Abgelaufen · entfernt am 2.12.2026",
+      "staleReferenceReason": "Direktprüfung am 2.12.2026: Die Inserats-URL leitet nur noch auf eine allgemeine Fahrzeugkategorie weiter; Verfügbarkeit und Angebot sind nicht mehr konkret bestätigt. Aus der aktiven Liste entfernt."
     }
   ]
 }
