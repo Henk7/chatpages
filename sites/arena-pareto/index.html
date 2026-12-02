@@ -263,7 +263,7 @@
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
       <p class="availability-note"><strong>Snapshot update · Dec 1:</strong> Added Terminal-Bench 4.1 and LiveBench 2.0 alongside the Arena snapshots. Inkling 2 Mini appears in the overall, coding-only and WebDev snapshots; Coding Index remains separate from WebDev.</p>
-      <p class="availability-note"><strong>Ergo update · Dec 2:</strong> Amazon Ergo is available to test in Arena’s Agent Arena, Code Arena: WebDev and Text Arena; Arena says scores are coming soon. Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. The Terminal-Bench Pareto chart needs total run cost, and the snapshot has no comparable Ergo cost, so it has no point yet. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
+      <p class="availability-note"><strong>Ergo update · Dec 2:</strong> Amazon Ergo is available to test in Arena’s Agent Arena, Code Arena: WebDev and Text Arena; Arena says scores are coming soon. Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. Ergo is now plotted in the LiveBench 2.0 chart at 63.1 overall and $0.676 per successful task; the official Terminal-Bench snapshot does not yet include it. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
       <div class="hero-actions">
         <a class="button primary source-link" href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Open Arena source ↗</a>
         <a class="button" href="https://paraplouis.github.io/llm-pareto-frontier/" target="_blank" rel="noopener noreferrer">Text Arena Pareto chart ↗</a>
@@ -499,8 +499,8 @@
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
       <div id="terminalbench-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>This is a dated Terminal-Bench 4.1 snapshot captured December 1, 2026. The published leaderboard rounds total cost to $0.1k. On the logarithmic axis ($0.05k to $20k), entries shown as $0.0k are placed at the $0.05k floor; treat those positions as approximate. The frontier is calculated from the rounded published costs and may differ from tbench.ai’s frontier, which can use unrounded values. The official total cost is summed across all trials, not a per-task median, so it should not be compared directly with the cost axes in the other charts. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official leaderboard and Pareto chart ↗</a></p>
-        <details class="coding-list"><summary>Browse all 54 configurations</summary>
+        <p>This is a dated Terminal-Bench 4.1 snapshot captured December 2, 2026. The published leaderboard rounds total cost to $0.1k. On the logarithmic axis ($0.05k to $20k), entries shown as $0.0k are placed at the $0.05k floor; treat those positions as approximate. The frontier is calculated from the rounded published costs and may differ from tbench.ai’s frontier, which can use unrounded values. The official total cost is summed across all trials, not a per-task median, so it should not be compared directly with the cost axes in the other charts. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official leaderboard and Pareto chart ↗</a></p>
+        <details class="coding-list"><summary>Browse all 55 configurations</summary>
           <div class="table-controls">
             <div class="control-group">
               <label class="search-box"><span class="sr-only">Search Terminal-Bench models</span><input id="terminalbench-search" class="control-input" type="search" placeholder="Search models, agents, or developers…" autocomplete="off"></label>
@@ -547,8 +547,8 @@
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
       <div id="livebench-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>This chart snapshots all 41 models in LiveBench 2.0’s November 6, 2026 release, using the official overall score and cost per successful task. Overall is the weighted mean of suite scores (Long Agentic ×2, Design ×1.5, Coding ×1.5, and other suites ×1); LiveBench defines cost per successful task as total cost divided by task count and score, scaled per 100 points. Values use the precision shown by LiveBench; the Pareto line is calculated from those displayed values. The leaderboard page was last updated November 11, 2026. <a href="https://livebench.ai/#/" target="_blank" rel="noopener noreferrer">View the official leaderboard and Insights ↗</a></p>
-        <details class="coding-list"><summary>Browse all 41 models</summary>
+        <p>This chart snapshots all 42 models in LiveBench 2.0’s November 6, 2026 release, using the official overall score and cost per successful task. Overall is the weighted mean of suite scores (Long Agentic ×2, Design ×1.5, Coding ×1.5, and other suites ×1); LiveBench defines cost per successful task as total cost divided by task count and score, scaled per 100 points. Values use the precision shown by LiveBench; the Pareto line is calculated from those displayed values. The leaderboard page was last updated November 11, 2026. <a href="https://livebench.ai/#/" target="_blank" rel="noopener noreferrer">View the official leaderboard and Insights ↗</a></p>
+        <details class="coding-list"><summary>Browse all 42 models</summary>
           <div class="table-controls">
             <div class="control-group">
               <label class="search-box"><span class="sr-only">Search LiveBench models</span><input id="livebench-search" class="control-input" type="search" placeholder="Search models or developers…" autocomplete="off"></label>
@@ -1268,11 +1268,11 @@
         });
     })();
   </script>
-  <script src="./agentduel.js?v=20261130a"></script>
+  <script src="./agentduel.js?v=20261202a"></script>
   <script src="./webdev.js?v=20261129a"></script>
 <script src="./coding.js?v=20261130a"></script>
-  <script src="./terminalbench.js?v=20261201a"></script>
-  <script src="./benchmark-pareto.js?v=20261201a"></script>
+  <script src="./terminalbench.js?v=20261202a"></script>
+  <script src="./benchmark-pareto.js?v=20261202a"></script>
   <script>
     (() => {
       const charts = [
