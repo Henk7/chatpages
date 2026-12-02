@@ -4,9 +4,9 @@ A mobile-friendly explorer of dated snapshots from the overall and coding-only A
 
 ## Amazon Ergo status · December 2, 2026
 
-Arena announced that Ergo is available for testing in Agent Arena, Code Arena: WebDev and Text Arena, with scores forthcoming. The public Agent Arena and WebDev pages still show November 22 and November 23 leaderboard snapshots and do not list Ergo.
+Arena announced that Ergo is available for testing in Agent Arena, Code Arena: WebDev and Text Arena, with scores forthcoming. The latest public Arena views checked December 2 do not list Ergo; the agent boards are dated December 1 and WebDev November 30.
 
-Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. The tbench.ai snapshot used for this page's Terminal-Bench Pareto chart does not contain an Ergo run with both a score and comparable total run cost, so Ergo is not plotted there yet.
+Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench 2.0 lists Ergo at 63.1 overall and $0.676 per successful task; it is included in that chart. The tbench.ai snapshot does not contain an Ergo run.
 
 Sources: [Arena Agent Arena](https://arena.ai/leaderboard/agent/pareto), [Arena WebDev](https://arena.ai/leaderboard/code/pareto), [Artificial Analysis Ergo results](https://artificialanalysis.ai/models/amazon-ergo).
 
@@ -49,7 +49,7 @@ The explorer is an independent reproduction of public Arena and AgentDuel data a
 
 ## AgentDuel comparison
 
-The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated November 30, 2026, at 07:20 UTC (08:20 CET). Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
+The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated December 2, 2026, at 18:40 UTC (19:40 CET). Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
 
 - `agentduel-data.json` contains 12 ranked models and no provisional models in this generation. Gemini 4 Neon is rank 3, Qwen 4 Max rank 4, GPT-6.2 Astra rank 6, GPT-6.2 Sol rank 10, and MiMo-V2.6 Flash rank 11.
 - `agentduel.js` draws a second independent, pannable and zoomable SVG and builds its table. The frontier is calculated only from ranked models.
@@ -68,7 +68,7 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 ## Terminal-Bench 4.1 Pareto chart
 
 - Source: <https://www.tbench.ai/?view=pareto>
-- The leaderboard snapshot was captured December 1, 2026: 54 configurations, 53 with a published cost.
+- The leaderboard snapshot was captured December 2, 2026: 55 configurations, 54 with a published cost.
 - Metric: resolution rate, with the published 95% confidence interval, plotted against total cost summed across all trials.
 - The x-axis is logarithmic from $0.05k to $20k. Source costs are rounded to $0.1k; entries shown as $0.0k are placed at the $0.05k axis floor, so their horizontal positions are approximate.
 - The green frontier is calculated from the rounded source costs and may differ from tbench.ai's frontier, which can use unrounded values.
@@ -78,8 +78,8 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 ## LiveBench 2.0 Pareto chart
 
 - Source: <https://livebench.ai/#/>
-- Latest release in this snapshot: November 6, 2026; the source page reports its latest update as November 11, 2026. Captured December 1, 2026.
-- Metric: overall score vs. cost per successful task, both as displayed by the official leaderboard; 41 models are included.
+- Latest release in this snapshot: November 6, 2026; the source page reports its latest update as November 11, 2026. Captured December 2, 2026.
+- Metric: overall score vs. cost per successful task, both as displayed by the official leaderboard; 42 models are included.
 - The x-axis is logarithmic from $0.10 to $10. The green frontier is calculated from the displayed cost and score values.
 - livebench-data.json stores the snapshot. benchmark-pareto.js uses the same pannable and zoomable SVG chart style and controls as the other benchmark charts.
 
