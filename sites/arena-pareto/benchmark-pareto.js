@@ -4,6 +4,7 @@
   const brands = [
     {pattern:/^(GPT|gpt|o[34])\b/i,name:"OpenAI",mark:"O",color:"#12806a"},
     {pattern:/^(Gemini|Gemma)\b/i,name:"Google",mark:"G",color:"#4285f4"},
+    {pattern:/^(Amazon|Ergo)\b/i,name:"Amazon",mark:"a",color:"#e99a19"},
     {pattern:/^Claude\b/i,name:"Anthropic",mark:"A",color:"#d87954"},
     {pattern:/^DeepSeek\b/i,name:"DeepSeek",mark:"D",color:"#5478ed"},
     {pattern:/^MiniMax\b/i,name:"MiniMax",mark:"MM",color:"#737a87"},
@@ -172,7 +173,7 @@
     $("search").addEventListener("input",renderRows);
     $("sort").addEventListener("change",renderRows);
     $("frontier-toggle").addEventListener("click",event=>{tableFrontier=!tableFrontier;event.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-    fetch("./"+file+"?v=20261201a").then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();}).then(result=>{
+    fetch("./"+file+"?v=20261202a").then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();}).then(result=>{
       snapshot=result;
       scene.minCost=snapshot.minCost;scene.maxCost=snapshot.maxCost;scene.minLog=Math.log10(scene.minCost);scene.maxLog=Math.log10(scene.maxCost);
       data=snapshot.records;
