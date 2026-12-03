@@ -511,6 +511,15 @@
       "score": 802,
       "cost": 0.04,
       "costCapturedAt": "2026-11-24"
+    },
+    {
+      "rank": 32,
+      "model": "Ergo",
+      "score": 1108,
+      "cost": 0.28,
+      "costCapturedAt": "2026-12-03",
+      "scoreCapturedAt": "2026-12-03",
+      "rankingNote": "Rank 32 on December 3, 2026; other ranks from November 22 snapshot"
     }
   ],
   "frontierCapturedAt": "November 30, 2026",
