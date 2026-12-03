@@ -263,7 +263,7 @@
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
       <p class="availability-note"><strong>Snapshot update · Dec 1:</strong> Added Terminal-Bench 4.1 and LiveBench 2.0 alongside the Arena snapshots. Inkling 2 Mini appears in the overall, coding-only and WebDev snapshots; Coding Index remains separate from WebDev.</p>
-      <p class="availability-note"><strong>Ergo update · Dec 3:</strong> Arena’s homepage listed Amazon Ergo at #41 in WebDev when checked on Dec 3; an Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart below is an older snapshot; Ergo’s rating and task cost could not be verified for plotting. Arena’s homepage also lists Ergo at #32 in Agent Arena; an Agent Coding Index score and comparable task cost have not been verified. Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. Ergo is now plotted in the LiveBench 2.0 chart at 63.1 overall and $0.676 per successful task; the official Terminal-Bench snapshot does not yet include it. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
+      <p class="availability-note"><strong>Ergo update · Dec 3:</strong> Arena’s homepage listed Amazon Ergo at #41 in WebDev when checked on Dec 3; an Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart below is an older snapshot; Ergo’s rating and task cost could not be verified for plotting. Ergo is plotted on the Agent Arena chart at index 1,108 and $0.28 median per task (rank #32 on Dec 3). The other Agent chart scores and ranks are from the Nov 22 snapshot, so ranks are from different dates; the published frontier is older. An Agent Coding Index score has not been verified. Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. Ergo is now plotted in the LiveBench 2.0 chart at 63.1 overall and $0.676 per successful task; the official Terminal-Bench snapshot does not yet include it. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
       <div class="hero-actions">
         <a class="button primary source-link" href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Open Arena source ↗</a>
         <a class="button" href="https://paraplouis.github.io/llm-pareto-frontier/" target="_blank" rel="noopener noreferrer">Text Arena Pareto chart ↗</a>
@@ -619,6 +619,7 @@
       const frontierKey = (item) => `${item.rank}|${item.model}`;
       const frontierSet = () => new Set(frontier.map(frontierKey));
       const labBrands = [
+        { pattern: /^Ergo\b/i, name: "Amazon", mark: "a", color: "#e99a19" },
         { pattern: /^(Claude)\b/i, name: "Anthropic", mark: "A", color: "#d87954" },
         { pattern: /^(GPT|OpenAI)\b/i, name: "OpenAI", mark: "O", color: "#12806a" },
         { pattern: /^Gemini\b/i, name: "Google", mark: "G", color: "#4285f4" },
@@ -797,7 +798,7 @@
           <span><strong>${sessions}</strong> Arena sessions</span>
           <span>Leaderboard date <strong>${meta.pageDate}</strong></span>\n          <span>Full table captured <strong>${meta.capturedDate}</strong></span>\n          <span>Cost availability checked <strong>${meta.costAvailabilityCheckedAt}</strong></span>\n          <span>Published frontier checked <strong>${meta.frontierCapturedAt}</strong></span>
         `;
-        $("#snapshot-note").innerHTML = `Arena's Agent leaderboard showed <strong>${meta.boardModels} models</strong> and ${sessions} sessions, dated <strong>${meta.pageDate}</strong>. Rankings were captured ${meta.capturedDate}; cost availability was rechecked ${meta.costAvailabilityCheckedAt}: ${data.length} models have a published cost and appear on the chart; ${missing} lack a published cost and are listed as N/A. The published frontier prices were checked ${meta.frontierCapturedAt}; non-frontier costs retain their full-table capture date, shown per row in the CSV. The green line follows Arena’s published frontier, which may use unrounded values. Costs cover the last 14 days. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
+        $("#snapshot-note").innerHTML = `Arena's Agent leaderboard showed <strong>${meta.boardModels} models</strong> and ${sessions} sessions, dated <strong>${meta.pageDate}</strong>. Rankings were captured ${meta.capturedDate}; cost availability was rechecked ${meta.costAvailabilityCheckedAt}: ${data.length} models have a published cost and appear on the chart; ${missing} lack a published cost and are listed as N/A. The published frontier prices were checked ${meta.frontierCapturedAt}; non-frontier costs retain their full-table capture date, shown per row in the CSV. Ergo’s score, rank and cost were added from December 3; all other scores and ranks are from the older snapshot, so ranks can be duplicated. The green line follows Arena’s older published frontier, which may use unrounded values and does not reflect the added Ergo point. Costs cover the last 14 days. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
       }
     function renderFrontier() {
         const holder = $("#frontier-list");
@@ -1243,7 +1244,7 @@
         URL.revokeObjectURL(url);
       });
 
-      fetch("./data.json?v=20261130")
+      fetch("./data.json?v=20261203ergo")
         .then((response) => { if (!response.ok) throw new Error("Could not load the model snapshot."); return response.json(); })
         .then((snapshot) => {
           allData = snapshot.records;
