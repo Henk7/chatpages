@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>YouTube Allowlist</title>
+<style>
+:root{color-scheme:light dark;font:16px/1.5 system-ui;--accent:#4479dc}*{box-sizing:border-box}body{margin:0;background:Canvas;color:CanvasText}main{max-width:900px;margin:auto;padding:24px 16px}h1{font-size:1.9rem;margin:0}p{margin:8px 0 16px}section{border:1px solid GrayText;border-radius:10px;padding:16px;margin:16px 0}label{display:block;font-weight:650;margin-bottom:6px}textarea,input{font:inherit;width:100%;padding:10px;border:1px solid GrayText;border-radius:6px;background:Field;color:FieldText}textarea{min-height:110px;resize:vertical}button,a.action{font:inherit;padding:9px 14px;border:1px solid GrayText;border-radius:6px;background:ButtonFace;color:ButtonText;cursor:pointer;text-decoration:none;display:inline-block}button.primary{background:#2857a9;color:white;border-color:#2857a9}button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;background:Field;padding:12px;border-radius:6px}small{opacity:.8}a{color:LinkText}#status{overflow-wrap:anywhere}h2{font-size:1.1rem;margin:0 0 12px}
+</style></head><body><main>
+<h1>YouTube Allowlist</h1><p>Manage video and playlist IDs for the remote YouTube filter.</p>
+<section><h2>Published endpoint</h2><input id="endpoint" readonly aria-label="Remote allowlist URL"><div class="actions"><button id="copyUrl">Copy URL</button><a class="action" href="allowlist.json">Open JSON</a><button id="reload">Reload published list</button></div><small>The extension should fetch the JSON URL, not this HTML page. The published list is public.</small></section>
+<section><h2>Edit allowlist</h2><div class="grid"><div><label for="videos">Videos</label><textarea id="videos" placeholder="Video IDs or YouTube URLs, one per line"></textarea></div><div><label for="playlists">Playlists</label><textarea id="playlists" placeholder="Playlist IDs or playlist URLs, one per line"></textarea></div></div><div class="actions"><button id="validate">Validate / normalize</button><button id="import">Import JSON</button><input id="file" type="file" accept=".json,application/json" hidden></div><p id="status" role="status" aria-live="polite">Loading…</p><pre id="preview"></pre><div class="actions"><button class="primary" id="copyJson">Copy JSON</button><button id="download">Download JSON</button><a class="action" target="_blank" rel="noopener" href="https://github.com/Henk7/chatpages/edit/main/sites/youtube-allowlist/allowlist.json">Edit on GitHub / publish</a></div><small>Copy the validated JSON into the GitHub editor and commit it to main to publish. Editing here does not automatically change the remote file. Maximum 10,000 input entries total and 1,000,000 UTF-8 bytes.</small></section>
+</main><script>
+"use strict";
+const $=id=>document.getElementById(id), maxBytes=1000000,maxEntries=10000;
+const endpoint=new URL("allowlist.json",location.href).href;
+$("endpoint").value=endpoint;
+const bytes=s=>new TextEncoder().encode(s).length;
+const patterns={videos:/^[A-Za-z0-9_-]{11}$/,playlists:/^[A-Za-z0-9_-]{12,64}$/};
+function normalize(entry,kind){
+ if(entry&&typeof entry==="object"&&!Array.isArray(entry))return normalize(entry.id,kind)||normalize(entry.url,kind);
+ if(typeof entry!=="string")return null;
+ const s=entry.trim();if(patterns[kind].test(s))return s;
+ try{const u=new URL(s);if(!["http:","https:"].includes(u.protocol))return null;
+ const host=u.hostname.toLowerCase(),parts=u.pathname.split("/").filter(Boolean);
+ if(!["youtube.com","www.youtube.com","m.youtube.com","music.youtube.com","youtu.be","www.youtu.be","www.youtube-nocookie.com","youtube-nocookie.com"].includes(host))return null;
+ const id=kind==="playlists"?u.searchParams.get("list"):host.endsWith("youtu.be")?parts[0]:u.searchParams.get("v")||(["shorts","embed","live","v"].includes(parts[0])?parts[1]:null);
+ return typeof id==="string"&&patterns[kind].test(id)?id:null;
+ }catch{return null;}
+}
+function parse(raw){
+ if(bytes(raw)>maxBytes)throw Error("JSON exceeds 1 MB.");
+ const data=JSON.parse(raw);
+ if(!data||typeof data!=="object"||Array.isArray(data)||(!Array.isArray(data.videos)&&!Array.isArray(data.playlists)))throw Error("Expected an object with videos and/or playlists arrays.");
+ for(const k of ["videos","playlists"])if(k in data&&!Array.isArray(data[k]))throw Error(k+" must be an array.");
+ const count=(data.videos||[]).length+(data.playlists||[]).length;if(count>maxEntries)throw Error("Too many entries.");
+ let skipped=0,duplicates=0;const out={videos:[],playlists:[]};
+ for(const k of ["videos","playlists"]){const set=new Set();for(const e of data[k]||[]){const id=normalize(e,k);if(!id)skipped++;else if(set.has(id))duplicates++;else set.add(id);}out[k]=[...set];}
+ if(count&&out.videos.length+out.playlists.length===0)throw Error("No valid entries; previous list retained.");
+ return {out,skipped,duplicates};
+}
+let good=null;
+function apply(result,source){good=result.out;for(const k of ["videos","playlists"])$(k).value=good[k].join("\n");$("preview").textContent=JSON.stringify(good,null,2);$("status").textContent=source+": "+good.videos.length+" videos, "+good.playlists.length+" playlists; "+result.skipped+" invalid skipped, "+result.duplicates+" duplicates removed.";}
+function draft(){const obj={};for(const k of ["videos","playlists"])obj[k]=$(k).value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);return parse(JSON.stringify(obj));}
+function validate(){try{apply(draft(),"Validated");return true;}catch(e){$("status").textContent=e.message;return false;}}
+async function reload(){try{const r=await fetch(endpoint,{cache:"no-cache",signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error("HTTP "+r.status);const reader=r.body.getReader(),decoder=new TextDecoder("utf-8",{fatal:true});let size=0,raw="";try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>maxBytes)throw Error("JSON exceeds 1 MB.");raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();}finally{await reader.cancel();}apply(parse(raw),"Published list loaded");}catch(e){$("status").textContent="Load failed: "+e.message+" Previous list retained.";}}
+async function copy(s){try{await navigator.clipboard.writeText(s);$("status").textContent="Copied.";}catch{$("status").textContent="Clipboard unavailable; select and copy manually.";}}
+$("copyUrl").onclick=()=>copy(endpoint);$("reload").onclick=reload;$("validate").onclick=validate;$("import").onclick=()=>$("file").click();
+$("file").onchange=async()=>{try{const f=$("file").files[0];if(!f)return;if(f.size>maxBytes)throw Error("JSON exceeds 1 MB.");apply(parse(await f.text()),"Imported");}catch(e){$("status").textContent="Import rejected: "+e.message;}finally{$("file").value="";}};
+$("copyJson").onclick=()=>{if(validate())copy(JSON.stringify(good,null,2)+"\n");};
+$("download").onclick=()=>{if(!validate())return;const u=URL.createObjectURL(new Blob([JSON.stringify(good,null,2)+"\n"],{type:"application/json"}));const a=document.createElement("a");a.href=u;a.download="allowlist.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+reload();
+</script></body></html>
