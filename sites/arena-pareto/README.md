@@ -2,9 +2,9 @@
 
 A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel, Arena WebDev, Terminal-Bench and LiveBench 2.0. Each chart uses its own score scale and cost measure.
 
-## Amazon Ergo status · December 2, 2026
+## Amazon Ergo status · December 3, 2026
 
-Arena announced that Ergo is available for testing in Agent Arena, Code Arena: WebDev and Text Arena, with scores forthcoming. The latest public Arena views checked December 2 do not list Ergo; the agent boards are dated December 1 and WebDev November 30.
+Arena’s homepage lists Ergo at approximately rank 31–32 on the WebDev leaderboard as of December 3. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. An Agent Arena Coding Index result has not been confirmed.
 
 Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench 2.0 lists Ergo at 63.1 overall and $0.676 per successful task; it is included in that chart. The tbench.ai snapshot does not contain an Ergo run.
 
