@@ -4,7 +4,7 @@ A mobile-friendly explorer of dated snapshots from the overall and coding-only A
 
 ## Amazon Ergo status · December 3, 2026
 
-Arena’s homepage listed Ergo at #41 in WebDev when checked December 3. An Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. Arena’s homepage also lists Ergo at #32 in Agent Arena. An Agent Coding Index score and comparable task cost have not been verified.
+Arena’s homepage listed Ergo at #41 in WebDev when checked December 3. An Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. Arena's Agent leaderboard listed Ergo at #32, index 1,108 (95% interval 1,075–1,142), and $0.28 median cost per task on December 3. It is plotted in the Agent chart. Other Agent scores and ranks are from the November 22 snapshot; the published frontier remains older and is not recalculated with Ergo. An Agent Coding Index score has not been verified.
 
 Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench 2.0 lists Ergo at 63.1 overall and $0.676 per successful task; it is included in that chart. The tbench.ai snapshot does not contain an Ergo run.
 
@@ -15,7 +15,7 @@ Sources: [Arena Agent Arena](https://arena.ai/leaderboard/agent/pareto), [Arena 
 - Source: <https://arena.ai/leaderboard/agent/pareto>
 - Arena board date: November 22, 2026; captured November 24, 2026
 - Metric: Agent Arena Index, plotted against median task cost (50th percentile, last 14 days)
-- 69 ranked models; 61 with published costs are plotted; eight without a cost remain in the table as N/A. Cost availability was rechecked November 30, 2026.
+- The November 22 snapshot has 69 ranked models; 61 with published costs are plotted and eight remain in the table as N/A. Ergo was added separately on December 3, bringing the plotted count to 62. Cost availability was rechecked November 30, 2026.
 - Sessions displayed by Arena: 3,175,883
 - The chart uses Arena's published 14-model cost frontier. Frontier prices and cost availability were checked November 30, 2026; non-frontier costs retain the November 24 full-table capture. The CSV includes each cost capture date.
 
