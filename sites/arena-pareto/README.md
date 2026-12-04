@@ -4,7 +4,7 @@ A mobile-friendly explorer of dated snapshots from the overall and coding-only A
 
 ## Amazon Ergo status · December 3, 2026
 
-Arena’s homepage listed Ergo at #41 in WebDev when checked December 3. An Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. Arena's Agent leaderboard listed Ergo at #32, index 1,108 (95% interval 1,075–1,142), and $0.28 median cost per task on December 3. It is plotted in the Agent chart. Other Agent scores and ranks are from the November 22 snapshot; the published frontier remains older and is not recalculated with Ergo. An Agent Coding Index score has not been verified.
+Arena’s homepage listed Ergo at #41 in WebDev when checked December 3. An Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. Arena's Agent leaderboard listed Ergo at #32, index 1,108 (95% interval 1,075–1,142), and $0.28 median cost per task on December 3. It is plotted in the Agent chart. Other Agent scores and ranks are from the November 22 snapshot; the published frontier remains older and is not recalculated with Ergo. Arena reports a Coding Index score of 1,187 at rank #23; a coding-specific task cost was not verified. Source: https://www.teapaw.org/arena/media.
 
 Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench 2.0 lists Ergo at 63.1 overall and $0.676 per successful task; it is included in that chart. The tbench.ai snapshot does not contain an Ergo run.
 
