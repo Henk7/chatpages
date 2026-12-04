@@ -4,7 +4,7 @@
   "country": "AT",
   "currency": "EUR",
   "checked_at": "2026-12-04T02:29:18+01:00",
-  "checked_label": "Freitag, 4. Dezember 2026 um 02:29:18 Uhr (Europe/Vienna) (Europe/Vienna)",
+  "checked_label": "Freitag, 4. Dezember 2026 um 02:29:18 Uhr (Europe/Vienna)",
   "thresholds": {
     "great": 0.3,
     "good": 0.35,
@@ -30,7 +30,8 @@
       "unit_price": 0.3042063492063492,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 1
+      "rank": 1,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "Amazon Marketplace · WIVORA",
@@ -49,7 +50,8 @@
       "unit_price": 0.43515873015873013,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 2
+      "rank": 2,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "0815.at",
@@ -68,7 +70,8 @@
       "unit_price": 0.4602380952380953,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 3
+      "rank": 3,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "BIPA",
@@ -87,7 +90,8 @@
       "unit_price": 0.523015873015873,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 4
+      "rank": 4,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "dm.at",
@@ -106,7 +110,8 @@
       "unit_price": 0.523015873015873,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 5
+      "rank": 5,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "Amazon Marketplace · WeServ Store",
@@ -125,7 +130,8 @@
       "unit_price": 0.68,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 6
+      "rank": 6,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "oh feliz",
@@ -144,7 +150,8 @@
       "unit_price": 0.7253174603174604,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 7
+      "rank": 7,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "Amazon Marketplace · e-joker",
@@ -163,7 +170,8 @@
       "unit_price": 0.7907936507936508,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 8
+      "rank": 8,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "Amazon Marketplace · cw-mobile",
@@ -182,7 +190,8 @@
       "unit_price": 0.835,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 9
+      "rank": 9,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     },
     {
       "retailer": "Amazon Marketplace · All Home Essentials Ltd",
@@ -201,7 +210,8 @@
       "unit_price": 0.9047619047619048,
       "rankable": true,
       "checked_at": "2026-12-04T02:29:18+01:00",
-      "rank": 10
+      "rank": 10,
+      "pack": "Monatsbox · Baby-Dry Pants Größe 7"
     }
   ],
   "history": [
@@ -5653,7 +5663,8 @@
           "unit_price": 0.3042063492063492,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 1
+          "rank": 1,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "Amazon Marketplace · WIVORA",
@@ -5672,7 +5683,8 @@
           "unit_price": 0.43515873015873013,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 2
+          "rank": 2,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "0815.at",
@@ -5691,7 +5703,8 @@
           "unit_price": 0.4602380952380953,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 3
+          "rank": 3,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "BIPA",
@@ -5710,7 +5723,8 @@
           "unit_price": 0.523015873015873,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 4
+          "rank": 4,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "dm.at",
@@ -5729,7 +5743,8 @@
           "unit_price": 0.523015873015873,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 5
+          "rank": 5,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "Amazon Marketplace · WeServ Store",
@@ -5748,7 +5763,8 @@
           "unit_price": 0.68,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 6
+          "rank": 6,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "oh feliz",
@@ -5767,7 +5783,8 @@
           "unit_price": 0.7253174603174604,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 7
+          "rank": 7,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "Amazon Marketplace · e-joker",
@@ -5786,7 +5803,8 @@
           "unit_price": 0.7907936507936508,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 8
+          "rank": 8,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "Amazon Marketplace · cw-mobile",
@@ -5805,7 +5823,8 @@
           "unit_price": 0.835,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 9
+          "rank": 9,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         },
         {
           "retailer": "Amazon Marketplace · All Home Essentials Ltd",
@@ -5824,7 +5843,8 @@
           "unit_price": 0.9047619047619048,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 10
+          "rank": 10,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 7"
         }
       ]
     }
@@ -5859,7 +5879,8 @@
         "unit_price": 0.35282608695652173,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 1
+        "rank": 1,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "0815.at",
@@ -5878,7 +5899,8 @@
         "unit_price": 0.40572463768115946,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 2
+        "rank": 2,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "BIPA",
@@ -5897,7 +5919,8 @@
         "unit_price": 0.4557971014492754,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 3
+        "rank": 3,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "dm.at",
@@ -5916,7 +5939,8 @@
         "unit_price": 0.4557971014492754,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 4
+        "rank": 4,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "Amazon Marketplace · Roselle Tienda",
@@ -5935,7 +5959,8 @@
         "unit_price": 0.5505072463768116,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 5
+        "rank": 5,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "oh feliz",
@@ -5954,7 +5979,8 @@
         "unit_price": 0.6332608695652174,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 6
+        "rank": 6,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "Amazon Marketplace · vavado",
@@ -5973,7 +5999,8 @@
         "unit_price": 0.6927536231884057,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 7
+        "rank": 7,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "Amazon Marketplace · mcbuero_gmbh",
@@ -5992,7 +6019,8 @@
         "unit_price": 0.7215217391304347,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 8
+        "rank": 8,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "Amazon Marketplace · All Home Essentials Ltd",
@@ -6011,7 +6039,8 @@
         "unit_price": 0.8272463768115942,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 9
+        "rank": 9,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       },
       {
         "retailer": "Amazon Marketplace · GREINER GROSSHANDEL",
@@ -6030,7 +6059,8 @@
         "unit_price": 0.9558695652173913,
         "rankable": true,
         "checked_at": "2026-12-04T02:29:18+01:00",
-        "rank": 10
+        "rank": 10,
+        "pack": "Monatsbox · Baby-Dry Pants Größe 6"
       }
     ],
     "retailer_note": "Zehn Angebote bestätigt; Müller-Produktpreis sichtbar, Versand/Endpreis offen; Galaxus ungeprüft. Weitere Quellen sind kein Negativnachweis.",
@@ -9581,7 +9611,8 @@
           "unit_price": 0.35282608695652173,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 1
+          "rank": 1,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "0815.at",
@@ -9600,7 +9631,8 @@
           "unit_price": 0.40572463768115946,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 2
+          "rank": 2,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "BIPA",
@@ -9619,7 +9651,8 @@
           "unit_price": 0.4557971014492754,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 3
+          "rank": 3,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "dm.at",
@@ -9638,7 +9671,8 @@
           "unit_price": 0.4557971014492754,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 4
+          "rank": 4,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "Amazon Marketplace · Roselle Tienda",
@@ -9657,7 +9691,8 @@
           "unit_price": 0.5505072463768116,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 5
+          "rank": 5,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "oh feliz",
@@ -9676,7 +9711,8 @@
           "unit_price": 0.6332608695652174,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 6
+          "rank": 6,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "Amazon Marketplace · vavado",
@@ -9695,7 +9731,8 @@
           "unit_price": 0.6927536231884057,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 7
+          "rank": 7,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "Amazon Marketplace · mcbuero_gmbh",
@@ -9714,7 +9751,8 @@
           "unit_price": 0.7215217391304347,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 8
+          "rank": 8,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "Amazon Marketplace · All Home Essentials Ltd",
@@ -9733,7 +9771,8 @@
           "unit_price": 0.8272463768115942,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 9
+          "rank": 9,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         },
         {
           "retailer": "Amazon Marketplace · GREINER GROSSHANDEL",
@@ -9752,7 +9791,8 @@
           "unit_price": 0.9558695652173913,
           "rankable": true,
           "checked_at": "2026-12-04T02:29:18+01:00",
-          "rank": 10
+          "rank": 10,
+          "pack": "Monatsbox · Baby-Dry Pants Größe 6"
         }
       ],
       "note": "Zehn bestätigte Angebote; Müller wegen offenem Pflichtversand nicht gerankt."
