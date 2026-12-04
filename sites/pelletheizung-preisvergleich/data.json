@@ -1,22 +1,27 @@
 {
   "meta": {
     "title": "Pelletheizung-Preisradar 20–25 kW",
-    "updated": "2026-11-27",
+    "updated": "2026-12-04",
     "timezone": "Europe/Vienna",
-    "note": "Preisstand der Recherche: 27.11.2026. Aktuelle Artikelpreise und Ausstattung sind getrennt vom Lieferumfang zu lesen; Ab-Preise und nicht eindeutig konfigurierte Speicherpakete sind keine Österreich-Endpreise. Keine Endpreise ohne bestätigten Österreichversand und vollständige Konfiguration.",
+    "note": "Preis- und Lieferumfangsstand: 04.12.2026. Händlerangebote, Herstellerangaben und ausgewählte Marktplatzanzeigen wurden erneut geprüft. Ab-Preise, deutsche MwSt., konfigurierbare Pakete und unklare Artikelumfänge sind ausdrücklich gekennzeichnet. Kein Österreich-Endpreis ohne bestätigten Versand und vollständige, passende Konfiguration. Automatische Dosierung aus Handfüllbehälter, externe Lagerentnahme sowie automatische Reinigung/Ascheaustragung sind getrennt bewertet.",
     "next_run": "Wöchentlich; Termin siehe eingerichtete Aufgabe.",
     "reference_buffer": {
       "name": "Austria Email PSF 1000 EcoSkin",
       "price": 1060.8,
       "url": "https://www.heizprofishop.at/Austria-Email-Pufferspeicher-PSF-mit-Flansch-1000-L-EcoSkin",
-      "note": "Austria Email PSF 1000 EcoSkin, 1.000 l Nennvolumen, aktuell 1.060,80 € inkl. 20 % AT-USt. Blindflansch fehlt; Versand extra/offen. Separates Angebot, Kompatibilität und Installateurannahme prüfen.",
+      "note": "Austria Email PSF 1000 EcoSkin, 1.000 l Nennvolumen, aktuell 1.060,80 € inkl. 20 % AT-USt. Blindflansch ist nicht enthalten; Versandbetrag offen/extra. Separates Angebot, Kompatibilität und Installateurannahme prüfen.",
       "vat": "inkl. 20 % österreichischer MwSt.",
-      "availability": "Sofort verfügbar; Lieferzeit 1–3 Tage laut Händler.",
-      "shipping": "Versandbetrag für Österreich im Produktangebot nicht ausgewiesen.",
-      "last_checked": "2026-11-27",
+      "availability": "Sofort verfügbar; Lieferzeit 1–3 Werktage laut Händler.",
+      "shipping": "Versandbetrag nach Österreich nicht ausgewiesen.",
+      "last_checked": "2026-12-04",
       "history": [
         {
           "date": "2026-11-27",
+          "price": 1060.8,
+          "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
           "price": 1060.8,
           "type": "Angebotspreis"
         }
@@ -42,10 +47,10 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "eBay-Angebot 116168297373 heute nicht abrufbar/prüfbar; letzter gespeicherter Preis 6.072 € vom 19.11.2026 bleibt als Historie erhalten, aber nicht aktuell. Kein neuer Datenpunkt.",
+      "source_note": "eBay-Angebot 116168297373 am 04.12.2026 nicht zuverlässig direkt abrufbar; letzter gespeicherter Preis 6.072 € vom 19.11.2026 bleibt als Historie erhalten; kein neuer Verlaufspunkt.",
       "tank": "Pelletlager zusätzlich nötig",
       "lambda_": "",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -55,7 +60,7 @@
       ],
       "price_status": "unbestätigt",
       "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis heute nicht verifizierbar.",
+      "availability": "Aktueller eBay-Artikelpreis heute nicht direkt verifizierbar.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -76,10 +81,10 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "eBay-Angebot 126463283564 heute nicht abrufbar/prüfbar; letzter gespeicherter Preis 6.047 € vom 19.11.2026 bleibt als Historie erhalten, aber nicht aktuell. Kein neuer Datenpunkt.",
+      "source_note": "eBay-Angebot 126463283564 am 04.12.2026 nicht zuverlässig direkt abrufbar; letzter gespeicherter Preis 6.047 € vom 19.11.2026 bleibt als Historie erhalten; kein neuer Verlaufspunkt.",
       "tank": "Pelletlager zusätzlich nötig",
       "lambda_": "",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -89,7 +94,7 @@
       ],
       "price_status": "unbestätigt",
       "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis heute nicht verifizierbar.",
+      "availability": "Aktueller eBay-Artikelpreis heute nicht direkt verifizierbar.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -142,7 +147,7 @@
       "scope": "Kessel mit Saugturbine, Hydraulikkomponenten und Regelung; Puffer nicht im Preis.",
       "vacuum": "Saugturbine integriert; Lagerentnahme prüfen",
       "cleaning": "Automatische Brenner- und Rauchgaszugreinigung.",
-      "vat": "inkl. 20 % MwSt.",
+      "vat": "11.182,80 € inkl. 20 % AT-MwSt.",
       "shipping": "Versandkosten nach Österreich anfragen.",
       "pros": "24 kW, automatische Reinigung und integrierte Saugung.",
       "caveat": "Saugleitungen, Entnahmesonde, Pelletlager und Serviceumfang klären.",
@@ -150,20 +155,25 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Gloobi-Produktseite erreichbar, aber heute kein aktueller Artikelpreis/Bestellpreis zuverlässig abrufbar. Letzter gespeicherter Wert 11.182,80 € (19.11.2026); Preis bleibt unbestätigt und erhält keinen neuen Verlaufseintrag.",
+      "source_note": "Direktangebot bei Gloobi am 04.12.2026 erneut geprüft; Kesselpreis ohne Puffer.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
           "price": 11182.8,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 11182.8,
+          "type": "Angebotspreis"
         }
       ],
-      "price_status": "unbestätigt",
-      "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis heute nicht verifizierbar.",
+      "price_status": "aktuell geprüft",
+      "last_price_date": "2026-12-04",
+      "availability": "2 Stück lagernd; Lieferzeit 1–3 Werktage laut Händler.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -173,7 +183,7 @@
       "kw": 25,
       "price": 13255.2,
       "url": "https://www.heizprofishop.at/Froeling-PE1-25kW-Komplettset",
-      "scope": "Österreichisches konfigurierbares PE1-25-Set ab 13.255,20 € inkl. 20 % USt.; Saugmodul/Zyklon genannt. Puffergröße, Lageraustragung, Schlauch und gewählte Zusatzteile variieren mit der Konfiguration.",
+      "scope": "Fröling PE1 Pellet 25-Paket ab 13.255,20 € inkl. 20 % AT-USt.; Saugmodul/Zyklon genannt. Puffergröße, Lageraustragung, Schlauch und gewählte Zusatzteile sind konfigurationsabhängig und nicht im Ab-Preis festgelegt.",
       "vacuum": "Saugmodul und Zyklon im Set; Entnahmesystem und Schlauch konfigurationsabhängig, konkrete Auswahl nicht ausgewiesen.",
       "cleaning": "Automatische WOS-Wärmetauscherreinigung; automatische Entaschung laut Händler/Hersteller, Aschebox von Hand leeren.",
       "vat": "Ab-Preis inkl. 20 % österreichischer MwSt.",
@@ -184,10 +194,10 @@
       "puffer": "select",
       "buffer_price": null,
       "starting": true,
-      "source_note": "Konfigurierbares Paket: nicht mit dem Raleo-Einzelkesselpreis gleichzusetzen.",
+      "source_note": "Ab-Preis des konfigurierbaren Händlerpakets, nicht mit dem deutschen Einzelkesselpreis zusammenrechnen; genaue Speicherauswahl beim Händler festlegen.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -198,13 +208,18 @@
           "date": "2026-11-27",
           "price": 13255.2,
           "type": "Ab-Preis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 13255.2,
+          "type": "Ab-Preis"
         }
       ],
-      "availability": "Sofort verfügbar laut Shop; angegebene Lieferzeit etwa 2–3 Wochen.",
+      "availability": "Ab-Preis heute direkt im Shop bestätigt; angegebene Lieferzeit etwa 2–3 Wochen.",
       "filter": "Kein Partikelfilter im konkreten Paket ausgewiesen.",
       "buffer_details": "Pufferspeicher ist auswählbar; konkrete Größe/Preis abhängig von Auswahl. Kein bestätigter Artikelpreis für exakt 800, 825 oder 1.000 l.",
       "source_url": "https://www.froeling.com/de-at/produkte/pelletkessel/pe1-pellet/",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -225,10 +240,10 @@
       "puffer": "select",
       "buffer_price": null,
       "starting": true,
-      "source_note": "Österreichisches Paketangebot; Preis für konkret gewählte Puffer- und Saugsystemoptionen kann abweichen.",
+      "source_note": "Ab-Preis des konfigurierbaren Händlerpakets; Puffer, Austragung und Förderschläuche über Auswahloptionen, konkrete Konfiguration nicht ausgewiesen.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -239,13 +254,18 @@
           "date": "2026-11-27",
           "price": 13711.2,
           "type": "Ab-Preis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 13711.2,
+          "type": "Ab-Preis"
         }
       ],
-      "availability": "Sofort verfügbar laut Shop; angegebene Lieferzeit etwa 3 Wochen.",
+      "availability": "Ab-Preis heute direkt im Shop bestätigt; Lieferzeit etwa 3 Wochen.",
       "filter": "Kein Partikelfilter im konkreten Paket ausgewiesen.",
       "buffer_details": "Puffer ist auswählbar; aktueller Ab-Preis weist keine konkrete Puffergröße aus.",
       "source_url": "https://www.froeling.com/de-at/produkte/pelletkessel/p5-pellet/",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -266,10 +286,10 @@
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Einzelkesselpreis; nicht mit kompletten Speicher- und Lagerentnahme-Paketen gleichzusetzen.",
+      "source_note": "Direktes KlimaWorld-Angebot erneut geprüft am 04.12.2026; 25-kW-Kesselpreis inkl. 19 % DE-MwSt., Puffer nicht enthalten. Österreichfracht und österreichischer Steuerpreis offen.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -280,12 +300,17 @@
           "date": "2026-11-27",
           "price": 11367,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 11367,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "Sofort verfügbar; Lieferzeit 1–3 Werktage laut Händler.",
       "filter": "Kein Partikel-/EC-Filter im Lieferumfang ausgewiesen.",
       "source_url": "https://www.biotech-heizung.com/pz25rl",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -306,10 +331,10 @@
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Aktueller Preis am Produktartikel; Paketpreis für Puffer und Siloentnahme separat berechnen.",
+      "source_note": "Direktes emax-Angebot erneut geprüft am 04.12.2026. Preis inkl. 19 % DE-MwSt.; Puffer und externes Lagerentnahmeset nicht im Artikelpreis bestätigt.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -320,12 +345,17 @@
           "date": "2026-11-27",
           "price": 10888.5,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 10888.5,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "Als verfügbar gelistet; Deutschland 2–4 Tage.",
       "filter": "Kein Feinstaub-/EC-Filter im Lieferumfang ausgewiesen.",
       "source_url": "https://www.viessmann.de/de/produkte/pelletkessel/vitoligno-300-c.html",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -346,10 +376,10 @@
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Zweiter aktueller Händlerpreis: Sanitärprofi 17.772 € inkl. 20 % AT-USt. plus 30 € Energie-/Logistikpauschale; Frachtbedingungen gesondert.",
+      "source_note": "Shop-Installateur-Angebot am 04.12.2026 erneut geprüft. Artikelpreis 15.550,50 €; Netto-/Bruttostatus und Umsatzsteuersatz auf der Angebotsseite nicht eindeutig.",
       "tank": "",
       "lambda_": "",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -360,12 +390,17 @@
           "date": "2026-11-27",
           "price": 15550.5,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 15550.5,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "Bestellbar; Lieferzeit im Angebot nicht zuverlässig ablesbar.",
       "filter": "Kein Partikelfilter im Angebotsumfang genannt.",
       "source_url": "https://www.hargassner.com/at-de/heizungen/pelletheizung/nano-pk-20-32-kw/",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -420,10 +455,10 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Deltastav-Produktseite heute nicht zuverlässig abrufbar. Letzter gespeicherter Wert 6.110,64 €; Shop-Angaben zu Netto/Brutto und 23 % rechnerischer MwSt. sind nicht bestätigt. Kein neuer Verlaufseintrag.",
+      "source_note": "Deltastav-Produktseite wurde erneut gesucht; aktueller Preis/Verfügbarkeit nicht belastbar abrufbar. Letzter gespeicherter Preis 6.110,64 € vom 19.11.2026 bleibt in der Historie; kein neuer Verlaufspunkt.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -433,7 +468,7 @@
       ],
       "price_status": "unbestätigt",
       "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis heute nicht verifizierbar.",
+      "availability": "Aktueller Preis heute nicht direkt bestätigbar.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -441,12 +476,12 @@
       "model": "Environ PelletPro 24 (23,3 kW)",
       "seller": "ganz24",
       "kw": 23.3,
-      "price": 5398.99,
+      "price": 5999.99,
       "url": "https://ganz24.com/products/pellet-pro-24-pelletkessel-23-3-kw-mit-integrierter-hydraulik",
-      "scope": "23,3-kW-Kessel mit interner Pumpe, Sicherheitskomponenten und 120-l/~75-kg-Vorratsbehälter; ohne Puffer und ohne externes Saugsystem.",
+      "scope": "23,3-kW-Kessel mit interner Pumpe, Sicherheitskomponenten und integriertem, von Hand zu befüllendem 75-kg-Vorratsbehälter; ohne Puffer und ohne externes Saugsystem.",
       "vacuum": "Vorratsbehälter wird von Hand befüllt; Anschluss für externes Saugsystem vorbereitet, aber Saugturbine, Entnahmesonden und Schlauch nicht im Artikelpreis.",
       "cleaning": "Motorisierte Turbulator-/Wärmetauscherreinigung; Brennertopf und Aschebox manuell reinigen (Händler nennt höchstens etwa 10 Tage/20 Zündungen); Wärmetauscher zusätzlich manuell etwa alle 90 Tage.",
-      "vat": "5.398,99 € inkl. MwSt.; Satz im Artikel nicht ausgewiesen.",
+      "vat": "5.999,99 € inkl. MwSt.; Steuersatz im Artikel nicht ausgewiesen.",
       "shipping": "1–2 Werktage; Versandkosten werden im Checkout berechnet, konkreter AT-Betrag nicht bestätigt.",
       "pros": "Leistung nahe 23 kW; automatische Brenner- und Wärmetauscherreinigung.",
       "caveat": "Kein Puffer/externes Lagerentnahmeset. Hersteller-/Händlerservice in AT laut Anbieter möglich, Vor-Ort-Einsatzort und Kosten für Abersee nicht bestätigt.",
@@ -454,10 +489,10 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Der Artikelpreis bezieht sich auf den Kessel. Händler nennt Technikerabdeckung Deutschland/Österreich/Schweiz; tatsächliche Anfahrt/Service vor Ort für Abersee offen.",
+      "source_note": "Gegenüber 5.398,99 € am 27.11. um 601,00 € gestiegen. Direktangebot bei ganz24 am 04.12.2026 erneut geprüft; Österreichversandbetrag im Checkout offen.",
       "tank": "",
       "lambda_": "nicht bestätigt",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -468,12 +503,17 @@
           "date": "2026-11-27",
           "price": 5398.99,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5999.99,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "1–2 Werktage laut Händler.",
       "filter": "Kein Partikel-/EC-Filter ausgewiesen.",
       "source_url": "https://ganz24.com/products/pellet-pro-24-pelletkessel-23-3-kw-mit-integrierter-hydraulik",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -486,7 +526,7 @@
       "scope": "Kessel mit 300-l-Behälter, Rücklaufanhebung; Puffer und Saugsystem separat.",
       "vacuum": "Saugsystem optional; nicht im Preis",
       "cleaning": "Automatische Brennrost- und Wärmetauscherreinigung.",
-      "vat": "inkl. 20 % MwSt.",
+      "vat": "8.422,80 € inkl. 20 % AT-MwSt.",
       "shipping": "Versandkosten nach Österreich offen.",
       "pros": "24 kW, automatische Reinigung und Lambdaregelung.",
       "caveat": "Saugsystem, Lager und Lagerentnahme für vergleichbaren Komfort zusätzlich nötig.",
@@ -494,20 +534,25 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Gloobi-Produktseite erreichbar, aber heute kein aktueller Artikelpreis/Bestellpreis zuverlässig abrufbar. Letzter gespeicherter Wert 8.422,80 € (19.11.2026); Preis bleibt unbestätigt und erhält keinen neuen Verlaufseintrag.",
+      "source_note": "Gloobi-Angebot am 04.12.2026 direkt geprüft; Kesselartikelpreis ohne Puffer, externe Austragung nicht enthalten.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
           "price": 8422.8,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 8422.8,
+          "type": "Angebotspreis"
         }
       ],
-      "price_status": "unbestätigt",
-      "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis heute nicht verifizierbar.",
+      "price_status": "aktuell geprüft",
+      "last_price_date": "2026-12-04",
+      "availability": "2 Stück lagernd; 1–3 Werktage laut Händler.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -549,12 +594,12 @@
       "model": "Seltron Optima PKO25B Hygiene-Paket, 25 kW",
       "seller": "Heizprofishop",
       "kw": 25,
-      "price": 6230.4,
+      "price": 5997,
       "url": "https://www.heizprofishop.at/Pelletkessel-Komplettpaket-Hygiene-PKO25B-25kW-135kg",
-      "scope": "Konfigurierbares Paket mit Kessel, Hygiene-Pufferspeicher KHT 800/1.000 l, 100-l-Ausdehnungsgefäß, Pumpengruppe/Rücklaufanhebung und Sicherheitszubehör; Auswahl beeinflusst Lieferumfang/Preis.",
+      "scope": "Konfigurierbares 25-kW-Paket ab 5.997 € mit Kessel, 135-kg-Handfüllbehälter, KHT-Hygienepuffer wählbar 800/1.000 l, 100-l-Ausdehnungsgefäß, Pumpengruppe/Rücklaufanhebung und Sicherheitszubehör; konkrete Speichergröße und Ausführung bei Auswahl prüfen.",
       "vacuum": "Vorratsbehälter 135 kg; automatische externe Lagerentnahme/Saugmodul und Schläuche nicht bestätigt.",
       "cleaning": "Automatische Brenner-, Wärmetauscherreinigung und automatische Entaschung im aktuellen Angebot nicht belegt.",
-      "vat": "Ab 6.230,40 € inkl. 20 % österreichischer MwSt.",
+      "vat": "Ab 5.997 € inkl. 20 % österreichischer MwSt.",
       "shipping": "Sofort verfügbar; Lieferzeit 1–5 Tage. Versandkosten separat, konkreter Betrag offen.",
       "pros": "Relativ günstiges österreichisches Paket mit Warmwasseroption.",
       "caveat": "Ab-Preis; Puffervolumen, Behältergröße und Reinigungs-/Entaschungsumfang für die gewählte Variante bestätigen.",
@@ -562,10 +607,10 @@
       "puffer": "select",
       "buffer_price": null,
       "starting": true,
-      "source_note": "Einzelne Paketoptionen und Preis können variieren; daher keine vollständige Endsumme ausgewiesen.",
+      "source_note": "Direkter Händlerpreis heute auf 5.997,00 € inkl. 20 % AT-USt. gesunken (vorher 6.230,40 €); Ab-Preis, tatsächliche Speicher-/Zusatzauswahl erhöht bzw. verändert den Betrag.",
       "tank": "",
       "lambda_": "",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -576,14 +621,20 @@
           "date": "2026-11-27",
           "price": 6230.4,
           "type": "Ab-Preis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5997,
+          "type": "Ab-Preis"
         }
       ],
-      "availability": "Sofort verfügbar; 1–5 Tage laut Händler.",
+      "availability": "Sofort verfügbar; Lieferzeit 1–5 Werktage laut Händler (Österreich).",
       "filter": "Kein Abgas-/Feinstaubfilter im konkreten Angebot ausgewiesen.",
-      "buffer_details": "Hygienespeicher KHT 800 oder 1.000 l kann gewählt werden; welcher Speicher im Ab-Preis enthalten ist, geht aus dem Preis allein nicht hervor.",
+      "buffer_details": "KHT-Hygienepuffer wählbar 800 oder 1.000 l; tatsächlicher Wasserinhalt und Aufpreis je Variante nicht ausgewiesen.",
       "source_url": "https://www.heizprofishop.at/Pelletkessel-Komplettpaket-Hygiene-PKO25B-25kW-135kg",
-      "last_price_date": "2026-11-27",
-      "price_status": "aktuell geprüft"
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "buffer": "select"
     },
     {
       "id": "thermoflux-75",
@@ -592,7 +643,7 @@
       "kw": 25,
       "price": 5218.5,
       "url": "https://gemashop.de/products/pelletheizungs-komplettpaket-thermoflux-pelling-eco-25-standard-behaelter-rechts-mit-1000-liter-pufferspeicher",
-      "scope": "Pelling ECO 25, 75-kg-Handfüllbehälter, nominal 1.000-l-Pufferspeicher mit 889 l tatsächlichem Wasserinhalt, Ausdehnungsgefäß und Anschluss-/Sicherheitszubehör laut Set.",
+      "scope": "Pelling ECO 25, 75-kg-Handfüllbehälter, 1 × 1.000-l-Pufferspeicher (889 l tatsächlicher Wasserinhalt), 100-l-Ausdehnungsgefäß sowie Anschluss-/Sicherheitszubehör laut Set.",
       "vacuum": "Automatische Dosierung/Förderung aus integriertem 75-kg-Behälter; Behälter von Hand füllen. Keine externe Lagerentnahme im Set.",
       "cleaning": "Kesselreinigung ist manuell; Brenner/Asche und Wärmetauscher regelmäßig von Hand. Keine automatische Ascheaustragung.",
       "vat": "5.218,50 € inkl. MwSt.; Steuersatz nicht explizit angegeben.",
@@ -603,10 +654,10 @@
       "puffer": "included",
       "buffer_price": 0,
       "starting": false,
-      "source_note": "Direkt verifiziertes Artikelangebot; Preis ist Paketpreis mit Puffer, ohne bestätigten Österreich-Endpreis.",
+      "source_note": "GEMA-Artikel am 04.12.2026 erneut geprüft: 5.218,50 € inkl. MwSt. (Steuersatz nicht ausgewiesen), geringer Lagerbestand; externe Siloentnahme nicht im Paket.",
       "tank": "",
       "lambda_": "",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -617,13 +668,18 @@
           "date": "2026-11-27",
           "price": 5218.5,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5218.5,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "Geringer Lagerbestand laut Händler.",
       "filter": "Kein EC-/Feinstaubfilter ausgewiesen.",
-      "buffer_details": "1.000 l Nennvolumen; tatsächlicher Wasserinhalt 889 l. Blindflansch/Versand nicht für dieses Set bestätigt.",
+      "buffer_details": "1 × 1.000 l Nennvolumen; 889 l tatsächlicher Wasserinhalt.",
       "source_url": "https://gemashop.de/products/pelletheizungs-komplettpaket-thermoflux-pelling-eco-25-standard-behaelter-rechts-mit-1000-liter-pufferspeicher",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -644,10 +700,10 @@
       "puffer": "included",
       "buffer_price": 0,
       "starting": false,
-      "source_note": "Direkt verifizierter Paketpreis; nicht als Endpreis für Österreich werten.",
+      "source_note": "GEMA-Angebot am 04.12.2026 direkt erneut geprüft: 5.418,50 € inkl. MwSt. (Steuersatz nicht ausgewiesen); 230-kg-Behälter von Hand füllen, geringer Lagerbestand.",
       "tank": "",
       "lambda_": "",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -658,13 +714,18 @@
           "date": "2026-11-27",
           "price": 5418.5,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5418.5,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "Geringer Lagerbestand laut Händler.",
       "filter": "Kein EC-/Feinstaubfilter ausgewiesen.",
-      "buffer_details": "1.000 l Nennvolumen, 889 l tatsächlicher Wasserinhalt.",
+      "buffer_details": "1 × 1.000 l Nennvolumen; 889 l tatsächlicher Wasserinhalt.",
       "source_url": "https://gemashop.de/products/pelletheizungs-komplettpaket-thermoflux-pelling-eco-25-grossbehaelter-behaelter-rechts-mit-1000-liter-pufferspeicher",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -685,10 +746,10 @@
       "puffer": "included",
       "buffer_price": null,
       "starting": false,
-      "source_note": "PEO-S2 hat Herstellerangaben zu automatischem Kipprost, Wärmetauscherreinigung und automatischer Ascheförderung; kein aktueller PEO-S2-Preis verifiziert. PEO-S nicht als gleichwertig behandeln.",
+      "source_note": "Direktangebot am 04.12.2026 geprüft: 14.400 € inkl. MwSt. für PEO-S PUR 25 + 800-l-Paket, nicht PEO-S2. Frachtbedingungen trotz allgemeiner AT-Freiwerbung schriftlich bestätigen.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -699,13 +760,18 @@
           "date": "2026-11-27",
           "price": 14400,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 14400,
+          "type": "Angebotspreis"
         }
       ],
-      "buffer_details": "800-l-Pufferspeicher inklusive laut Angebot; tatsächlicher Inhalt und Warmwasserregister nicht spezifiziert.",
+      "buffer_details": "800 l Nennvolumen laut Händler; realer Wasserinhalt nicht ausgewiesen.",
       "availability": "Lieferzeit 5–15 Tage laut Anbieter.",
       "filter": "Kein Partikelfilter für dieses PEO-S-Paket ausgewiesen.",
       "source_url": "https://www.boesch.at/B2C/shop/Pellets-Heizzentrale-25kW~1634970?categoryId=17865",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -726,10 +792,10 @@
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Der niedrige Preis ist für den Einzelkessel; nicht mit dem PC25+SP825-Paket vergleichbar.",
+      "source_note": "Badosan-Einzelkesselpreis am 04.12.2026 erneut direkt bestätigt: 12.190 € inkl. 19 % DE-MwSt.; Puffer sowie externe Lagerentnahme nicht enthalten.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -740,12 +806,17 @@
           "date": "2026-11-27",
           "price": 12190,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 12190,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "Verfügbar; Lieferzeit 3–5 Werktage beim Händler.",
       "filter": "Kein separater Feinstaub-/EC-Filter im Artikel ausgewiesen.",
       "source_url": "https://www.eta.co.at/heizloesungen/produkte/pc-pelletscompact",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -766,10 +837,10 @@
       "puffer": "included",
       "buffer_price": null,
       "starting": false,
-      "source_note": "FWM33 ist im Paket; ergänzt 825-l-Schichtpuffer, Sonden und Schlauch. Kein mit 1.000 l gleichzusetzender Speicher.",
+      "source_note": "Direktangebot am 04.12.2026 geprüft: 18.077,90 € inkl. 19 % DE-MwSt.; AT-Fracht/Steueranpassung offen.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -780,13 +851,18 @@
           "date": "2026-11-27",
           "price": 18077.9,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 18077.9,
+          "type": "Angebotspreis"
         }
       ],
-      "buffer_details": "ETA SPS 825, 825 l Nenninhalt; tatsächlicher Wasserinhalt vom Händler nicht angegeben. FWM33 enthalten.",
+      "buffer_details": "SPS 825, 825 l Nennvolumen; tatsächlicher Wasserinhalt nicht angegeben.",
       "availability": "Auf Bestellung/Herstellerbeschaffung; 16–25 Werktage.",
       "filter": "Kein separater Abgas-/Feinstaubfilter im Paket ausgewiesen.",
       "source_url": "https://www.eta.co.at/heizloesungen/produkte/pc-pelletscompact",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -794,33 +870,38 @@
       "model": "KWB Easyfire 2 EF2 GS 25",
       "seller": "Wolf-Online-Shop",
       "kw": 25,
-      "price": 15256.17,
+      "price": 16104.92,
       "url": "https://www.wolf-online-shop.de/KWB-Easyfire-2-Typ-EF2-GS-25-Pelletkessel-fue-Saugfoerdersyste%3A%3A363637.html",
-      "scope": "Kessel für Saugfördersysteme mit Vorratsbehälter; Puffer nicht ausgewiesen.",
-      "vacuum": "Für Saugfördersysteme; genaue Lagerentnahme, Schläuche und Saugturbine im konkreten Paket prüfen.",
-      "cleaning": "Automatische Brenntellerreinigung und Ascheaustragung in einen Behälter.",
-      "vat": "inkl. 19 % deutscher MwSt.; AT-Preis offen",
-      "shipping": "Versandkosten und Lieferung nach Österreich offen.",
+      "scope": "KWB Easyfire 2 EF2 GS 25 mit Saugfördersystem laut Produktvariante; Puffer nicht enthalten; konkrete externe Siloentnahme, Sonden und Schlauchumfang nicht vollständig ausgewiesen.",
+      "vacuum": "GS-Ausführung für Saugförderung; Saugturbine/Entnahmesonde und Schläuche im konkreten Lieferumfang nicht vollständig bestätigt.",
+      "cleaning": "Automatische Brenner-/Wärmetauscherreinigung und Aschetransport in Aschebox laut Händler/Hersteller; externe Ascheaustragung nicht belegt.",
+      "vat": "16.104,92 € inkl. 19 % deutscher MwSt., zuzüglich Versand.",
+      "shipping": "Versandbetrag und Lieferung nach Österreich offen.",
       "pros": "25-kW-Gerät mit automatischer Brenntellerreinigung; teilbarer Kessel.",
       "caveat": "Pufferspeicher und vollständige Lagerförderung separat klären.",
       "group": "auto",
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Beim konkreten Wolf-Online-Shop-Artikel ist heute keine belastbare Preiszuordnung möglich: exakte Produkt-/Kategorieangaben weichen ab. Letzter gespeicherter Preis 15.256,17 € vom 19.11.2026 wird als unbestätigt gezeigt; kein neuer Datenpunkt.",
+      "source_note": "Direktangebot am 04.12.2026 für KWB EF2 GS25 erneut verifiziert; 19 % DE-USt., Versand zusätzlich/offen.",
       "tank": "",
       "lambda_": "nicht geprüft",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
           "price": 15256.17,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 16104.92,
+          "type": "Angebotspreis"
         }
       ],
-      "price_status": "unbestätigt",
-      "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis heute nicht verifizierbar.",
+      "price_status": "aktuell geprüft",
+      "last_price_date": "2026-12-04",
+      "availability": "Bestellbar; 1–2 Wochen laut Händler.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -828,23 +909,23 @@
       "model": "SOLARFOCUS pelletELEGANCE 24",
       "seller": "Raleo",
       "kw": 24,
-      "price": 15609,
+      "price": 15209,
       "url": "https://raleo.de/item/heizung/solarfocus-pelletskessel-pelletelegance-24-7-2-24-kw-36-l-67224/",
       "scope": "24-kW-Kessel mit integrierter Saugturbine und Regelung; kein Puffer, kein gesichertes Lagerentnahmeset.",
       "vacuum": "Saugturbine integriert; Saugsonden/Austragungsschnecke und Schläuche nicht als Teil des Artikels bestätigt.",
       "cleaning": "Automatische Rost-/Wärmetauscherreinigung und Ascheförderung in 15-l-Aschebox laut Hersteller; Box manuell entleeren.",
-      "vat": "15.609 € inkl. 19 % deutscher MwSt.; Österreichpreis/Steuer offen.",
-      "shipping": "1–4 Werktage, 69 € Versand innerhalb Deutschlands; Österreichtransport und Kosten nicht bestätigt.",
+      "vat": "15.209 € inkl. 19 % deutscher MwSt.; Österreichpreis/Steuer offen.",
+      "shipping": "69 € Versand in Deutschland; Österreichtransport und Kosten nicht bestätigt.",
       "pros": "Saugturbine, Regelung und Rücklaufanhebung integriert, optional Brennwertmodul.",
       "caveat": "Puffer und externe Lagerentnahme extra. deutscher Einzelkesselpreis; österreichischen Einbau-/Serviceumfang klären.",
       "group": "auto",
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Raleo-Produktpreis; Preisvergleiche/Kategorieansichten nicht anstelle dieses konkret geöffneten Artikels verwendet.",
+      "source_note": "Raleo-Preis heute 15.209 € inkl. 19 % DE-MwSt. (zuvor 15.609 €); Kessel allein ohne Puffer, externe Sonden/Schlauch nicht enthalten.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -855,12 +936,17 @@
           "date": "2026-11-27",
           "price": 15609,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 15209,
+          "type": "Angebotspreis"
         }
       ],
-      "availability": "Verfügbar, 1–4 Werktage beim Händler.",
+      "availability": "Verfügbar; 15 Stück, Lieferzeit 1–4 Werktage laut Händler.",
       "filter": "Kein separater Partikelfilter im Produktpreis ausgewiesen.",
       "source_url": "https://www.solarfocus.com/pellet-elegance",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -868,23 +954,23 @@
       "model": "Fröling PE1 Pellet 25 – Kessel",
       "seller": "Raleo",
       "kw": 25,
-      "price": 11019,
+      "price": 11379,
       "url": "https://raleo.de/item/heizung/froeling-pelletkessel-pe1-pellet-25-kw-7-zoll-touch-display-14205c/",
       "scope": "Fröling PE1 25-kW-Einzelkessel mit Touch-Regelung; kein Puffer und keine vollständige Siloentnahme im Artikelpreis bestätigt.",
       "vacuum": "Kessel kann Saugbeschickung nutzen; externe Entnahmesonde, Umschalter/Saugmodul und Förderschlauch nicht Teil des ausgewiesenen Artikels.",
       "cleaning": "Automatische WOS-Wärmetauscherreinigung und automatische Entaschung in Aschebehälter laut Fröling.",
-      "vat": "11.019 € inkl. 19 % deutscher MwSt.; Österreichpreis/Steuer offen.",
-      "shipping": "1–4 Werktage; 69 € Versand innerhalb Deutschlands genannt. Österreichversand/Mehrkosten nicht bestätigt.",
+      "vat": "11.379 € inkl. 19 % deutscher MwSt.; Österreichpreis/Steuer offen.",
+      "shipping": "69 € Versand in Deutschland; Österreichtransport und Kosten nicht bestätigt.",
       "pros": "Niedriger gefundener Einzelgerätepreis für Fröling 25 kW.",
       "caveat": "Einzelkessel. Für vollständige Lagerentnahme nennt Raleo zusätzlich RS4 mit 4 Sonden 1.366 € und 25-m-Schlauch 386,50 €; Puffer separat.",
       "group": "unclear",
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Preis sank/änderte sich seit dem letzten gespeicherten Check von 10.909 € auf 11.019 €; Zusatzteile sind getrennte Einzelartikel, daher keine Endsumme.",
+      "source_note": "Raleo-Preis am 04.12.2026 direkt geprüft: 11.379 € inkl. 19 % DE-MwSt. (vorher 11.019 €). Einzelkessel ohne Puffer und ohne externes Lagerentnahmeset.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -895,12 +981,17 @@
           "date": "2026-11-27",
           "price": 11019,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 11379,
+          "type": "Angebotspreis"
         }
       ],
-      "availability": "Verfügbar, 1–4 Werktage.",
+      "availability": "Verfügbar; 6 Stück, Lieferzeit 1–4 Werktage laut Händler.",
       "filter": "Kein separater Partikelfilter im Kesselartikel ausgewiesen.",
       "source_url": "https://www.froeling.com/de-at/produkte/pelletkessel/pe1-pellet/",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -921,10 +1012,10 @@
       "puffer": "none",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Zweiter Preis zum gleichen Nano-PK 25. Der Shop-Installateur-Wert 15.550,50 € hat keinen klaren USt.-Ausweis.",
+      "source_note": "Direktangebot bei Sanitärprofi am 04.12.2026 erneut geprüft: 17.772 € inkl. 20 % AT-MwSt. plus 30 € Energie-/Logistikpauschale; Fracht nach Abersee separat offen.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
+      "verified_date": "2026-12-04",
       "history": [
         {
           "date": "2026-11-19",
@@ -935,12 +1026,17 @@
           "date": "2026-11-27",
           "price": 17772,
           "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 17772,
+          "type": "Angebotspreis"
         }
       ],
       "availability": "Maximal 14 Tage Lieferzeit laut Händler.",
       "filter": "Kein separater Partikelfilter im Artikelpreis ausgewiesen.",
       "source_url": "https://www.hargassner.com/at-de/heizungen/pelletheizung/nano-pk-20-32-kw/",
-      "last_price_date": "2026-11-27",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft"
     },
     {
@@ -961,19 +1057,24 @@
       "puffer": "included",
       "buffer_price": null,
       "starting": false,
-      "source_note": "Günstiger als das 18.077,90-€-Paket mit FWM33; Preis ist deutsches Paketangebot, keine bestätigte Österreich-Endsumme.",
+      "source_note": "Direktangebot am 04.12.2026 geprüft: 15.916,70 € inkl. 19 % DE-MwSt., ohne FWM33 und ETAbox; kostenfrei nur für Deutschland ausgewiesen.",
       "tank": "Pelletlager separat erforderlich.",
       "lambda_": "ja",
-      "verified_date": "2026-11-27",
-      "last_price_date": "2026-11-27",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft",
       "availability": "Auf Bestellung; 16–25 Werktage laut Händler.",
       "filter": "Kein separater Partikel-/EC-Filter im Paket ausgewiesen.",
-      "buffer_details": "ETA SP825 mit Isolierung; 825 l Nennvolumen, tatsächlicher Wasserinhalt nicht genannt.",
+      "buffer_details": "ETA SP 825, 825 l nominal; realer Wasserinhalt beim Händler nicht genannt.",
       "source_url": "https://www.eta.co.at/heizloesungen/produkte/pc-pelletscompact",
       "history": [
         {
           "date": "2026-11-27",
+          "price": 15916.7,
+          "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
           "price": 15916.7,
           "type": "Angebotspreis"
         }
@@ -997,19 +1098,24 @@
       "puffer": "included",
       "buffer_price": null,
       "starting": true,
-      "source_note": "Preisvariante nach Behälter-/Speicheroptionen auswählen; der angegebene Startpreis ist kein Endpreis für eine konkret konfigurierte Anlage.",
+      "source_note": "Heizprofishop direkt am 04.12.2026 geprüft: aktueller Ab-Preis 5.460 € inkl. 20 % AT-MwSt.; online und Willhaben-Paket sind andere Konfigurationen.",
       "tank": "Integrierter Handfüllbehälter 75 oder 135 kg.",
       "lambda_": "",
-      "verified_date": "2026-11-27",
-      "last_price_date": "2026-11-27",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft",
-      "availability": "Sofort verfügbar laut Händler; Lieferzeit 6–7 Wochen (AT-Ausland abweichend).",
+      "availability": "Sofort verfügbar laut Händler; Lieferzeit 6–7 Wochen (Ausland abweichend).",
       "filter": "Kein EC-/Feinstaubfilter ausgewiesen.",
-      "buffer_details": "KHT800 oder KHT1000 inklusive/wählbar; Nennvolumen 800 bzw. 1.000 l; tatsächlicher Wasserinhalt und der Ab-Preis der konkreten Option sind nicht ausgewiesen.",
+      "buffer_details": "Hygienepuffer KHT800 oder KHT1000, Speicherinhalt real nicht ausgewiesen; Preis ist Ab-Preis und Auswahl kann ihn ändern.",
       "source_url": "https://www.thermoflux.info/en/pelling-eco-25",
       "history": [
         {
           "date": "2026-11-27",
+          "price": 5460,
+          "type": "Ab-Preis"
+        },
+        {
+          "date": "2026-12-04",
           "price": 5460,
           "type": "Ab-Preis"
         }
@@ -1033,11 +1139,11 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Willhaben führt den Artikel als neu; inseriert am 28.08.2026, Preis heute erneut im aktiven Inserat abgelesen. Kein Österreich-Endpreis berechnet.",
+      "source_note": "Willhaben-Inserat am 04.12.2026 erneut geprüft: 3.700 € Inseratspreis, neu; letzter Änderungsstand 28.08.2026. Behälter 75 kg, keine externe Lagerentnahme, Puffer separat.",
       "tank": "75-kg-Behälter; externes Lager zusätzlich.",
       "lambda_": "",
-      "verified_date": "2026-11-27",
-      "last_price_date": "2026-11-27",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
       "price_status": "aktuell geprüft",
       "availability": "Aktives Inserat, Zustand neu; zuletzt geändert 28.08.2026.",
       "filter": "Kein EC-/Feinstaubfilter ausgewiesen.",
@@ -1047,6 +1153,361 @@
         {
           "date": "2026-11-27",
           "price": 3700,
+          "type": "Angebotspreis"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3700,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "thermoflux-135-gema",
+      "model": "ThermoFLUX Pelling ECO 25 Maxi 135 kg + 1.000-l-Puffer",
+      "seller": "GEMA Shop",
+      "kw": 25,
+      "price": 5300.5,
+      "url": "https://gemashop.de/products/pelletheizungs-komplettpaket-thermoflux-pelling-eco-25-maxi-behaelter-links-mit-1000-liter-pufferspeicher",
+      "scope": "Pelling ECO 25 mit handbefülltem 135-kg-Behälter, nominal 1.000-l-Pufferspeicher (889 l tatsächlicher Wasserinhalt), 100-l-Ausdehnungsgefäß und Anschlusspaketen laut Händler.",
+      "vacuum": "Automatische Dosierung aus integriertem 135-kg-Handfüllbehälter; externe Lagerentnahme, Saugmodul, Sonde und Schlauch nicht enthalten.",
+      "cleaning": "Manuelle regelmäßige Reinigung; automatische Vollreinigung und automatische Ascheaustragung nicht belegt.",
+      "vat": "5.300,50 € inkl. MwSt.; Steuersatz nicht explizit ausgewiesen.",
+      "shipping": "Versand nach Österreich laut Shop grundsätzlich möglich; konkrete Speditionskosten für dieses Set offen.",
+      "pros": "25 kW und 1.000-l-Pufferpaket, 889 l realer Wasserinhalt.",
+      "caveat": "Handfüllbehälter und manuelle Reinigung; Preis enthält keinen nachgewiesenen externen Pelletlager-Austrag.",
+      "group": "manual",
+      "puffer": "included",
+      "buffer_price": 0,
+      "starting": false,
+      "tank": "135-kg-Behälter; Lager von Hand befüllen.",
+      "lambda_": "",
+      "filter": "Im Angebot nicht ausgewiesen.",
+      "availability": "Geringer Lagerbestand laut Händler.",
+      "buffer_details": "1 × 1.000 l Nennvolumen; 889 l tatsächlicher Wasserinhalt.",
+      "source_note": "GEMA-Produktseite am 04.12.2026 direkt geprüft.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 5300.5,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "thermoflux-135-klimaworld",
+      "model": "ThermoFLUX Pelling ECO 25 + 135-kg-Behälter",
+      "seller": "KlimaWorld",
+      "kw": 25,
+      "price": 3599,
+      "url": "https://www.klimaworld.com/products/thermoflux-pelletkessel-pelling-25-eco-mit-25-kw-135-kg-links",
+      "scope": "Pelling ECO 25, 135-kg-Behälter links, ECO-Regelung und Kessel; Puffer nicht im Artikelpreis.",
+      "vacuum": "Automatische Dosierung aus integriertem 135-kg-Behälter, der von Hand befüllt wird; externes Maulwurf-/Silo-Fördersystem optional, im Angebot nicht enthalten.",
+      "cleaning": "Automatische Gesamt-/Wärmetauscherreinigung und Ascheaustragung im Artikel nicht bestätigt; manuelle regelmäßige Reinigung einplanen.",
+      "vat": "3.599 € inkl. 19 % deutscher MwSt.",
+      "shipping": "Auf Lager; 1–3 Werktage. Lieferung gratis ab 150 € innerhalb Deutschlands; Versandkosten nach Österreich offen.",
+      "pros": "Niedriger direkt bestätigter 25-kW-Gerätepreis mit großem Handfüllbehälter.",
+      "caveat": "Kein Puffer; externe Lagerzuführung nur als zusätzliches System erwähnt; Österreichfracht/Steuer offen.",
+      "group": "manual",
+      "puffer": "add",
+      "buffer_price": 1060.8,
+      "starting": false,
+      "tank": "135-kg-Behälter; Pelletlager separat/optional.",
+      "lambda_": "",
+      "filter": "Im konkreten Artikel nicht ausgewiesen.",
+      "availability": "Auf Lager; Lieferzeit 1–3 Werktage.",
+      "buffer_details": "Kein Puffer im Angebot; 1.000-l-Referenzpuffer separat addiert.",
+      "source_note": "Direktes KlimaWorld-Angebot am 04.12.2026 erneut geprüft; Preis inklusive 19 % DE-MwSt.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 3599,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "thermoflux-heizprofi-800",
+      "model": "ThermoFLUX Pelling ECO 25 Sparpaket + Austria Email PSM800L",
+      "seller": "Heizprofishop.at",
+      "kw": 25,
+      "price": 5354.4,
+      "url": "https://www.heizprofishop.at/Pelletkessel-Pelling-Sparpaket-25",
+      "scope": "Ab-Preis: Pelling ECO 8–25 kW, Austria Email PSM800L, 80-l-Ausdehnungsgefäß, BRV-Rücklaufanhebung mit WILO-Pumpe und Kesselsicherheitsgruppe; Behälterkonfiguration 75 kg rechts/135 kg links wählbar.",
+      "vacuum": "Automatische Dosierung aus handbefülltem Behälter; externe Saugturbine, Siloentnahme und Schlauch nicht im Paket nachgewiesen.",
+      "cleaning": "Automatischer Zünd-/Regelbetrieb; programmierbare Intervalle werden beworben, automatische Rost-/Wärmetauscherreinigung und automatische Ascheaustragung nicht belegt.",
+      "vat": "Ab 5.354,40 € inkl. 20 % österreichischer MwSt.",
+      "shipping": "Sofort verfügbar laut Shop; Lieferzeit 6–7 Wochen (Ausland abweichend). Österreich-Frachtbetrag nicht ausgewiesen.",
+      "pros": "Kessel plus 800-l-Pufferspeicher und Hydraulikkomponenten im AT-Händlerpaket.",
+      "caveat": "Puffer-Nenninhalt 800 l; tatsächlicher Wasserinhalt nicht veröffentlicht. Ab-Preis, genaue Behältervariante konfigurieren.",
+      "group": "manual",
+      "puffer": "included",
+      "buffer_price": 0,
+      "starting": true,
+      "tank": "75-kg- oder 135-kg-Handfüllbehälter, Varianten wählbar.",
+      "lambda_": "",
+      "filter": "Im Angebot nicht ausgewiesen.",
+      "availability": "Sofort verfügbar; angegebene Lieferzeit 6–7 Wochen.",
+      "buffer_details": "Austria Email PSM800L mit 800 l Nennvolumen; realer Wasserinhalt im Angebot nicht angegeben.",
+      "source_note": "Direktes Heizprofishop-Angebot am 04.12.2026 geprüft; Preis enthält 20 % AT-USt.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 5354.4,
+          "type": "Ab-Preis"
+        }
+      ]
+    },
+    {
+      "id": "thermoflux-willhaben-hygiene",
+      "model": "ThermoFLUX Pelling ECO 25 Hygiene-Sparpaket",
+      "seller": "Heizprofishop.at über willhaben",
+      "kw": 25,
+      "price": 5215,
+      "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pelling-eco-25-sparkpaket-hygiene-1258582678/",
+      "scope": "Willhaben-Inserat für Pelling ECO 25; Hygienepuffer KHT800 oder KHT1000 mit Edelstahl-Wellrohr, 100-l-Ausdehnungsgefäß, 55-°C-Rücklaufanhebung/Pumpe und Sicherheitsgruppe. Behälter 75/135 kg sowie Speicher- und Solarregisterausführung variieren; Preiszuordnung je Auswahl offen.",
+      "vacuum": "Automatische Dosierung aus handbefüllbarem 75- oder 135-kg-Behälter; externe Siloentnahme/Saugmodul/Sonde/Schlauch nicht genannt.",
+      "cleaning": "Programmierte Reinigungsintervalle laut Inserat; automatische Rost-/Wärmetauscherreinigung und automatische Ascheaustragung nicht belegt.",
+      "vat": "5.215 € Inseratspreis; MwSt.-Satz und USt.-Ausweis offen.",
+      "shipping": "Versand wird im Inserat angeboten; Kosten nach Österreich nicht genannt.",
+      "pros": "Österreichisches Inserat mit 800/1.000-l-Hygienepuffer und Kesselzubehör.",
+      "caveat": "Preis/configuration for buffer, tank and solar register not unambiguously linked; no assumed automatic full cleaning.",
+      "group": "manual",
+      "puffer": "select",
+      "buffer_price": null,
+      "starting": false,
+      "tank": "75- oder 135-kg-Handfüllbehälter laut Auswahl.",
+      "lambda_": "",
+      "filter": "Im Inserat nicht ausgewiesen.",
+      "availability": "Inserat neu; Versand angeboten; zuletzt geändert 27.11.2026.",
+      "buffer_details": "KHT800 oder KHT1000; tatsächlicher Wasserinhalt sowie konkrete Preisvariante offen.",
+      "source_note": "Willhaben-Inserat am 04.12.2026 direkt geprüft; der Händler-Shop führt eine abweichend konfigurierte Hygiene-Variante für 5.460 € inkl. 20 % AT-USt.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 5215,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "thermoflux-ebay-75",
+      "model": "ThermoFLUX Pelling ECO 25 + 75-kg-Behälter",
+      "seller": "Heizlando über eBay",
+      "kw": 25,
+      "price": 3699,
+      "url": "https://www.ebay.at/itm/355388156578",
+      "scope": "Pelling ECO 25 mit ECO-Steuerung, 75-kg-Behälter, zwei Pufferspeicherfühler und Anleitung; kein Pufferspeicher im Artikel.",
+      "vacuum": "Automatische Dosierung aus dem integrierten 75-kg-Behälter; Handbefüllung. Externe Lagerentnahme, Saugmodul und Schlauch nicht im Lieferumfang genannt.",
+      "cleaning": "Die eBay-Artikelbeschreibung belegt keine automatische Rost-/Wärmetauscherreinigung oder automatische Ascheaustragung; manuelle Kesselpflege einplanen.",
+      "vat": "3.699 € inkl. MwSt.; Satz nicht ausgewiesen. Verkäufer nennt separate MwSt.-Ausweisung auf Rechnungen.",
+      "shipping": "eBay-Seite bietet Spedition; Kosten und Lieferung nach Österreich im konkreten Inserat nicht angezeigt.",
+      "pros": "Neu, 25 kW und 75-kg-Vorratsbehälter; Direktpreis sichtbar.",
+      "caveat": "Kein Puffer; letzter Artikelhinweis und Angebotsstand zuletzt aktualisiert am 17.10.2026; Österreichfracht separat bestätigen.",
+      "group": "manual",
+      "puffer": "add",
+      "buffer_price": 1060.8,
+      "starting": false,
+      "tank": "75-kg-Handfüllbehälter.",
+      "lambda_": "",
+      "filter": "Im Inserat nicht ausgewiesen.",
+      "availability": "Neu; „Letzter Artikel“ laut eBay. Zuletzt aktualisiert 17.10.2026.",
+      "buffer_details": "Kein Puffer; 1.000-l-Referenzpuffer separat addiert.",
+      "source_note": "eBay-Artikel 355388156578 am 04.12.2026 direkt geprüft: 3.699 € inkl. MwSt.; Österreichversandpreis offen.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 3699,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "optima25-pko800-willhaben",
+      "model": "Seltron Optima PKO25B 25 kW + Austria Email PSM800L",
+      "seller": "Heizprofishop.at über willhaben",
+      "kw": 25,
+      "price": 5912,
+      "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pelletkessel-sparpaket-pko25b-sparpaket-25kw-135kg-786966027/",
+      "scope": "Kessel Optima PKO25B mit 135-kg-Handfüllbehälter, Austria Email PSM800L, 100-l-Ausdehnungsgefäß, Rücklaufanhebung mit WILO-Pumpe und Sicherheitsgruppe.",
+      "vacuum": "Automatische Dosierung aus 135-kg-Handfüllbehälter; externes Pelletlager, Saugmodul, Entnahmesonde und Schlauch nicht enthalten/nicht ausgewiesen.",
+      "cleaning": "Vollautomatische Brenner-/Wärmetauscherreinigung und automatische Ascheaustragung im konkreten Inserat nicht belegt.",
+      "vat": "5.912 € Inseratspreis; MwSt.-Satz/Bruttoausweis offen.",
+      "shipping": "Versand und Selbstabholung laut Inserat; Versandbetrag und Zustellung an Abersee offen.",
+      "pros": "25-kW-Paket mit 800-l-Nennspeicher und Anschluss-/Sicherheitskomponenten.",
+      "caveat": "Tatsächlicher Speicherwasserinhalt nicht ausgewiesen; keine bestätigte automatische Vollreinigung oder externe Lagerentnahme.",
+      "group": "manual",
+      "puffer": "included",
+      "buffer_price": 0,
+      "starting": false,
+      "tank": "135-kg-Handfüllbehälter.",
+      "lambda_": "",
+      "filter": "Im Inserat nicht ausgewiesen.",
+      "availability": "Inserat neu; zuletzt geändert 25.09.2026; Bestand vor Bestellung bestätigen.",
+      "buffer_details": "Austria Email PSM800L, 800 l nominal; realer Wasserinhalt nicht genannt.",
+      "source_note": "Willhaben-Seite am 04.12.2026 direkt geprüft. Der Preis lautet dort aktuell 5.912 €; ältere Suchauszüge führten 5.412 €, daher Konfiguration/Preis vor Bestellung schriftlich bestätigen.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 5912,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "optima25-standalone",
+      "model": "Seltron Optima PKO25B 25 kW, 135 kg",
+      "seller": "Heizprofishop.at über willhaben",
+      "kw": 25,
+      "price": 3999,
+      "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pelletkessel-seltron-pko25b-25kw-135kg-982272915/",
+      "scope": "Neuer 25-kW-Kessel PKO25B mit 135-kg-Handfüllbehälter; kein Pufferspeicher im Inserat.",
+      "vacuum": "Automatische Dosierung aus 135-kg-Handfüllbehälter; Saugmodul und externe Siloentnahme nicht ausgewiesen.",
+      "cleaning": "Automatische Rost-/Wärmetauscherreinigung und automatische Ascheaustragung nicht im Angebot bestätigt.",
+      "vat": "3.999 € Inseratspreis; Umsatzsteuersatz nicht genannt.",
+      "shipping": "Versand oder Selbstabholung; konkrete Kosten nach Abersee offen.",
+      "pros": "Niedriger 25-kW-Gerätepreis mit großem handbefülltem Behälter.",
+      "caveat": "Kein Puffer; Funktionen zu automatischer Reinigung und externer Lagerzuführung nicht bestätigt.",
+      "group": "manual",
+      "puffer": "add",
+      "buffer_price": 1060.8,
+      "starting": false,
+      "tank": "135-kg-Handfüllbehälter.",
+      "lambda_": "",
+      "filter": "Im Inserat nicht ausgewiesen.",
+      "availability": "Neu gelistet; zuletzt geändert 02.10.2026; Bestand vor Bestellung bestätigen.",
+      "buffer_details": "Kein Puffer enthalten; Referenzspeicher separat.",
+      "source_note": "Willhaben-Inserat am 04.12.2026 direkt geprüft; 3.999 € Inseratspreis, Umsatzsteuer und Versand offen.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 3999,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "supercomp-24-willhaben",
+      "model": "SUPERCOMP 24, 24 kW + 105-kg-Behälter",
+      "seller": "Paul Sonnleithner e.U. über willhaben",
+      "kw": 24,
+      "price": 3550,
+      "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pelletskessel-pelletsheizung-pellet%C3%B6fen-627401826/",
+      "scope": "Neuer SUPERCOMP 24 nach Inserat; Kesselleistung 24 kW, 105-kg-Vorratsbehälter. Kein Puffer im Angebot ausgewiesen. Inseratstitel zeigt 3.350 € für die 12-kW-Variante; Beschreibung nennt 3.550 € für die 24-kW-Ausführung.",
+      "vacuum": "Kessel mit Vorratsbehälter; Handbefüllung ist anzunehmen, externer Siloaustrag/Saugmodule und Schläuche im Inserat nicht ausgewiesen.",
+      "cleaning": "Automatische Rost-/Wärmetauscherreinigung und Ascheaustragung im Inserat nicht beschrieben.",
+      "vat": "3.550 € Inseratspreis für 24 kW; MwSt.-Satz/Bruttoausweis offen.",
+      "shipping": "Selbstabholung oder Versand laut Inserat; konkreter Österreichversandpreis nicht angegeben.",
+      "pros": "Niedriger gelisteter Gerätepreis für ausdrücklich ausgewiesene 24 kW.",
+      "caveat": "Inserat zuletzt geändert am 22.08.2026; Bestand und 24-kW-Preis vor Bestellung bestätigen. Reinigungs- und Saugfunktionen offen.",
+      "group": "unclear",
+      "puffer": "add",
+      "buffer_price": 1060.8,
+      "starting": false,
+      "tank": "105-kg-Behälter; Nachfüll-/Lagerentnahmemodus im Inserat nicht vollständig beschrieben.",
+      "lambda_": "",
+      "filter": "Im Inserat nicht ausgewiesen.",
+      "availability": "Inserat sagt „auf Lager“, wurde zuletzt am 22.08.2026 geändert; aktuelle Stückzahl offen.",
+      "buffer_details": "Puffer nicht enthalten; 1.000-l-Referenzspeicher separat addiert.",
+      "source_note": "Direkt sichtbares Willhaben-Inserat am 04.12.2026; Preis der 24-kW-Variante laut Beschreibung 3.550 €, nicht die 3.350 € des 12-kW-Titels.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 3550,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "tekla-komfort-23-willhaben",
+      "model": "TEKLA Komfort 23 Pelletkessel",
+      "seller": "Uni Trading GmbH über willhaben",
+      "kw": 23,
+      "price": 3598.8,
+      "url": "https://www.willhaben.at/iad/kaufen-und-verkaufen/d/pelletkessel-tekla-komfort-23-pellets-kessel-23kw-544711467/",
+      "scope": "Neuer 23-kW-TEKLA Komfort mit FIREBLAST II-Brenner und Estyma Igneo Touch; Puffer nicht im Inserat.",
+      "vacuum": "Automatische Beschickung aus Behälter oder externe Lagerentnahme für diese konkrete Ausführung nicht beschrieben.",
+      "cleaning": "Automatische Brenner-/Rost-/Wärmetauscherreinigung und automatische Ascheaustragung im Inserat nicht belegt.",
+      "vat": "3.598,80 € Inseratspreis; MwSt.-Satz/Bruttoausweis offen.",
+      "shipping": "Versand laut Inserat; Versandbetrag/Österreichkosten nicht genannt.",
+      "pros": "23 kW; direkter österreichischer Händler mit Versandoption.",
+      "caveat": "Lieferumfang ohne Puffer; Brennstoffbehälter, Lageraustragung und Reinigungsautomatiken offen.",
+      "group": "unclear",
+      "puffer": "add",
+      "buffer_price": 1060.8,
+      "starting": false,
+      "tank": "Im konkreten Inserat kein Behälterinhalt angegeben.",
+      "lambda_": "",
+      "filter": "Im Inserat nicht ausgewiesen.",
+      "availability": "Neu; Inserat zuletzt geändert 09.11.2026; Versand auswählbar.",
+      "buffer_details": "Kein Puffer im Inserat; Referenzpuffer separat.",
+      "source_note": "Willhaben-Inserat am 04.12.2026 direkt geprüft; Bestellung führt zu Uni Trading GmbH.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 3598.8,
+          "type": "Angebotspreis"
+        }
+      ]
+    },
+    {
+      "id": "ssp-pellets-kombi-24-1000",
+      "model": "SSP Pellets Kombi 24 + 1.000-l-Puffer + Hydraulik",
+      "seller": "Uni Trading GmbH",
+      "kw": 24,
+      "price": 7910,
+      "url": "https://unitrading.at/products/komplettpaket-pellets-kombi-24-kw-mit-1000-liter-pufferspeicher-inkl-zubeh-r-rauchrohrset?variant=58382120681817",
+      "scope": "Set mit SSP Pellets Kombi 24, 1.000-l-Unitrading-Puffer ohne Solarregister, Laddomat 21-60, Grundfos-Pumpe, DBV-Ablaufsicherung, Kesselsicherheitsgruppe, Rauchrohr-Anschlussset, 100-l-Ausdehnungsgefäß und Kappenventil.",
+      "vacuum": "Beschickungsart und Ausstattung für externe Lagerentnahme (Saugmodul, Sonde/Schnecke und Schlauch) auf dieser Paketvariante nicht spezifiziert.",
+      "cleaning": "Kessel bewirbt Pelletbetrieb und Notbetrieb mit Scheitholz; automatische Brenner-/Wärmetauscherreinigung und Ascheaustragung im Angebot nicht genannt.",
+      "vat": "7.910 € Artikelpreis; Umsatzsteuersatz und Netto-/Bruttoausweis auf der Angebotsseite nicht sichtbar.",
+      "shipping": "3–5 Werktage für Österreich angezeigt; konkrete Versandkosten im Preis nicht ausgewiesen.",
+      "pros": "24 kW und nomineller 1.000-l-Puffer plus benanntes Hydraulik-/Rauchrohrzubehör.",
+      "caveat": "Tatsächlicher Puffervolumeninhalt, Beschickungs-/Lagerset, automatische Reinigung, Steuer-/MwSt.-Status und Versandbetrag offen.",
+      "group": "unclear",
+      "puffer": "included",
+      "buffer_price": 0,
+      "starting": false,
+      "tank": "Pelletlager-/Behältervariante im Angebot nicht präzisiert.",
+      "lambda_": "",
+      "filter": "Im Angebot nicht ausgewiesen.",
+      "availability": "Lieferzeit 3–5 Werktage innerhalb Österreichs laut Händler.",
+      "buffer_details": "Unitrading-Puffer 1.000 l Nenninhalt; tatsächlicher Wasserinhalt im Angebot nicht angegeben.",
+      "source_note": "Direktes Uni Trading Produktangebot am 04.12.2026 geprüft. Kein Österreich-Endpreis berechnet, da MwSt.-Ausweis und konkrete Frachtkosten fehlen.",
+      "verified_date": "2026-12-04",
+      "last_price_date": "2026-12-04",
+      "price_status": "aktuell geprüft",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 7910,
           "type": "Angebotspreis"
         }
       ]
@@ -1058,7 +1519,7 @@
       "model": "BioWIN2 DELUXE 25,9",
       "power": "7,6–25,9 kW",
       "price": "Auf Anfrage",
-      "priceNote": "Kein verlässlicher aktueller öffentlicher Preis für die 25,9-kW-DELUXE-Ausführung; mehrere Händler-/Preisabfragen ergaben keinen bestätigten aktuellen Geräte- oder Paketpreis.",
+      "priceNote": "Kein verlässlicher aktueller öffentlicher Preis für die 25,9-kW-DELUXE-Ausführung; Mehrere Händler-/Preisabfragen ergaben keinen bestätigten aktuellen Geräte- oder Paketpreis.",
       "fuel": "DELUXE wird automatisch aus externem Lager beschickt; DELUXE S/SL sind Varianten mit Handbefüllbehälter. Lagerentnahme passend zur Anlage planen.",
       "cleaning": "Automatische Heizflächenreinigung und Ascheaustrag in Aschebox; Box manuell leeren. Kein externes Aschefördersystem im Preis belegt.",
       "extra": "Touchbedienung, App/Smartphone und Lambdaregelung; Filterausführung abhängig von Modell/Zubehör.",
@@ -1072,7 +1533,7 @@
       "model": "PEO-S2 25; getrenntes Händlerangebot: PEO-S PUR 25",
       "power": "PEO-S2: 7,5–25 kW; Angebot PEO-S: 25 kW",
       "price": "14.400 € (PEO-S PUR 25 + 800-l-Puffer); PEO-S2: Auf Anfrage",
-      "priceNote": "Der verifizierte Preis betrifft bösch PEO-S PUR 25, nicht PEO-S2: 14.400 € inkl. MwSt. laut Heizungsshop.at mit 800-l-Puffer. PEO-S2-Preis heute nicht bestätigt; Geräte- und Paketpreis nicht vermischen.",
+      "priceNote": "Direkt bestätigtes Paketangebot am 04.12.2026: 14.400 € inkl. MwSt. für PEO-S PUR 25 mit 800-l-Puffer; tatsächlicher Wasserinhalt und Frachtkonditionen offen. PEO-S2 strikt getrennt: aktuell kein belastbarer Preis; 2026-Promo 15.110 € netto war nur bis 31.10.2026 gültig.",
       "fuel": "PEO-S2 mit Lager-Saugung/Sonden- oder Schneckenaustragung konfigurierbar. Beim PEO-S-Angebot ist kein komplettes Saugmodul/Entnahmeset belegt.",
       "cleaning": "PEO-S2: automatischer Kipprost und Wärmetauscherreinigung, automatische Ascheförderung in externe Box laut Hersteller. Diese Funktionsangaben nicht ohne Prüfung auf PEO-S übertragen.",
       "extra": "PEO-S2: Lambda, 7-Zoll-Regelung und Fernzugriff laut Hersteller; Inbetriebnahmeoption hängt vom Händlerpaket ab.",
@@ -1085,8 +1546,8 @@
       "name": "Fröling",
       "model": "PE1 Pellet 25 / P5 Pellet 25",
       "power": "PE1: 7,2–25 kW; P5: 25 kW",
-      "price": "11.019 € (PE1-Einzelkessel, DE) / ab 13.255,20 € (PE1-AT-Paket) / ab 13.711,20 € (P5-AT-Paket)",
-      "priceNote": "Raleo PE1-25 Einzelkessel: 11.019 € inkl. 19 % DE-USt., ohne Puffer/Lagerentnahmeset. Heizprofishop.at: PE1-Paket ab 13.255,20 € und P5-Paket ab 13.711,20 € inkl. 20 % AT-USt.; ausgewählte Puffer-/Austragungsoptionen können den Ab-Preis erhöhen.",
+      "price": "11.379 € (PE1 25 Einzelkessel, DE) / ab 13.255,20 € (PE1 AT-Paket) / ab 13.711,20 € (P5 AT-Paket)",
+      "priceNote": "Am 04.12.2026 direkt geprüft: Raleo PE1 25 Einzelkessel 11.379 € inkl. 19 % DE-USt., ohne Puffer/Lagerentnahmeset; Heizprofishop.at PE1-Paket ab 13.255,20 € und P5-Paket ab 13.711,20 € inkl. 20 % AT-USt. Die Paketpreise sind Ab-Preise und enthalten keine festgelegte Speicher-/Austragungsvariante.",
       "fuel": "Saugbeschickung mit externem Entnahmeset. Raleo Einzelpreis enthält Sonden/Schlauch nicht; Zusatzartikel: RS4 4 Sonden 1.366 €, 25-m-Schlauch 386,50 €. AT-Paket mit wählbarem Saugmodul, konkrete Varianten prüfen.",
       "cleaning": "WOS-Wärmetauscherreinigung und automatische Entaschung in Behälter; Aschebox manuell leeren.",
       "extra": "Lambdaregelung, Touchdisplay; Brennwerttechnik modellabhängig.",
@@ -1100,7 +1561,7 @@
       "model": "Nano-PK 25",
       "power": "7,5–25 kW",
       "price": "15.550,50 € (Shop-Installateur) / 17.772 € + 30 € Pauschale (Sanitärprofi)",
-      "priceNote": "Günstigster aktuell direkt gefundener Artikelpreis 15.550,50 € bei Shop-Installateur; Umsatzsteuer im Angebot nicht eindeutig. Zweiter Preis: 17.772 € inkl. 20 % AT-USt. plus 30 € Energie-/Logistikpauschale, Sanitärprofi. Keiner enthält hier verifiziert Puffer plus komplette Lagerentnahme.",
+      "priceNote": "Am 04.12.2026 direkt geprüft: Shop-Installateur 15.550,50 €, aber Netto-/Bruttostatus und Satz nicht eindeutig; Sanitärprofi 17.772 € inkl. 20 % AT-USt. plus 30 € Energie-/Logistikpauschale. Keiner dieser Gerätepreise bestätigt Puffer plus vollständige externe Lagerentnahme.",
       "fuel": "Automatische Saugbeschickung für externes Lager möglich. Bei beiden Händlerpreisen sind Saugmodul, Entnahmesonden und Schläuche nicht vollständig belegt; vor Ort konfigurieren.",
       "cleaning": "Automatische Reinigung des Kessels/Wärmetauschers und Ascheaustrag mit Verdichtung laut Hersteller; Aschebehälter manuell entleeren.",
       "extra": "Lambda-Regelung, Touchdisplay und Internetzugriff; Austragungs-/Lagersystem separat wählen.",
@@ -1113,8 +1574,8 @@
       "name": "ETA",
       "model": "PelletsCompact PC 25",
       "power": "7,3–25 kW",
-      "price": "12.190 € (Kessel, DE) / 15.916,70 € (mit SP825 + Saugung) / 18.077,90 € (zusätzlich FWM33)",
-      "priceNote": "Badosan: 12.190 € inkl. 19 % DE-USt. für Einzelkessel. heizung-billiger.de: 15.916,70 € inkl. 19 % DE-USt. mit 825-l-SP-Puffer, 4 Sonden und 25-m-Schlauch. Das zweite Paket mit FWM33 kostet 18.077,90 €. AT-Lieferung/Endpreis ist bei diesen Angeboten offen.",
+      "price": "12.190 € (PC25 Einzelkessel, DE) / 15.916,70 € (SP825 + Saugung) / 18.077,90 € (zusätzlich FWM33)",
+      "priceNote": "Am 04.12.2026 direkt bestätigt: Badosan Einzelkessel 12.190 € inkl. 19 % DE-USt.; heizung-billiger.de PC25 mit SP825 (825 l nominal), vier Saugsonden und 25-m-Schlauch 15.916,70 €; mit FWM33 18.077,90 €, jeweils inkl. 19 % DE-USt. Österreichfracht/-Endpreis nicht bestätigt.",
       "fuel": "Integrierte Saugturbine. Externe Siloentnahme im PC25/SP825-Paket mit 4 Saugsonden, Umschaltung und 25 m Schlauch enthalten; Pelletlager selbst separat.",
       "cleaning": "Automatische Drehrost- und Wärmetauscherreinigung; Asche automatisch in Behälter transportiert/verdichtet.",
       "extra": "Lambda, Rücklaufanhebung, Touch und meinETA; optional raumluftunabhängig.",
@@ -1142,7 +1603,7 @@
       "model": "Pellematic 25",
       "power": "25 kW",
       "price": "Auf Anfrage",
-      "priceNote": "Kein belastbarer aktueller Preis für eine klar definierte 25-kW-Neuanlage mit 800–1.000-l-Puffer gefunden; Hersteller-Richtpreisberater ist keine verifizierte Händlerofferte.",
+      "priceNote": "Am 04.12.2026 bei Hersteller- und Händlerabfragen kein verlässlicher aktueller Preis für eine klar definierte 25-kW-Neuanlage mit 800–1.000-l-Puffer gefunden; Hersteller-Richtpreisberater ist keine verifizierte Händlerofferte.",
       "fuel": "Vollautomatische Lagerzufuhr über Saugsystem; konkretes Saugmodul, Sonden, Schläuche und Lagerkonfiguration separat planen.",
       "cleaning": "Automatische Zündung und tägliche Reinigung; Komfort-Aschebox optional, Aschebehälter je nach Variante manuell leeren.",
       "extra": "ECC-Regelung und modulierende Leistung; Systemumfang ist variantenabhängig.",
@@ -1155,8 +1616,8 @@
       "name": "KWB",
       "model": "Easyfire 2 EF2 GS 25",
       "power": "25 kW",
-      "price": "Auf Anfrage",
-      "priceNote": "Letzter gespeicherter Shopwert 15.256,17 € ist heute wegen uneindeutiger Produkt-/Kategoriepreise nicht zuverlässig dem GS-25-Angebot zuzuordnen; daher keine aktuelle Preisangabe.",
+      "price": "16.104,92 € (Easyfire 2 EF2 GS25, DE)",
+      "priceNote": "KWB EF2 GS25 am 04.12.2026 direkt mit 16.104,92 € inkl. 19 % deutscher MwSt. erneut verifiziert, zuzüglich Versand; ohne Puffer. Ausführung nennt Saugfördersystem, aber externe Lagerentnahme, Sonden und Schläuche sind nicht vollständig im Artikelumfang aufgeführt.",
       "fuel": "GS-Ausführung für Saugförderung; externe Lagerentnahme, Saugturbine, Sonden und Leitungen sind im konkreten Artikelangebot nicht eindeutig abgegrenzt.",
       "cleaning": "Automatische Brenntellerreinigung und Ascheaustragung in Behälter; regelmäßige Behälterleerung.",
       "extra": "Teilbarer Kessel für Einbringung; Varianten mit integrierter Rücklaufanhebung.",
@@ -1169,8 +1630,8 @@
       "name": "SOLARFOCUS",
       "model": "pelletELEGANCE 24",
       "power": "7,2–24 kW",
-      "price": "15.609 €",
-      "priceNote": "Raleo-Artikelpreis aktuell direkt verifiziert: 15.609 € inkl. 19 % DE-USt.; Einzelkessel, ohne Speicher und bestätigte externe Lagerentnahme. Österreichfracht/-preis offen.",
+      "price": "15.209 € (pelletELEGANCE 24, Einzelkessel, DE)",
+      "priceNote": "Raleo-Artikel am 04.12.2026 direkt geprüft: 15.209 € inkl. 19 % DE-USt., gegenüber 15.609 € zuvor. Kessel allein, ohne Speicher und ohne externe Saugsonde/Schlauch; 69 € Fracht nur für Deutschland, AT-Fracht offen.",
       "fuel": "Integrierte Saugturbine; externe Saugsonde/Austragungsschnecke und Förderschlauch nicht im Artikelpreis bestätigt.",
       "cleaning": "Automatische Rost-/Wärmetauscherreinigung; automatische Ascheförderung in 15-l-Box, die von Hand zu leeren ist.",
       "extra": "Lambda, integrierte Rücklaufanhebung, App; Brennwertmodul optional.",
@@ -1183,8 +1644,8 @@
       "name": "Biotech",
       "model": "PZ 25 RL",
       "power": "6,7–25 kW",
-      "price": "11.367 €",
-      "priceNote": "KlimaWorld-Artikelpreis aktuell direkt verifiziert: 11.367 € inkl. 19 % deutscher MwSt.; Einzelkessel, AT-Versand und österreichischer Steuerpreis offen.",
+      "price": "11.367 € (PZ 25 RL, Einzelkessel, DE)",
+      "priceNote": "KlimaWorld-Preis am 04.12.2026 direkt geprüft: 11.367 € inkl. 19 % DE-USt.; Kesselangebot ohne Puffer. Österreichfracht und AT-Steuerpreis offen.",
       "fuel": "Automatische Beschickung mit Saugturbine/Behälter; externer Lagerentnahmesatz und Schlauch im konkreten Artikelumfang nicht sicher bestätigt.",
       "cleaning": "Automatische Brenner- und Wärmetauscherreinigung; Aschebox vorhanden, automatische externe Ascheaustragung nicht eindeutig bestätigt.",
       "extra": "Lambda-/Luftmassensensor, Fernzugriff je nach Ausstattung.",
