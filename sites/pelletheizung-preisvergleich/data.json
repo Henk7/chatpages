@@ -3,7 +3,7 @@
     "title": "Pelletheizung-Preisradar 20–25 kW",
     "updated": "2026-12-04",
     "timezone": "Europe/Vienna",
-    "note": "Preis- und Lieferumfangsstand: 04.12.2026. Händlerangebote, Herstellerangaben und ausgewählte Marktplatzanzeigen wurden erneut geprüft. Ab-Preise, deutsche MwSt., konfigurierbare Pakete und unklare Artikelumfänge sind ausdrücklich gekennzeichnet. Kein Österreich-Endpreis ohne bestätigten Versand und vollständige, passende Konfiguration. Automatische Dosierung aus Handfüllbehälter, externe Lagerentnahme sowie automatische Reinigung/Ascheaustragung sind getrennt bewertet.",
+    "note": "Preis- und Lieferumfangsstand: 04.12.2026. Händlerangebote, Herstellerangaben und ausgewählte Marktplatzanzeigen wurden erneut geprüft. Ab-Preise, deutsche MwSt., konfigurierbare Pakete und unklare Artikelumfänge sind ausdrücklich gekennzeichnet. Kein Österreich-Endpreis ohne bestätigten Versand und vollständige, passende Konfiguration. Automatische Dosierung aus Handfüllbehälter, externe Lagerentnahme sowie automatische Reinigung/Ascheaustragung sind getrennt bewertet. Amazon-Suche: am 04.12.2026 kein passendes, direkt verifizierbares 20–25-kW-Zentralheizungsangebot mit vergleichbarem Lieferumfang gefunden.",
     "next_run": "Wöchentlich; Termin siehe eingerichtete Aufgabe.",
     "reference_buffer": {
       "name": "Austria Email PSF 1000 EcoSkin",
@@ -1280,7 +1280,7 @@
       "vat": "5.215 € Inseratspreis; MwSt.-Satz und USt.-Ausweis offen.",
       "shipping": "Versand wird im Inserat angeboten; Kosten nach Österreich nicht genannt.",
       "pros": "Österreichisches Inserat mit 800/1.000-l-Hygienepuffer und Kesselzubehör.",
-      "caveat": "Preis/configuration for buffer, tank and solar register not unambiguously linked; no assumed automatic full cleaning.",
+      "caveat": "Preiszuordnung zu Puffer-, Behälter- und Solarregisterauswahl nicht eindeutig; automatische Vollreinigung nicht unterstellen.",
       "group": "manual",
       "puffer": "select",
       "buffer_price": null,
