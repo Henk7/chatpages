@@ -4,7 +4,7 @@ A mobile-friendly explorer of dated snapshots from the overall and coding-only A
 
 ## Amazon Ergo status · December 3, 2026
 
-Arena’s homepage listed Ergo at #41 in WebDev when checked December 3. An Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. Arena's Agent leaderboard listed Ergo at #32, index 1,108 (95% interval 1,075–1,142), and $0.28 median cost per task on December 3. It is plotted in the Agent chart. Other Agent scores and ranks are from the November 22 snapshot; the published frontier remains older and is not recalculated with Ergo. Arena reports a Coding Index score of 1,187 at rank #23; a coding-specific task cost was not verified. Source: https://www.teapaw.org/arena/media.
+Arena’s homepage listed Ergo at #41 in WebDev when checked December 3. An Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. Arena's Agent leaderboard listed Ergo at #32, index 1,108 (95% interval 1,075–1,142), and $0.28 median cost per task on December 3. It is plotted in the Agent chart. Other Agent scores and ranks are from the November 22 snapshot; the published frontier remains older and is not recalculated with Ergo. Arena's Coding Index lists Ergo at 1,187 and $0.55 median per coding task, rank #23 as of December 3; this point is added separately to the older coding snapshot. Source: https://arena.ai/leaderboard/agent/code/models/ergo-wjmq.
 
 Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench 2.0 lists Ergo at 63.1 overall and $0.676 per successful task; it is included in that chart. The tbench.ai snapshot does not contain an Ergo run.
 
@@ -42,16 +42,16 @@ The explorer is an independent reproduction of public Arena and AgentDuel data a
 - Source: <https://arena.ai/leaderboard/agent/code/pareto>
 - Arena board date: November 22, 2026; captured November 24, 2026
 - Metric: Coding Index against median task cost (50th percentile, last 14 days)
-- 69 ranked models; 56 with published costs are plotted and 13 without costs remain in the model table as N/A. Cost availability was rechecked November 30, 2026.
+- The older snapshot has 69 ranked models; 56 have published costs and 13 lack costs. Ergo's December 3 point is added separately, bringing the plotted count to 57; ranks and the source frontier are from different dates. Cost availability was rechecked November 30, 2026.
 - The current chart uses Arena’s published 13-model source frontier, checked November 30, 2026. Keep membership exactly as published instead of recomputing it from rounded prices; non-frontier costs retain their November 24 capture date. Coding scores are on a separate scale from the overall Agent Arena Index and WebDev.
 - `coding-data.json` holds the full ranked snapshot. `coding.js` draws a separate interactive chart and searchable table for code-only agent tasks.
 - To refresh, capture the full coding leaderboard and Pareto view from one generation; retain missing and preliminary values, update the source frontier and capture date, then bump the cache versions in `index.html` and `coding.js`. This is a dated snapshot, not a live feed.
 
 ## AgentDuel comparison
 
-The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated December 2, 2026, at 18:40 UTC (19:40 CET). Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
+The separate AgentDuel chart uses the public <https://agentduel.com/leaderboard> snapshot generated December 4, 2026, at 11:20 UTC (12:20 CET). Its y-axis is AgentDuel's head-to-head Elo, not Arena's net improvement. Cost and time are the source's battle-adjusted medians. The point estimates and 95% Elo intervals are copied as displayed by AgentDuel.
 
-- `agentduel-data.json` contains 12 ranked models and no provisional models in this generation. Gemini 4 Neon is rank 3, Qwen 4 Max rank 4, GPT-6.2 Astra rank 6, GPT-6.2 Sol rank 10, and MiMo-V2.6 Flash rank 11.
+- `agentduel-data.json` contains 12 ranked models and no provisional models in this generation. Gemini 4 Neon is rank 3, Qwen 4 Max rank 5, GPT-6.2 Astra rank 8, GPT-6.2 Sol rank 10, and MiMo-V2.6 Flash rank 11.
 - `agentduel.js` draws a second independent, pannable and zoomable SVG and builds its table. The frontier is calculated only from ranked models.
 - To refresh it, capture a single current leaderboard generation; update its timestamp and all model values, retaining provisional status and missing values faithfully. Bump the `agentduel-data.json` cache version in `agentduel.js` and the `agentduel.js` cache version in `index.html`. Verify the frontier against the corresponding AgentDuel median-cost view.
 - These are dated snapshots, not automatic live feeds. The benchmarks use different tasks and scores and should not be interpreted as a shared scale.
