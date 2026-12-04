@@ -68,7 +68,7 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 ## Terminal-Bench 4.1 Pareto chart
 
 - Source: <https://www.tbench.ai/?view=pareto>
-- The leaderboard snapshot was captured December 2, 2026: 55 configurations, 54 with a published cost.
+- The leaderboard snapshot was captured December 4, 2026: 56 configurations, 55 with a published cost.
 - Metric: resolution rate, with the published 95% confidence interval, plotted against total cost summed across all trials.
 - The x-axis is logarithmic from $0.05k to $20k. Source costs are rounded to $0.1k; entries shown as $0.0k are placed at the $0.05k axis floor, so their horizontal positions are approximate.
 - The green frontier is calculated from the rounded source costs and may differ from tbench.ai's frontier, which can use unrounded values.
