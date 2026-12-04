@@ -174,7 +174,7 @@
   $("terminalbench-search").addEventListener("input",renderRows);
   $("terminalbench-sort").addEventListener("change",renderRows);
   $("terminalbench-frontier-toggle").addEventListener("click",e=>{tableFrontier=!tableFrontier;e.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-  fetch("./terminalbench-data.json?v=20261202a").then(r=>{if(!r.ok)throw new Error("Terminal-Bench snapshot could not load.");return r.json();}).then(snapshot=>{
+  fetch("./terminalbench-data.json?v=20261204a").then(r=>{if(!r.ok)throw new Error("Terminal-Bench snapshot could not load.");return r.json();}).then(snapshot=>{
     data=snapshot.records;
     plotted=data.filter(r=>Number.isFinite(r.costK)&&Number.isFinite(r.score));
     frontier=plotted.filter(r=>!plotted.some(q=>q.id!==r.id&&q.costK<=r.costK&&q.score>=r.score&&(q.costK<r.costK||q.score>r.score))).sort((a,b)=>a.costK-b.costK||a.score-b.score);
