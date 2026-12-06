@@ -233,7 +233,7 @@
         const sixCandidates = (data.size6_check?.top10 || []).filter(o => o.retailer && safeUrl(o.url) && canRank(o)).sort((a,b) => a.unit_price-b.unit_price);
         const sixSeen = new Set(), six = [];
         for (const offer of sixCandidates) {
-          const key=offer.provider === 'Amazon Marketplace' ? String(offer.retailer).trim().toLocaleLowerCase('de-AT') : String(offer.retailer).split(' · ')[0].trim().toLocaleLowerCase('de-AT');
+          const key=String(offer.provider || offer.retailer).trim().toLocaleLowerCase('de-AT');
           if (!sixSeen.has(key) && six.length < 10) { sixSeen.add(key); six.push(offer); }
         }
         document.getElementById('size6-offer-count').textContent = six.length + ' Händler direkt bestätigt · ' + Math.max(0,10-six.length) + ' von 10 Händlerplätzen offen';
