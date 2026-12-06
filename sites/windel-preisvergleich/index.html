@@ -154,9 +154,7 @@
         const ranked = [];
         const seenRetailers = new Set();
         for (const offer of rankedOffers) {
-          const retailerKey = offer.provider === 'Amazon Marketplace'
-            ? String(offer.retailer).trim().toLocaleLowerCase('de-AT')
-            : String(offer.retailer).split(' · ')[0].trim().toLocaleLowerCase('de-AT');
+          const retailerKey = String(offer.provider || offer.retailer).trim().toLocaleLowerCase('de-AT');
           if (!seenRetailers.has(retailerKey)) {
             seenRetailers.add(retailerKey);
             ranked.push(offer);
