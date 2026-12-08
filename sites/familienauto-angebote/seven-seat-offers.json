@@ -1,11 +1,11 @@
 {
-  "checkedDate": "07.12.2026",
-  "checkedAt": "2026-12-07T01:33:32+01:00",
+  "checkedDate": "08.12.2026",
+  "checkedAt": "2026-12-08T01:40:30+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "Stand Montag, 7. Dezember 2026 um 01:33:32 Uhr (Europe/Vienna): 0 von 10 qualifizierenden Siebensitzern. Drei zuvor geführte Inserate wurden geprüft; sie nennen ISOFIX nur allgemein und belegen nicht drei konkrete Halterungen am einzelnen Fahrzeug. Modellunterlagen reichen dafür nicht als direkte Fahrzeugbestätigung. Der Toyota Proace City Verso mit EZ 10/2023 ist am 07.12.2026 älter als zwei Jahre und ausgeschlossen.",
+  "statusNote": "0 von 10 direkt bestätigten passenden Siebensitzern. Zwei aktuelle Willhaben-Inserate nennen sieben Sitze, bestätigen am Einzelfahrzeug aber nur ISOFIX allgemein; Toyota Proace City Verso EZ 10/2023 überschreitet die am 08.12.2026 neu berechnete Zweijahresgrenze. Keine ungeprüften Treffer aufgenommen.",
   "offers": [],
   "staleReferences": [
     {
@@ -957,20 +957,20 @@
         "3× ISOFIX Reihe 2 laut passender Opel-Sitzkonfiguration; Inserat bestätigt das Fahrzeug mit 7 Sitzen und ISOFIX",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": false,
       "lowestMatchingTrim": false,
       "change": "Am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet; Preis, Verfügbarkeit, EZ, km und sieben Sitze geprüft. Eine konkrete Bestätigung von drei ISOFIX-Plätzen am einzelnen Fahrzeug fehlte.",
       "rank": 1,
       "rankLabel": "#1",
       "lastCheckAttemptAt": "2026-12-07T01:33:32+01:00",
-      "staleReferenceReason": "Am 07.12.2026 erneut direkt geprüft: Das konkrete Inserat bestätigt sieben Sitze und ISOFIX allgemein, aber nicht ausdrücklich drei konkrete ISOFIX-Plätze am einzelnen Fahrzeug. Hersteller-/Modellunterlagen allein reichen für die geforderte Direktbestätigung nicht; deshalb aus der aktiven Siebensitzerliste entfernt."
+      "staleReferenceReason": "Am 08.12.2026 erneut geprüft: das Inserat belegt sieben Sitze und nennt ISOFIX allgemein, aber keine drei konkreten Ankerpunkte für dieses Fahrzeug."
     },
     {
-      "model": "Citroën Berlingo XL BlueHDi 130",
-      "trim": "Plus · 7-Sitzer · Vorführwagen",
-      "location": "Elixhausen (Salzburg)",
+      "model": "Citroën Berlingo XL BlueHDi 130 S&S Plus",
+      "trim": "XL Plus · 7-Sitzer",
+      "location": "Österreich · Willhaben-Inserat",
       "price": 30900,
       "reg": "07/2026",
       "km": 3567,
@@ -979,9 +979,9 @@
       "gearbox": "Schaltgetriebe",
       "android": "Ja · laut Inserat",
       "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-laenge-xl-bluehdi-130-s-s-plus-7-sitzer-2018202286/",
-      "source": "Willhaben · Pongruber Auto-Familie",
+      "source": "Willhaben",
       "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
-      "iso": "3× ISOFIX Reihe 2 laut Citroën-Produktblatt; Inserat nennt ISOFIX und drei Einzelsitze Reihe 2",
+      "iso": "Inserat nennt ISOFIX allgemein; drei konkrete Ankerpunkte nicht belegt",
       "note": "Direktes Inserat bestätigt 7 Sitze, drei Einzelsitze Reihe 2 und ISOFIX. Das Berlingo-Produktblatt bestätigt drei ISOFIX-Punkte in der passenden Sitzreihe; vor Ort Fahrzeugausstattung abgleichen.",
       "basis": "Berlingo XL Plus · 7-Sitzer",
       "country": "AT",
@@ -993,15 +993,15 @@
         "3× ISOFIX Reihe 2 laut Citroën-Produktblatt; Inserat nennt ISOFIX und drei Einzelsitze Reihe 2",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": false,
       "lowestMatchingTrim": false,
       "change": "Am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet; Preis, Verfügbarkeit, EZ, km und sieben Sitze geprüft. Eine konkrete Bestätigung von drei ISOFIX-Plätzen am einzelnen Fahrzeug fehlte.",
       "rank": 2,
       "rankLabel": "#2",
       "lastCheckAttemptAt": "2026-12-07T01:33:32+01:00",
-      "staleReferenceReason": "Am 07.12.2026 erneut direkt geprüft: Das konkrete Inserat bestätigt sieben Sitze und ISOFIX allgemein, aber nicht ausdrücklich drei konkrete ISOFIX-Plätze am einzelnen Fahrzeug. Hersteller-/Modellunterlagen allein reichen für die geforderte Direktbestätigung nicht; deshalb aus der aktiven Siebensitzerliste entfernt."
+      "staleReferenceReason": "Am 08.12.2026 direkt geprüft: sieben Sitze und drei Einzelsitze in Reihe zwei genannt, aber drei ISOFIX-Ankerpunkte am konkreten Fahrzeug nicht bestätigt."
     },
     {
       "model": "Opel Combo XL 1.5 Diesel 130",
@@ -1038,6 +1038,24 @@
       "rankLabel": "#3",
       "lastCheckAttemptAt": "2026-12-07T01:33:32+01:00",
       "staleReferenceReason": "Am 07.12.2026 erneut direkt geprüft: Das konkrete Inserat bestätigt sieben Sitze und ISOFIX allgemein, aber nicht ausdrücklich drei konkrete ISOFIX-Plätze am einzelnen Fahrzeug. Hersteller-/Modellunterlagen allein reichen für die geforderte Direktbestätigung nicht; deshalb aus der aktiven Siebensitzerliste entfernt."
+    },
+    {
+      "model": "Ford Tourneo Grand Tourneo Connect 1.5 EcoBoost PHEV",
+      "trim": "L2 Trend · 7-Sitzer",
+      "location": "Österreich · Willhaben-Inserat",
+      "country": "AT",
+      "price": 33990,
+      "atPrice": 33990,
+      "reg": "11/2025",
+      "km": 25000,
+      "seats": "7",
+      "iso": "Inserat nennt allgemein ISOFIX; drei konkrete Ankerpunkte nicht belegt",
+      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/ford-tourneo-grand-tourneo-connect-1-5-ecoboost-phev-l2-tren-1178249662/",
+      "source": "Willhaben",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
+      "checked": false,
+      "staleReferenceReason": "Am 08.12.2026 direkt geprüft: Preis, Verfügbarkeit, EZ, km und sieben Sitze im Inserat sichtbar; drei konkrete ISOFIX-Plätze für das einzelne Fahrzeug nicht bestätigt."
     }
   ]
 }
