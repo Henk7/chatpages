@@ -1,16 +1,16 @@
 {
-  "checkedDate": "07.12.2026",
-  "checkedAt": "2026-12-07T01:33:32+01:00",
+  "checkedDate": "08.12.2026",
+  "checkedAt": "2026-12-08T01:40:30+01:00",
   "checked": true,
   "requiredCount": 20,
-  "confirmedCount": 19,
-  "shortfall": 1,
-  "statusNote": "Stand Montag, 7. Dezember 2026 um 01:33:32 Uhr (Europe/Vienna): 19 von 20 Hauptangeboten direkt bestätigt; 1 Platz bleibt offen. Inserate, Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und ISOFIX am konkreten Fahrzeug geprüft; die Zweijahresgrenze für Gebrauchte wurde zum 07.12.2026 neu angewandt.",
+  "confirmedCount": 18,
+  "shortfall": 2,
+  "statusNote": "18 von 20 geforderten direkt bestätigten Hauptangeboten; 2 Plätze offen. Alters- und Laufleistungsgrenzen für 08.12.2026 neu berechnet. Ein Citroën-Berlingo-Angebot wurde ausgeschlossen, weil das konkrete Inserat nur allgemeines ISOFIX nennt und drei Plätze am einzelnen Fahrzeug nicht direkt belegt.",
   "unqualifiedLeads": [
     {
       "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/nutzfahrzeuge/toyota-pro-ace-proace-city-verso-l2-1-5-d-4d-130-auto-7-sitze-1016423009/",
-      "note": "Toyota Proace City Verso L2, 7 Sitze und ISOFIX allgemein im Inserat; EZ 10/2023. Am 07.12.2026 älter als zwei Jahre und nicht aufgenommen.",
-      "checkedDate": "07.12.2026"
+      "note": "Toyota Proace City Verso L2, 7 Sitze und ISOFIX allgemein im Inserat; EZ 10/2023, am 08.12.2026 älter als zwei Jahre und daher nicht aufgenommen.",
+      "checkedDate": "08.12.2026"
     }
   ],
   "offers": [
@@ -42,48 +42,13 @@
       "basis": "Plus M · Vorführwagen",
       "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": true,
       "rank": 1,
       "rankLabel": "#1"
-    },
-    {
-      "model": "Citroën Berlingo 1.5 BlueHDi 130",
-      "trim": "Plus · 5-Sitzer · Gebrauchtwagen",
-      "location": "Regau (Oberösterreich)",
-      "country": "AT",
-      "price": 27990,
-      "atPrice": 27990,
-      "reg": "08/2026",
-      "km": 9000,
-      "fuel": "Diesel",
-      "hp": 131,
-      "gearbox": "Schaltgetriebe",
-      "android": "Nicht im Inserat belegt",
-      "seats": "5",
-      "iso": "3× ISOFIX · zweite Sitzreihe laut Citroën-Produktblatt; Inserat nennt ISOFIX",
-      "note": "Direktangebot: €27.990, EZ 08/2026, 9.000 km und 5 Sitze. Das Inserat nennt ISOFIX; das Citroën-Produktblatt für die passende Berlingo-Konfiguration weist drei ISOFIX-Plätze in Reihe 2 aus. Vor Kauf die Fahrzeugausstattung anhand der FIN abgleichen.",
-      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-1-5-bluehdi-1537262906/",
-      "source": "Willhaben · driveME GmbH Autohaus Salzkammergut",
-      "features": [
-        "3× ISOFIX Reihe 2 laut passendem Herstellerblatt",
-        "5 Sitze",
-        "Diesel",
-        "Schaltgetriebe"
-      ],
-      "basis": "Berlingo Plus · 5-Sitzer",
-      "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
-      "cost": "Inserierter österreichischer Bar-Verkaufspreis; zusätzliche Zulassungs- oder Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "lowestMatchingTrim": false,
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
-      "checked": true,
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "rank": 2,
-      "rankLabel": "#2"
     },
     {
       "model": "Toyota Proace City Verso L1 1,2",
@@ -114,13 +79,13 @@
       "basis": "Active · 5-Sitzer",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/toyota-sonstige-proace-city-verso-l1-1-2-active-top-finanzi-2063439353/",
       "cost": "Österreichischer Verkaufspreis laut Inserat; Finanzierung wird separat angeboten. Eventuelle Nebenkosten beim Händler klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": true,
-      "rank": 3,
-      "rankLabel": "#3"
+      "rank": 2,
+      "rankLabel": "#2"
     },
     {
       "model": "Opel Combo 1.2 PureTech 110",
@@ -151,12 +116,12 @@
       "proof": "https://www.media.stellantis.com/at-de/opel/press/der-neue-beste-freund-der-familie-der-innovative-opel-combo-life",
       "cost": "Verkaufspreis laut Inserat; Bonus gilt laut Inserat für jeden Kunden. Zusätzliche Zulassungskosten vor Kauf klären.",
       "lowestMatchingTrim": true,
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "rank": 4,
-      "rankLabel": "#4"
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "rank": 3,
+      "rankLabel": "#3"
     },
     {
       "model": "Citroën Berlingo BlueHDi 100",
@@ -186,13 +151,13 @@
       "basis": "Plus M · Neuwagen",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-bluehdi-100-s-s-plus-m-1865185969/",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten vor Kauf klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 5,
-      "rankLabel": "#5"
+      "rank": 4,
+      "rankLabel": "#4"
     },
     {
       "model": "Peugeot Rifter Lang Diesel 100",
@@ -222,12 +187,12 @@
       "proof": "https://www.peugeot.at/content/dam/peugeot/austria/downloads/preislisten/2026/peugeot-rifter-preisliste-2026.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; mögliche Nebenkosten vor Kauf klären.",
       "lowestMatchingTrim": true,
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "rank": 6,
-      "rankLabel": "#6"
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "rank": 5,
+      "rankLabel": "#5"
     },
     {
       "model": "Citroën Berlingo BlueHDi 130",
@@ -257,20 +222,20 @@
       "basis": "Max XL · Vorführwagen · 5-Sitzer",
       "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 7,
-      "rankLabel": "#7"
+      "rank": 6,
+      "rankLabel": "#6"
     },
     {
       "country": "AT",
       "iso": "3× ISOFIX · alle drei Plätze in Reihe 2 laut Inserat",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
       "seats": "5",
@@ -297,9 +262,9 @@
       ],
       "basis": "Shuttle · Vorführwagen",
       "proof": "",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "rank": 8,
-      "rankLabel": "#8"
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "rank": 7,
+      "rankLabel": "#7"
     },
     {
       "model": "Citroën Berlingo BlueHDi 130",
@@ -328,20 +293,20 @@
       "basis": "Max M · 5-Sitzer",
       "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 9,
-      "rankLabel": "#9"
+      "rank": 8,
+      "rankLabel": "#8"
     },
     {
       "country": "AT",
       "iso": "3× ISOFIX · alle drei Plätze in Reihe 2 laut Inserat",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
       "seats": "5",
@@ -368,9 +333,9 @@
       ],
       "basis": "Plus · Gebrauchtwagen",
       "proof": "",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "rank": 10,
-      "rankLabel": "#10"
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "rank": 9,
+      "rankLabel": "#9"
     },
     {
       "model": "Toyota Proace City Verso L1 1,2",
@@ -399,13 +364,13 @@
       "basis": "Family · Vorführwagen",
       "proof": "https://localform.toyota.at/pdf/brochures/Toyota_AT_Proace_City_Verso_MB_03_25.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 11,
-      "rankLabel": "#11"
+      "rank": 10,
+      "rankLabel": "#10"
     },
     {
       "model": "Citroën Berlingo BlueHDi 130",
@@ -434,13 +399,13 @@
       "basis": "Max M · Automatik",
       "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 12,
-      "rankLabel": "#12"
+      "rank": 11,
+      "rankLabel": "#11"
     },
     {
       "model": "Fiat Doblò M Diesel 130",
@@ -471,12 +436,12 @@
       "proof": "https://www.media.stellantis.com/at-de/fiat/press/der-neue-fiat-e-doblo-und-doblo-erfindungsreichtum-fuer-die-aufgaben-des-alltags",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen.",
       "lowestMatchingTrim": true,
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "rank": 13,
-      "rankLabel": "#13"
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "rank": 12,
+      "rankLabel": "#12"
     },
     {
       "model": "Citroën Berlingo XL BlueHDi 130",
@@ -506,13 +471,13 @@
       "basis": "Max XL · Neuwagen",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-xl-bluehdi-130-s-s-max-lager-aktion-2137064098/",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten vor Kauf klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 14,
-      "rankLabel": "#14"
+      "rank": 13,
+      "rankLabel": "#13"
     },
     {
       "model": "Toyota Proace City Verso L2 1,2",
@@ -542,24 +507,24 @@
       "basis": "Family · Vorführwagen",
       "proof": "https://localform.toyota.at/pdf/brochures/Toyota_AT_Proace_City_Verso_MB_03_25.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 15,
-      "rankLabel": "#15"
+      "rank": 14,
+      "rankLabel": "#14"
     },
     {
-      "rankLabel": "#16",
-      "rank": 16,
+      "rankLabel": "#15",
+      "rank": 15,
       "model": "Toyota Proace City Verso L2 1.5 D4D 130 Family+",
       "trim": "Family+ · 5-Sitzer · Automatik",
       "basis": "Gebrauchtwagen · Family+ · Händlerangebot",
       "proof": "https://localform.toyota.at/pdf/brochures/Toyota_AT_Proace_City_Verso_MB_03_25.pdf",
       "cost": "Österreichischer Verkaufspreis €34.990 laut heute direkt geprüftem Inserat; keine zusätzlichen verpflichtenden Nebenkosten separat ausgewiesen.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
       "checked": true,
       "location": "Krems an der Donau (Niederösterreich)",
       "country": "AT",
@@ -584,15 +549,15 @@
         "Diesel",
         "Automatik"
       ],
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "lowestMatchingTrim": false
     },
     {
       "country": "AT",
       "iso": "3× ISOFIX · alle drei Plätze in Reihe 2 laut Inserat",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
       "seats": "5",
@@ -619,9 +584,9 @@
       ],
       "basis": "Family · Vorführwagen",
       "proof": "",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "rank": 17,
-      "rankLabel": "#17"
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "rank": 16,
+      "rankLabel": "#16"
     },
     {
       "model": "Toyota Proace City Verso L1 1,5 D4D",
@@ -651,13 +616,13 @@
       "basis": "Family · Automatik · Vorführwagen",
       "proof": "https://localform.toyota.at/pdf/brochures/Toyota_AT_Proace_City_Verso_MB_03_25.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 18,
-      "rankLabel": "#18"
+      "rank": 17,
+      "rankLabel": "#17"
     },
     {
       "model": "Toyota Proace City Verso L2 1,5 D4D",
@@ -687,13 +652,13 @@
       "basis": "Design · Neuwagen",
       "proof": "https://localform.toyota.at/pdf/brochures/Toyota_AT_Proace_City_Verso_MB_03_25.pdf",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "change": "Inserat am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet: Preis, Verfügbarkeit, EZ, Laufleistung, Sitzanzahl und die konkreten ISOFIX-Angaben geprüft; die Zweijahresgrenze wurde für den 07.12.2026 neu berechnet.",
-      "checkedDate": "07.12.2026",
-      "checkedAt": "2026-12-07T01:33:32+01:00",
+      "change": "Am Dienstag, 8. Dezember 2026 direkt erneut bestätigt: konkretes Inserat, Preis, Verfügbarkeit, EZ, Kilometerstand, Sitzanzahl und drei ISOFIX-Plätze. Alters- und Laufleistungsgrenzen am 08.12.2026 neu berechnet.",
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
-      "rank": 19,
-      "rankLabel": "#19"
+      "rank": 18,
+      "rankLabel": "#18"
     }
   ],
   "staleReferences": [
@@ -2172,6 +2137,42 @@
       "rank": 2,
       "rankLabel": "Abgelaufen · entfernt am 2.12.2026",
       "staleReferenceReason": "Direktprüfung am 2.12.2026: Die Inserats-URL leitet nur noch auf eine allgemeine Fahrzeugkategorie weiter; Verfügbarkeit und Angebot sind nicht mehr konkret bestätigt. Aus der aktiven Liste entfernt."
+    },
+    {
+      "model": "Citroën Berlingo 1.5 BlueHDi 130",
+      "trim": "Plus · 5-Sitzer · Gebrauchtwagen",
+      "location": "Regau (Oberösterreich)",
+      "country": "AT",
+      "price": 27990,
+      "atPrice": 27990,
+      "reg": "08/2026",
+      "km": 9000,
+      "fuel": "Diesel",
+      "hp": 131,
+      "gearbox": "Schaltgetriebe",
+      "android": "Nicht im Inserat belegt",
+      "seats": "5",
+      "iso": "3× ISOFIX · zweite Sitzreihe laut Citroën-Produktblatt; Inserat nennt ISOFIX",
+      "note": "Direktangebot: €27.990, EZ 08/2026, 9.000 km und 5 Sitze. Das Inserat nennt ISOFIX; das Citroën-Produktblatt für die passende Berlingo-Konfiguration weist drei ISOFIX-Plätze in Reihe 2 aus. Vor Kauf die Fahrzeugausstattung anhand der FIN abgleichen.",
+      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-1-5-bluehdi-1537262906/",
+      "source": "Willhaben · driveME GmbH Autohaus Salzkammergut",
+      "features": [
+        "3× ISOFIX Reihe 2 laut passendem Herstellerblatt",
+        "5 Sitze",
+        "Diesel",
+        "Schaltgetriebe"
+      ],
+      "basis": "Berlingo Plus · 5-Sitzer",
+      "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
+      "cost": "Inserierter österreichischer Bar-Verkaufspreis; zusätzliche Zulassungs- oder Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
+      "lowestMatchingTrim": false,
+      "checkedDate": "08.12.2026",
+      "checkedAt": "2026-12-08T01:40:30+01:00",
+      "checked": false,
+      "change": "Am 08.12.2026 direkt geprüft: konkretes Inserat nennt nur allgemein ISOFIX; drei ISOFIX-Plätze an diesem Fahrzeug sind nicht direkt belegt.",
+      "rank": 2,
+      "rankLabel": "Ausgeschlossen · ISOFIX am Einzelfahrzeug nicht belegt",
+      "staleReferenceReason": "Aus der aktiven Liste entfernt: Am 08.12.2026 nennt das konkrete Inserat nur allgemein ISOFIX. Der allgemeine Herstellerbeleg weist nicht die Ausstattung dieses Einzelfahrzeugs mit drei ISOFIX-Ankerpunkten nach."
     }
   ]
 }
