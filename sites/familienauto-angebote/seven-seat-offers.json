@@ -1,11 +1,11 @@
 {
-  "checkedDate": "08.12.2026",
-  "checkedAt": "2026-12-08T01:40:30+01:00",
+  "checkedDate": "09.12.2026",
+  "checkedAt": "2026-12-09T01:19:50+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden Siebensitzern. Zwei aktuelle Willhaben-Inserate nennen sieben Sitze, bestätigen am Einzelfahrzeug aber nur ISOFIX allgemein; Toyota Proace City Verso EZ 10/2023 überschreitet die am 08.12.2026 neu berechnete Zweijahresgrenze. Keine ungeprüften Treffer aufgenommen.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am 09.12.2026 neu geprüfte Kandidaten erfüllten die Kombination aus aktivem Inserat, exakt nachweisbarem Erstzulassungsdatum innerhalb von zwei Jahren, höchstens 50.000 km sowie direkt belegten 7 Sitzen und mindestens drei ISOFIX-Plätzen nicht vollständig. Beispiel: Toyota Proace City Verso L2 EZ 10/2023 ist am Prüfdatum älter als zwei Jahre. Keine ungeprüften Treffer übernommen.",
   "offers": [],
   "staleReferences": [
     {
@@ -1057,5 +1057,6 @@
       "checked": false,
       "staleReferenceReason": "Am 08.12.2026 direkt geprüft: Preis, Verfügbarkeit, EZ, km und sieben Sitze im Inserat sichtbar; drei konkrete ISOFIX-Plätze für das einzelne Fahrzeug nicht bestätigt."
     }
-  ]
+  ],
+  "offersCount": 0
 }
