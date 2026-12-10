@@ -1,11 +1,11 @@
 {
-  "checkedDate": "09.12.2026",
-  "checkedAt": "2026-12-09T01:19:50+01:00",
+  "checkedDate": "10.12.2026",
+  "checkedAt": "2026-12-10T01:32:47+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am 09.12.2026 neu geprüfte Kandidaten erfüllten die Kombination aus aktivem Inserat, exakt nachweisbarem Erstzulassungsdatum innerhalb von zwei Jahren, höchstens 50.000 km sowie direkt belegten 7 Sitzen und mindestens drei ISOFIX-Plätzen nicht vollständig. Beispiel: Toyota Proace City Verso L2 EZ 10/2023 ist am Prüfdatum älter als zwei Jahre. Keine ungeprüften Treffer übernommen.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am 10.12.2026 wurde unter anderem ein aktives Citroën Berlingo XL Vorführfahrzeug (EZ 07/2026, 3.639 km, €30.900) mit 7 Sitzen geprüft. Das Inserat nennt drei Einzelsitze in Reihe 2, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; deshalb kein Treffer. Der Toyota Proace City Verso L2 EZ 10/2023 bleibt älter als zwei Jahre. Keine ungeprüften Angebote übernommen; Lücke: 10.",
   "offers": [],
   "staleReferences": [
     {
@@ -1056,6 +1056,24 @@
       "checkedAt": "2026-12-08T01:40:30+01:00",
       "checked": false,
       "staleReferenceReason": "Am 08.12.2026 direkt geprüft: Preis, Verfügbarkeit, EZ, km und sieben Sitze im Inserat sichtbar; drei konkrete ISOFIX-Plätze für das einzelne Fahrzeug nicht bestätigt."
+    },
+    {
+      "model": "Citroën Berlingo XL BlueHDi 130 S&S Plus",
+      "trim": "7-Sitzer · Vorführwagen",
+      "location": "Elixhausen (Salzburg)",
+      "country": "AT",
+      "price": 30900,
+      "atPrice": 30900,
+      "reg": "07/2026",
+      "km": 3639,
+      "seats": "7",
+      "iso": "Inserat nennt 3 Einzelsitze in Reihe 2, aber keine drei ISOFIX-Anker am konkreten Fahrzeug",
+      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-laenge-xl-bluehdi-130-s-s-plus-7-sitzer-2018202286/",
+      "source": "Willhaben · Pongruber Auto-Familie",
+      "checkedDate": "10.12.2026",
+      "checkedAt": "2026-12-10T01:32:47+01:00",
+      "checked": false,
+      "staleReferenceReason": "Direkt erneut geprüft: Inserat aktiv, Preis/EZ/Laufleistung/7 Sitze bestätigt; die verlangten drei ISOFIX-Plätze sind am konkreten Fahrzeug nicht ausdrücklich belegt."
     }
   ],
   "offersCount": 0
