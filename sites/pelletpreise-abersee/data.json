@@ -3,100 +3,107 @@
     "title": "Pelletpreise für Abersee",
     "location": "Abersee",
     "postal_code": "5342",
-    "updated": "2026-11-27",
-    "basis": "Lose Holzpellets, Vergleichsmenge 6.000 kg, eine Lieferstelle, Preise inkl. Umsatzsteuer. Wo die Quelle eine Abfüll-/Einblaspauschale ausweist, ist diese im 6-t-Gesamtpreis enthalten. Die letzte auffindbare datierte AK-Losepreisliste hat Stand 10.11.2026.",
-    "methodology": "Nur konkret veröffentlichte Preise werden beziffert. Exakte PLZ-Angebote, regionale Salzburg-Preislisten und künftige Preisgültigkeit sind getrennt gekennzeichnet. Preise auf Anfrage werden nicht geschätzt und nicht in die Rangfolge gerechnet. Das AK-Portal beschreibt die Erhebung als wöchentlich; am 27.11.2026 war jedoch keine jüngere datierte Losepreisliste als der Stand 10.11.2026 auffindbar. Ein unverändert abrufbares älteres PDF erzeugt keinen neuen Verlaufspunkt.",
+    "updated": "2026-12-11",
+    "basis": "Lose Holzpellets, Vergleichsmenge 6.000 kg an eine Lieferstelle, Preise inkl. Umsatzsteuer. Vollständige 6-t-Gesamtpreise werden nur gezeigt, wenn Grundpreis, Abfüll-/Einblaspauschale und Zustellung durch die Quelle bestätigt sind. Quelle und Prüfdatum sind getrennt.",
+    "methodology": "Nur aktuell belegte, veröffentlichte Preise werden gerankt. Exakte PLZ-5342-Rechnerangebote und regionale AK-Salzburg-Listenpreise sind getrennt gekennzeichnet. Die AK-Erhebung wird wöchentlich aktualisiert; die neueste am 11.12.2026 abrufbare Lose-Liste trägt den Stand 07.12.2026. Preise auf Anfrage bleiben unbeziffert und ungerankt. Zukunftspreise erscheinen separat. Das dynamische Lagerhaus-Portal wurde mit PLZ 5342, 6.000 kg und einer Lieferadresse geprüft. Der ältere Kreuzmayr-Rechnerpreis war nur bis 10.12.2026 terminiert; die aktuelle HeizPellets24-Suche vom 11.12. lieferte kein passendes Angebot. Historische Messpunkte bleiben erhalten; ein neues Datum wird nur nach einer belegten aktuellen Prüfung ergänzt. Maier & Korduletsch ist ausgeschlossen, da die AK-Liste das Liefergebiet ausdrücklich auf Stadt Salzburg und Umgebung beschränkt.",
     "sources": [
       {
         "name": "Holzpellets.net · Abersee PLZ 5342 · Angebot 6.000 kg",
         "url": "https://at.holzpellets.net/pelletspreise/Salzburg/Salzburg-Umgebung/pellets-Abersee",
-        "published_date": "2026-11-24",
-        "checked_date": "2026-11-27",
-        "note": "Quellenseite erneut geprüft; aktueller Preis 449,01 €/t, Gesamt 2.749,03 €; letzter sichtbarer Aktualisierungsstand der Ortsseite 24.11."
+        "published_date": "2026-12-05",
+        "checked_date": "2026-12-11",
+        "note": "Aktuelle Ortsseite zeigt 449,01 €/t und 2.749,03 € gesamt für lose 6.000 kg; Preis-/Chartstand 05.12.2026, am 11.12. erneut geprüft. ENplus A1/DINplus; Lieferung per Silo-LKW, aktuell max. 25 Werktage."
       },
       {
-        "name": "Arbeiterkammer Salzburg · letzte auffindbare Lose-Pelletpreisliste",
-        "url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
-        "published_date": "2026-11-10",
-        "checked_date": "2026-11-27",
-        "note": "Alle Werte inkl. USt.; Abfüllpauschale und 6-t-Endpreis enthalten. Keine jüngere datierte Lose-PDF vom 17. oder 24.11. gefunden."
+        "name": "Arbeiterkammer Salzburg · Lose-Pelletspreise",
+        "url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-12-07-Lose.pdf",
+        "published_date": "2026-12-07",
+        "checked_date": "2026-12-11",
+        "note": "Aktuelle datierte Wochenliste; alle Preise inkl. USt., Tonnenpreis und Abfüllpauschale bzw. vollständiger Preis für 6 t. Maier & Korduletsch mit Liefergebiet Stadt Salzburg + Umgebung ausgeschlossen."
       },
       {
-        "name": "AK Salzburg · Erklärung zur wöchentlichen Erhebung",
-        "url": "https://sbg.arbeiterkammer.at/pellets",
+        "name": "AK Salzburg · wöchentliche Erhebung",
+        "url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/energie/AK-Online-Service__Pellets-Preisvergleich.html",
         "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Die AK-Seite erklärt, lose Pellets würden wöchentlich erhoben."
+        "checked_date": "2026-12-11",
+        "note": "AK sagt, lose Pellets würden wöchentlich erhoben und die Abfüllpauschale werde mit erfasst; Seite verlinkt auf die Lose-Liste mit Stand 07.12.2026."
       },
       {
-        "name": "HeizPellets24 · Abersee-Angebot",
+        "name": "Salzburger Lagerhaus · PLZ-/Mengenrechner",
+        "url": "https://www.salzburger-lagerhaus.at/pelletsbestellung",
+        "published_date": null,
+        "checked_date": "2026-12-11",
+        "note": "Dynamisch für PLZ 5342, 6.000 kg und eine Lieferadresse gerechnet: 458 €/t, 50,50 € Abfüllpauschale, 2.798,50 € Gesamt inkl. Lieferung und Steuern; ca. 14 Tage, nur Salzburg. Sondermauten extra."
+      },
+      {
+        "name": "HeizPellets24 · Abersee-Angebotssuche 6.000 kg",
         "url": "https://www.heizpellets24.at/holzpellets-lose/angebotsliste?zipCode=5342&amount=6000&stations=1&product=20&options=108,131,-18,127,159&ap=0&pcert=4,2,6,1&lbp=0",
-        "published_date": "2026-11-24",
-        "checked_date": "2026-11-24",
-        "note": "Datiertes PLZ-Angebot in data.json; in diesem Lauf konnte die dynamische Angebotsliste nicht aktuell abgerufen werden, daher bleibt das Prüfdatum 24.11."
+        "published_date": null,
+        "checked_date": "2026-12-11",
+        "note": "Aktuelle Suche um 02:00 Uhr zeigte für PLZ 5342, 6.000 kg und eine Lieferstelle kein passendes Angebot. Das ältere Kreuzmayr-Angebot war bis 10.12. terminiert und wird nicht mehr gerankt."
       },
       {
         "name": "HeizPellets24 · Österreichischer Marktüberblick",
         "url": "https://www.heizpellets24.at/pelletpreise",
-        "published_date": "2026-11-26",
-        "checked_date": "2026-11-27",
-        "note": "Österreichweiter 6-t-Marktüberblick, kein Angebot für PLZ 5342 und deshalb nicht im Preisranking."
+        "published_date": "2026-12-09",
+        "checked_date": "2026-12-11",
+        "note": "Nationaler Durchschnitt 451,47 €/t für 6 t am 09.12.2026; kein konkretes Angebot für PLZ 5342, daher nicht gerankt."
       },
       {
         "name": "mafi Pellets · lose Pellets und Lieferbedingungen",
         "url": "https://www.mafi-pellets.at/de",
         "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Onlinepreis gilt erst für Lieferungen ab Jänner 2027; 453 €/t plus 60 € Einblasgebühr."
-      },
-      {
-        "name": "Salzburger Lagerhaus · PLZ-/Mengenrechner für lose Pellets",
-        "url": "https://www.salzburger-lagerhaus.at/pelletsbestellung",
-        "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Zustellung nur im Bundesland Salzburg; Startseite des Rechners zeigt ohne Eingaben noch keinen konkreten Endpreis."
+        "checked_date": "2026-12-11",
+        "note": "Undatierter Onlinepreis 453 €/t plus 60 € Einblasgebühr inkl. MwSt.; ausdrücklich erst für Lieferungen ab Jänner 2027. Liefergebiet Salzburg/OÖ ca. 70 km ab Steindorf; PLZ 5342/Zufahrt bestätigen."
       },
       {
         "name": "Leikermoser / LM Energy · Anbieterinformation",
         "url": "https://www.lm-energy.at/",
         "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Öffentliche Anbieterinformation nennt Salzburg als Versorgungsgebiet; keinen aktuellen 6-t-Preis gefunden."
+        "checked_date": "2026-12-11",
+        "note": "Offizielle Anbieterinformation nennt Holzpellets und Salzburg als Versorgungsgebiet; kein öffentlicher 6-t-Preis und keine konkrete Bestätigung für PLZ 5342."
       },
       {
         "name": "Sigl-Pellets · Qualität, Lieferung und Angebot",
         "url": "https://www.sigl.at/sigl-pellets/",
         "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Zertifizierte Produzenten (ÖNORM, DINplus, ENplus); individuelles Angebot und Liefertermin laut Anbieter auf Anfrage."
+        "checked_date": "2026-12-11",
+        "note": "Aktuelle Anbieterinformation: zertifizierte Ware (ÖNORM, DINplus, ENplus), Silofahrzeuge, individuelles Angebot und Termin; PLZ 5342/Preis direkt bestätigen."
       },
       {
         "name": "Prima Pellets · offizielles Angebotsformular",
         "url": "https://www.topo-tanktechnik.at/prima-pellets/anfrage-pellets/",
         "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Offizielle Anfrage-Seite zeigt undatiert 43,00 € Silowagen-Lieferung (USt.-Status nicht ausgewiesen); AK-Liste Stand 10.11.2026 nennt 48,00 € Abfüllpauschale. Tonnenpreis und 6-t-Gesamtpreis bleiben offen."
+        "checked_date": "2026-12-11",
+        "note": "Formular listet undatiert 43 € Silowagen-Lieferung ohne USt.-Status. AK-Liste vom 07.12. nennt 48 €; Tonnenpreis, aktuelle Gebühr und 6-t-Gesamtpreis bleiben offen."
       },
       {
         "name": "SPG Bio-Pellets · Anfrage",
         "url": "https://www.spg-biopellets.at/de/service/anfrage.html",
         "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Kein veröffentlichter 6-t-Preis; Anfrage möglich."
+        "checked_date": "2026-12-11",
+        "note": "Offizielle Seite bietet eine unverbindliche Anfrage; kein veröffentlichter 6-t-Preis oder bestätigte Lieferung nach Abersee."
       },
       {
-        "name": "Wärme Austria · Pellets und Lieferbedingungen",
+        "name": "Sprung Pellets GmbH · Anbieter und Qualität",
+        "url": "https://www.sprung-pellets.at/",
+        "published_date": null,
+        "checked_date": "2026-12-11",
+        "note": "Offizielle Anbieterwebsite nennt ENplus A1. AK-Liste vom 07.12. führt 51 € Pauschale, Preis auf Anfrage und 7–14 Tage Lieferzeit."
+      },
+      {
+        "name": "Wärme Austria · lose Pellets und Lieferbedingungen",
         "url": "https://www.waermeaustria.com/produkte/",
         "published_date": "2026-10-05",
-        "checked_date": "2026-11-27",
-        "note": "Lose Ware nur per Anfrage; Seite sagt Lieferung nur innerhalb Österreichs, konkrete PLZ 5342 nicht bestätigt."
+        "checked_date": "2026-12-11",
+        "note": "Aktuelle Produktseite: lose Pellets nur auf Anfrage; Lieferung generell innerhalb Österreichs, konkrete Lieferbarkeit/Endkosten für PLZ 5342 offen; ENplus A1-Angabe für österreichische vita-holz-Brennstoffe."
       },
       {
         "name": "Wildenhofer · Heizöl, Diesel und Pellets",
         "url": "https://www.wildenhofer.at/139.html",
         "published_date": null,
-        "checked_date": "2026-11-27",
-        "note": "Salzburger Anbieter; kein aktueller Onlinepreis und kein ausdrücklich bestätigter Lieferradius nach Abersee gefunden."
+        "checked_date": "2026-12-11",
+        "note": "Offizielle Seite bestätigt Verkaufsstelle in Salzburg, aber keinen aktuellen Onlinepreis, Liefertermin oder konkretes Liefergebiet nach PLZ 5342."
       }
     ]
   },
@@ -105,52 +112,54 @@
       "id": "rz-abersee",
       "supplier": "RZ Pellets GmbH",
       "status": "postal",
-      "source_date": "2026-11-24",
+      "source_date": "2026-12-05",
       "quote_per_t": 449.01,
       "total_6t": 2749.03,
       "effective_per_t": 458.17,
-      "fee_note": "Holzpellets.net weist für 6.000 kg insgesamt 2.749,03 € aus. Der angezeigte Tonnenpreis von 449,01 € ergibt rechnerisch 2.694,06 €; die verbleibenden 54,97 € sind im Gesamtpreis enthalten, werden auf der Seite aber nicht einzeln benannt. Keine zusätzliche Gebühr geschätzt.",
-      "delivery_note": "Konkretes Angebot für Abersee (PLZ 5342), 6.000 kg, eine Lieferstelle. Direktzustellung per Silo-LKW und Einblasen laut Plattform. Standardlieferzeit bei Abruf am 27.11.: maximal 25 Werktage, spätestens 05.01.2027; Express kann aufpreispflichtig sein.",
-      "quality": "Ortsseite nennt ENplus A1/DINplus; exakte Zertifizierung/Auswahl ist im individuellen Angebot angegeben.",
+      "fee_note": "Holzpellets.net weist für 6.000 kg insgesamt 2.749,03 € aus. Der angezeigte Tonnenpreis von 449,01 € ergibt 2.694,06 €; die Differenz von 54,97 € ist im Gesamtpreis enthalten, wird aber nicht einzeln benannt. Keine zusätzliche Gebühr geschätzt.",
+      "delivery_note": "Konkretes Angebot für Abersee (PLZ 5342), 6.000 kg, eine Lieferstelle. Zustellung per Silo-LKW mit Einblasen. Bei der Prüfung am 11.12.2026 nennt die Ortsseite maximal 25 Werktage, spätestens 18.01.2027; Express kann aufpreispflichtig sein.",
+      "quality": "Holzpellets.net liefert ENplus A1- oder DINplus-zertifizierte Ware; die genaue Qualität ist nach der Preisberechnung im Angebot sichtbar.",
       "source_url": "https://at.holzpellets.net/pelletspreise/Salzburg/Salzburg-Umgebung/pellets-Abersee",
       "contact_url": "https://www.rz-pellets.at/",
       "contact": "Angebot für Abersee öffnen",
-      "checked_date": "2026-11-27",
-      "source_date_note": "Ortsseite zeigt das aktuelle Angebot; der jüngste angezeigte Orts-/Chartstand ist 24.11.2026."
+      "checked_date": "2026-12-11",
+      "source_date_note": "Die Ortsseite zeigt den jüngsten Preis-/Chartstand am 05.12.2026; Preis und Liefertermin am 11.12.2026 erneut geprüft."
     },
     {
       "id": "lagerhaus-salzburg",
       "supplier": "Salzburger Lagerhaus",
-      "status": "regional",
-      "source_date": "2026-11-10",
-      "price_per_t": 451,
+      "status": "postal",
+      "source_date": null,
+      "price_per_t": 458,
       "fee": 50.5,
-      "total_6t": 2756.5,
-      "effective_per_t": 459.42,
-      "fee_note": "451,00 €/t + 50,50 € Abfüllpauschale; AK-Gesamtpreis für 6 t.",
-      "delivery_note": "AK-Salzburg-Preisstand 10.11.2026. Offizielle Lagerhaus-Bestellseite bestätigt Zustellung nur im Bundesland Salzburg und nennt ca. 14 Tage Lieferzeit; Abersee liegt im Lieferbundesland. Der aktuelle Rechner zeigte ohne ausgefüllte Adresse/Menge keinen 6-t-Preis. Endpreis, PLZ 5342 und allfällige Zusatzmauten vor Bestellung prüfen.",
-      "quality": "Die AK-Losepreisliste nennt keine Pelletzertifizierung. Zertifikat der konkret gelieferten losen Ware beim Lagerhaus bestätigen.",
-      "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
+      "total_6t": 2798.5,
+      "effective_per_t": 466.42,
+      "fee_note": "Offizieller Online-Rechner für PLZ 5342, 6.000 kg und eine Lieferadresse: 458,00 €/t = 2.748,00 € plus 50,50 € Abfüllpauschale = 2.798,50 € inkl. Lieferung und Steuern. Sondermauten werden separat verrechnet. Die aktuelle AK-Liste vom 07.12. bestätigt Grundpreis und Pauschale.",
+      "delivery_note": "PLZ 5342 wurde im Salzburger-Lagerhaus-Rechner angenommen; Zustellung nur innerhalb Salzburgs, Lieferzeit ca. 14 Tage. Rechnergebnis für genau 6.000 kg und eine Lieferadresse.",
+      "quality": "Lagerhaus bezeichnet die Ware als Premium lose Pellets und als zertifizierte Qualität aus Österreich; ein konkretes ENplus-/DINplus-Zertifikat wird im Rechner nicht ausgewiesen und sollte für die Lieferung erfragt werden.",
+      "source_url": "https://www.salzburger-lagerhaus.at/pelletsbestellung",
       "contact_url": "https://www.salzburger-lagerhaus.at/pelletsbestellung",
-      "contact": "Bestellung / PLZ prüfen",
-      "checked_date": "2026-11-27"
+      "contact": "PLZ-Angebot prüfen",
+      "checked_date": "2026-12-11",
+      "source_date_note": "Dynamischer Rechner ohne Veröffentlichungsdatum; am 11.12.2026 für PLZ 5342/6.000 kg/1 Lieferadresse neu berechnet. AK-Liste mit Stand 07.12.2026 bestätigt 458,00 €/t und 50,50 € Pauschale."
     },
     {
       "id": "leikermoser",
       "supplier": "Leikermoser Energiehandel GmbH",
       "status": "regional",
-      "source_date": "2026-11-10",
+      "source_date": "2026-12-07",
       "price_per_t": 458.8,
       "fee": 49.5,
       "total_6t": 2802.3,
       "effective_per_t": 467.05,
-      "fee_note": "458,80 €/t + 49,50 € Abfüllpauschale; AK-Gesamtpreis für 6 t.",
-      "delivery_note": "AK-Salzburg-Preisstand 10.11.2026. LM Energy nennt Salzburg als Teil des eigenen Versorgungsgebiets; eine verbindliche Zustellung nach PLZ 5342, aktuelle 6-t-Gesamtkosten und Liefertermin sind öffentlich nicht ausgewiesen.",
-      "quality": "Die AK-Losepreisliste spezifiziert keine Zertifizierung der konkreten Ware; ENplus A1/DINplus und Qualität im Angebot bestätigen.",
+      "fee_note": "AK-Salzburg-Preisliste mit Stand 07.12.2026: 458,80 €/t + 49,50 € Abfüllpauschale = 2.802,30 € für 6 t, inkl. USt.",
+      "delivery_note": "Regionaler Salzburg-Listenpreis aus der AK-Erhebung. LM Energy nennt Salzburg als Lieferregion und führt Holzpellets; eine verbindliche Zustellung nach PLZ 5342, der vollständige adressbezogene Endpreis und Liefertermin sind öffentlich nicht bestätigt.",
+      "quality": "Die AK-Liste nennt keine Zertifizierung der konkreten Ware. ENplus A1/DINplus und Charge im individuellen Angebot bestätigen.",
       "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
       "contact_url": "https://www.lm-energy.at/",
       "contact": "Händlerseite öffnen",
-      "checked_date": "2026-11-27"
+      "checked_date": "2026-12-11",
+      "source_date_note": "Preisstand der veröffentlichten AK-Liste: 07.12.2026; am 11.12.2026 erneut geprüft."
     },
     {
       "id": "mafi",
@@ -168,103 +177,128 @@
       "source_url": "https://www.mafi-pellets.at/de",
       "contact_url": "https://www.mafi-pellets.at/de",
       "contact": "Preis und Liefergebiet bestätigen",
-      "checked_date": "2026-11-27",
-      "source_date_note": "Auf der offiziellen Seite undatierter Onlinepreis, ausdrücklich gültig für Lieferungen ab Jänner 2027."
+      "checked_date": "2026-12-11",
+      "source_date_note": "Undatierter Onlinepreis, am 11.12.2026 erneut geprüft; ausdrücklich erst gültig für Lieferungen ab Jänner 2027."
     },
     {
       "id": "primapellets",
       "supplier": "Primapellets · TOPO Tanktechnik GmbH",
       "status": "quote",
-      "source_date": "2026-11-10",
+      "source_date": "2026-12-07",
       "fee": 48,
-      "fee_note": "AK Salzburg Stand 10.11.2026 nennt eine Abfüllpauschale von 48,00 €. Das undatierte offizielle Angebotsformular zeigt 43,00 € Silowagen-Lieferung, ohne ausgewiesenen USt.-Status. Wegen abweichender Gebührenangaben und fehlendem Tonnenpreis bleibt der 6-t-Gesamtpreis offen; keine Gebühr übernommen.",
-      "delivery_note": "Offizielle Prima-Pellets-Seite bestätigt Silowagen-Einblasung und Preise auf Anfrage. 6.000 kg für PLZ 5342, Liefertermin und aktuellen Endpreis direkt beim Anbieter erfragen.",
-      "quality": "Offizielle Anbieterinformation: ENplus A1, 6 mm. Qualität für die gelieferte Charge bestätigen.",
-      "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
+      "fee_note": "AK Salzburg Stand 07.12.2026 nennt 48,00 € Abfüllpauschale, Tonnenpreis und 6-t-Gesamtpreis auf Anfrage. Das undatierte offizielle Anfrageformular zeigt zugleich 43,00 € Silowagen-Lieferung ohne ausgewiesenen USt.-Status. Wegen der abweichenden Angaben wird keine Gebühr für einen Gesamtpreis angesetzt.",
+      "delivery_note": "Der regionale Anbieter in Straßwalchen bietet lose ENplus-A1-Pellets und Silowagen-Anlieferung. 6.000 kg, PLZ 5342, aktuellen Preis, Pauschale und Liefertermin direkt anfragen.",
+      "quality": "Offizielle Anbieterinformation: ENplus A1, 6 mm.",
+      "source_url": "https://www.topo-tanktechnik.at/prima-pellets/anfrage-pellets/",
       "contact_url": "https://www.topo-tanktechnik.at/prima-pellets/",
       "contact": "0800 808049",
-      "checked_date": "2026-11-27"
+      "checked_date": "2026-12-11",
+      "source_date_note": "AK-Preisstand 07.12.2026; offizielles Formular undatiert und mit abweichender Lieferpauschale."
     },
     {
       "id": "sigl",
       "supplier": "Sigl-Pellets · Siglmühle GmbH",
       "status": "regional",
-      "source_date": "2026-11-10",
+      "source_date": "2026-12-07",
       "price_per_t": 458,
       "fee": 49,
       "total_6t": 2797,
       "effective_per_t": 466.17,
-      "fee_note": "458,00 €/t + 49,00 € Abfüllpauschale; AK-Gesamtpreis für 6 t.",
-      "delivery_note": "AK-Salzburg-Preisstand 10.11.2026. Sigl ist ein regionaler Anbieter aus Seekirchen und wirbt mit regionaler Lieferung per Silofahrzeug; die offizielle Seite verlangt ein individuelles Angebot und eine Terminvereinbarung. PLZ 5342 sowie aktueller Gesamtpreis bestätigen.",
+      "fee_note": "AK-Salzburg-Preisliste mit Stand 07.12.2026: 458,00 €/t + 49,00 € Abfüllpauschale = 2.797,00 € für 6 t, inkl. USt.",
+      "delivery_note": "Regionaler Salzburg-Listenpreis. Sigl wirbt mit regionaler Lieferung per Silofahrzeug und individuellen Terminen; die konkrete Zustellung von 6 t nach PLZ 5342 sowie der Endpreis sind beim Anbieter zu bestätigen.",
       "quality": "Sigl nennt zertifizierte Produzenten nach ÖNORM, DINplus und ENplus; ohne Ölzusätze.",
       "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
       "contact_url": "https://www.sigl.at/",
       "contact": "06212 30363",
-      "checked_date": "2026-11-27"
+      "checked_date": "2026-12-11",
+      "source_date_note": "Preisstand der veröffentlichten AK-Liste: 07.12.2026; Anbieterangaben am 11.12.2026 erneut geprüft."
     },
     {
       "id": "spg",
       "supplier": "SPG Bio-Pellets GmbH",
       "status": "quote",
-      "source_date": "2026-11-10",
+      "source_date": "2026-12-07",
       "fee": 49,
-      "fee_note": "AK Salzburg Stand 10.11.2026 nennt eine Abfüllpauschale von 49,00 €; der Tonnenpreis und 6-t-Gesamtpreis sind dort auf Anfrage. Keine aktuelle Gebühr angenommen.",
-      "delivery_note": "SPG bietet ein Anfrageformular, aber öffentlich keinen bestätigten Lieferpreis, Liefertermin oder die Zustellung nach Abersee. 6.000 kg/PLZ 5342 direkt anfragen.",
-      "quality": "Bio-Pellets; genaue Zertifizierung und Produktqualität im konkreten Angebot bestätigen.",
+      "fee_note": "AK Salzburg Stand 07.12.2026 nennt eine Abfüllpauschale von 49,00 €; Tonnenpreis und 6-t-Gesamtpreis stehen auf Anfrage. Keine Gesamtsumme oder weitere Gebühr geschätzt.",
+      "delivery_note": "SPG bietet ein aktuelles Anfrageformular für Bio-Pellets. Öffentlich sind weder Gesamtpreis, konkrete Lieferzeit noch die Zustellung von 6 t nach Abersee bestätigt; PLZ 5342 direkt anfragen.",
+      "quality": "Bio-Pellets; genaue Zertifizierung und Qualität der angebotenen losen Ware beim Anbieter bestätigen.",
       "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
       "contact_url": "https://www.spg-biopellets.at/de/service/anfrage.html",
       "contact": "06452 20792",
-      "checked_date": "2026-11-27"
+      "checked_date": "2026-12-11"
     },
     {
       "id": "wav",
       "supplier": "WAV Wärme Austria Vertriebs GmbH",
       "status": "regional",
-      "source_date": "2026-11-10",
-      "price_per_t": 459,
+      "source_date": "2026-12-07",
+      "price_per_t": 457,
       "fee": 49.5,
-      "total_6t": 2803.5,
-      "effective_per_t": 467.25,
-      "fee_note": "459,00 €/t + 49,50 € Abfüllpauschale; AK-Gesamtpreis für 6 t.",
-      "delivery_note": "AK-Salzburg-Preisstand 10.11.2026. Offizielle Wärme-Austria-Seite bietet lose Pellets nur per Anfrage und nennt österreichweite Zustellung allgemein; die Zustellung von 6 t nach PLZ 5342 und der Endpreis sind nicht ausdrücklich bestätigt.",
-      "quality": "Wärme Austria nennt ENplus A1 bei österreichischen vita-holz-Brennstoffen; Zertifikat der konkreten losen Ware im Angebot prüfen.",
+      "total_6t": 2791.5,
+      "effective_per_t": 465.25,
+      "fee_note": "AK-Salzburg-Preisliste mit Stand 07.12.2026: 457,00 €/t + 49,50 € Abfüllpauschale = 2.791,50 € für 6 t, inkl. USt.",
+      "delivery_note": "Regionaler Salzburg-Listenpreis. Die offizielle WAV-Seite bietet lose Pellets per Anfrage und nennt Lieferung innerhalb Österreichs allgemein; PLZ 5342 und adressbezogener Gesamtpreis sind nicht ausdrücklich bestätigt.",
+      "quality": "Wärme Austria nennt ENplus A1 bei österreichischen vita-holz-Brennstoffen; Zertifikat der konkret gelieferten losen Ware im Angebot prüfen.",
       "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
       "contact_url": "https://www.waermeaustria.com/produkte/",
       "contact": "0662 871131",
-      "checked_date": "2026-11-27"
+      "checked_date": "2026-12-11"
     },
     {
       "id": "wildenhofer",
       "supplier": "Wildenhofer KG",
       "status": "regional",
-      "source_date": "2026-11-10",
+      "source_date": "2026-12-07",
       "price_per_t": 454.26,
       "fee": 52.56,
       "total_6t": 2778.12,
       "effective_per_t": 463.02,
-      "fee_note": "454,26 €/t + 52,56 € Abfüllpauschale; AK-Gesamtpreis für 6 t.",
-      "delivery_note": "AK-Salzburg-Preisstand 10.11.2026. Anbieterstandort Salzburg ist bestätigt; die öffentlich zugängliche Anbieterinformation nennt keinen 6-t-Endpreis, keinen verbindlichen Liefertermin und kein ausdrücklich bestätigtes Liefergebiet für PLZ 5342.",
-      "quality": "Die AK-Losepreisliste spezifiziert keine konkrete Zertifizierung; Qualität/Zertifikat für die Lieferung direkt bestätigen.",
+      "fee_note": "AK-Salzburg-Preisliste mit Stand 07.12.2026: 454,26 €/t + 52,56 € Abfüllpauschale = 2.778,12 € für 6 t, inkl. USt.",
+      "delivery_note": "Regionaler Salzburg-Listenpreis; Wildenhofer hat einen Pellets-Verkauf in Salzburg. Die öffentliche Anbieterinformation bestätigt weder eine Lieferung nach PLZ 5342 noch aktuellen Gesamtpreis oder Liefertermin.",
+      "quality": "Die AK-Liste nennt keine Zertifizierung der konkreten Ware; Qualität/Zertifikat für die Lieferung direkt bestätigen.",
       "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-11-10-Lose.pdf",
       "contact_url": "https://www.wildenhofer.at/139.html",
       "contact": "05 9990 1310",
-      "checked_date": "2026-11-27"
+      "checked_date": "2026-12-11"
     },
     {
       "id": "kreuzmayr-abersee",
       "supplier": "Kreuzmayr GmbH",
-      "status": "postal",
+      "status": "unavailable",
       "source_date": "2026-11-24",
-      "checked_date": "2026-11-24",
-      "quote_per_t": 475,
-      "total_6t": 2904.97,
-      "effective_per_t": 484.16,
-      "fee_note": "Der Angebotsrechner zeigt 475,00 €/t und einen Gesamtpreis von 2.904,97 € für 6 t. Die Differenz von 54,97 € zu 6 × Grundpreis wird im sichtbaren Ergebnis nicht einzeln aufgeschlüsselt.",
-      "delivery_note": "Datiertes HeizPellets24-Angebot für PLZ 5342, 6.000 kg, eine Lieferstelle: Gesamtpreis 2.904,97 € (Quelle/Prüfdatum 24.11.2026). Angezeigter Liefertermin bis 10.12.2026 laut damaligem Rechnerstand; in diesem Lauf nicht erneut abrufbar, daher Liefertermin und heutige Gültigkeit nicht bestätigt.",
+      "checked_date": "2026-12-11",
+      "quote_per_t": null,
+      "total_6t": null,
+      "effective_per_t": null,
+      "fee_note": "Letztes bekanntes Angebot vom 24.11.2026: 475,00 €/t und 2.904,97 € für 6 t. Dieses Angebot wurde nicht als aktuell übernommen.",
+      "delivery_note": "Der letzte angezeigte Liefertermin war bis 10.12.2026. Bei der aktuellen HeizPellets24-Abfrage vom 11.12.2026 für PLZ 5342, 6.000 kg und eine Lieferstelle wurde kein passendes Angebot gefunden; Preis und Liefertermin sind daher offen.",
       "quality": "Plattformstandard EN ISO 17225-2 A1; die konkrete Auswahl ENplus/DINplus für dieses damalige Angebot ist nicht mehr separat abrufbar.",
       "source_url": "https://www.heizpellets24.at/holzpellets-lose/angebotsliste?zipCode=5342&amount=6000&stations=1&product=20&options=108,131,-18,127,159&ap=0&pcert=4,2,6,1&lbp=0",
       "contact_url": "https://www.heizpellets24.at/holzpellethaendler/oberoesterreich/4070/374-kreuzmayr-gmbh",
-      "contact": "Kreuzmayr-Angebot öffnen"
+      "contact": "Kreuzmayr-Angebot öffnen",
+      "source_date_note": "Nur historisches Angebot, nicht mehr in der aktuellen Rangfolge. Der Messpunkt vom 24.11.2026 bleibt in der Preishistorie erhalten.",
+      "last_known_offer": {
+        "quote_per_t": 475,
+        "total_6t": 2904.97,
+        "effective_per_t": 484.16,
+        "source_date": "2026-11-24",
+        "delivery_deadline": "2026-12-10"
+      }
+    },
+    {
+      "id": "sprung",
+      "supplier": "Sprung Pellets GmbH",
+      "status": "quote",
+      "source_date": "2026-12-07",
+      "fee": 51,
+      "fee_note": "AK-Salzburg-Liste mit Stand 07.12.2026: 51,00 € Abfüllpauschale; Tonnenpreis und 6-t-Gesamtpreis auf Anfrage. Keine Gebühr in eine erfundene Gesamtsumme umgerechnet.",
+      "delivery_note": "Die AK-Liste nennt 7 bis 14 Tage Lieferzeit. Eine direkte Zustellung von 6 t nach PLZ 5342 und der Gesamtpreis sind nicht öffentlich bestätigt; beim Anbieter anfragen.",
+      "quality": "Die Anbieterwebsite nennt ENplus A1 für lose Pellets.",
+      "source_url": "https://sbg.arbeiterkammer.at/beratung/konsumentenschutz/erhebungen/preise/Pelletspreise-2026-12-07-Lose.pdf",
+      "contact_url": "https://www.sprung-pellets.at/",
+      "contact": "06452 66466",
+      "checked_date": "2026-12-11",
+      "source_date_note": "AK-Preisstand 07.12.2026; Anbieterwebsite am 11.12.2026 geprüft."
     }
   ],
   "history": [
@@ -321,6 +355,42 @@
       "id": "rz-abersee",
       "effective_per_t": 458.17,
       "source": "Holzpellets.net Abersee, 6.000 kg, Quelle erneut geprüft"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "rz-abersee",
+      "effective_per_t": 458.17,
+      "source": "Holzpellets.net Abersee, 6.000 kg, Quelle am 11.12.2026 erneut geprüft"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "lagerhaus-salzburg",
+      "effective_per_t": 466.42,
+      "source": "Salzburger Lagerhaus Rechner für PLZ 5342, 6 t; AK-Liste Stand 07.12.2026"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "leikermoser",
+      "effective_per_t": 467.05,
+      "source": "AK Salzburg Liste Stand 07.12.2026, am 11.12.2026 geprüft"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "sigl",
+      "effective_per_t": 466.17,
+      "source": "AK Salzburg Liste Stand 07.12.2026, am 11.12.2026 geprüft"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "wav",
+      "effective_per_t": 465.25,
+      "source": "AK Salzburg Liste Stand 07.12.2026, am 11.12.2026 geprüft"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "wildenhofer",
+      "effective_per_t": 463.02,
+      "source": "AK Salzburg Liste Stand 07.12.2026, am 11.12.2026 geprüft"
     }
   ]
 }
