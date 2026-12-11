@@ -1,11 +1,11 @@
 {
-  "checkedDate": "10.12.2026",
-  "checkedAt": "2026-12-10T01:32:47+01:00",
+  "checkedDate": "11.12.2026",
+  "checkedAt": "2026-12-11T01:34:04+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am 10.12.2026 wurde unter anderem ein aktives Citroën Berlingo XL Vorführfahrzeug (EZ 07/2026, 3.639 km, €30.900) mit 7 Sitzen geprüft. Das Inserat nennt drei Einzelsitze in Reihe 2, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; deshalb kein Treffer. Der Toyota Proace City Verso L2 EZ 10/2023 bleibt älter als zwei Jahre. Keine ungeprüften Angebote übernommen; Lücke: 10.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am 11.12.2026 wurde das aktive Citroën Berlingo XL BlueHDi 130 S&S Plus (EZ 07/2026, €30.900, 7 Sitze, aktuell 3.781 km) geprüft. Das Inserat nennt drei Einzelsitze in Reihe 2 und ISOFIX allgemein, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; deshalb kein Treffer. Der Toyota Proace City Verso L2 EZ 10/2023 ist älter als zwei Jahre. Lücke: 10 passende Siebensitzer.",
   "offers": [],
   "staleReferences": [
     {
@@ -973,7 +973,7 @@
       "location": "Österreich · Willhaben-Inserat",
       "price": 30900,
       "reg": "07/2026",
-      "km": 3567,
+      "km": 3781,
       "fuel": "Diesel",
       "hp": 131,
       "gearbox": "Schaltgetriebe",
@@ -993,15 +993,15 @@
         "3× ISOFIX Reihe 2 laut Citroën-Produktblatt; Inserat nennt ISOFIX und drei Einzelsitze Reihe 2",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "08.12.2026",
-      "checkedAt": "2026-12-08T01:40:30+01:00",
+      "checkedDate": "11.12.2026",
+      "checkedAt": "2026-12-11T01:34:04+01:00",
       "checked": false,
       "lowestMatchingTrim": false,
-      "change": "Am Montag, 7. Dezember 2026 im aktuellen Prüflauf erneut direkt geöffnet; Preis, Verfügbarkeit, EZ, km und sieben Sitze geprüft. Eine konkrete Bestätigung von drei ISOFIX-Plätzen am einzelnen Fahrzeug fehlte.",
+      "change": "Am 11.12.2026 erneut direkt geprüft: aktives Inserat, €30.900, EZ 07/2026, 3.781 km und sieben Sitze bestätigt; drei ISOFIX-Plätze am konkreten Fahrzeug weiterhin nicht ausdrücklich belegt.",
       "rank": 2,
       "rankLabel": "#2",
-      "lastCheckAttemptAt": "2026-12-07T01:33:32+01:00",
-      "staleReferenceReason": "Am 08.12.2026 direkt geprüft: sieben Sitze und drei Einzelsitze in Reihe zwei genannt, aber drei ISOFIX-Ankerpunkte am konkreten Fahrzeug nicht bestätigt."
+      "lastCheckAttemptAt": "2026-12-11T01:34:04+01:00",
+      "staleReferenceReason": "Keine drei ISOFIX-Ankerpunkte am konkreten Fahrzeug nachgewiesen; daher nicht als passender Treffer gewertet."
     },
     {
       "model": "Opel Combo XL 1.5 Diesel 130",
@@ -1065,15 +1065,17 @@
       "price": 30900,
       "atPrice": 30900,
       "reg": "07/2026",
-      "km": 3639,
+      "km": 3781,
       "seats": "7",
       "iso": "Inserat nennt 3 Einzelsitze in Reihe 2, aber keine drei ISOFIX-Anker am konkreten Fahrzeug",
       "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-laenge-xl-bluehdi-130-s-s-plus-7-sitzer-2018202286/",
       "source": "Willhaben · Pongruber Auto-Familie",
-      "checkedDate": "10.12.2026",
-      "checkedAt": "2026-12-10T01:32:47+01:00",
+      "checkedDate": "11.12.2026",
+      "checkedAt": "2026-12-11T01:34:04+01:00",
       "checked": false,
-      "staleReferenceReason": "Direkt erneut geprüft: Inserat aktiv, Preis/EZ/Laufleistung/7 Sitze bestätigt; die verlangten drei ISOFIX-Plätze sind am konkreten Fahrzeug nicht ausdrücklich belegt."
+      "staleReferenceReason": "Keine drei ISOFIX-Ankerpunkte am konkreten Fahrzeug nachgewiesen; daher nicht als passender Treffer gewertet.",
+      "change": "Am 11.12.2026 erneut direkt geprüft: aktives Inserat, €30.900, EZ 07/2026, 3.781 km und sieben Sitze bestätigt; drei ISOFIX-Plätze am konkreten Fahrzeug weiterhin nicht ausdrücklich belegt.",
+      "lastCheckAttemptAt": "2026-12-11T01:34:04+01:00"
     }
   ],
   "offersCount": 0
