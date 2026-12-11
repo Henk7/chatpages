@@ -37,11 +37,11 @@
 <section aria-labelledby="offersTitle"><div class="section-head"><h2 id="offersTitle">Top 10 Anbieter im Preischeck</h2><p>Nach veröffentlichtem 6‑t‑Preis sortiert. Wo kein Gesamtpreis veröffentlicht ist, steht der Anbieter am Ende ohne Rang.</p></div><div class="ranking" id="offers"></div></section>
 <section aria-labelledby="historyTitle"><div class="section-head"><h2 id="historyTitle">Preisentwicklung</h2><p>Der Wochenverlauf wächst mit jeder belegten Preisprüfung.</p></div><div class="panel"><div class="history-box" id="historyMessage">Preishistorie wird geladen …</div><div id="history"></div></div></section>
 <section aria-labelledby="methodTitle"><div class="section-head"><h2 id="methodTitle">Vergleichsgrundlage</h2></div><div class="method">
-<article class="panel"><h3>Einheitliche Bezugsgröße</h3><ul><li>Lose Holzpellets, 6.000 kg an eine Lieferstelle in Abersee.</li><li>Alle Zahlen in Euro inklusive Mehrwertsteuer, soweit die jeweilige Quelle das ausweist.</li><li>Bei AK-Salzburg-Zeilen ist die dort angegebene Abfüllpauschale im 6‑t‑Gesamtpreis eingerechnet.</li><li>RZ: ausgewiesene Gesamtsumme des 6‑t‑Angebots; die Kostenaufschlüsselung ist auf der Angebotsseite nicht sichtbar.</li><li>Die AK-Erhebung nennt einen Anbieter mit eingeschränktem Liefergebiet Stadt Salzburg und Umgebung; dieser wurde deshalb nicht in die Abersee-Liste aufgenommen.</li></ul></article>
-<article class="panel"><h3>Wichtige Einschränkungen</h3><ul><li>Ein Preis aus der Salzburg-Erhebung garantiert nicht den gleichen Preis für jede Lieferadresse. Vor Bestellung PLZ, Menge, Zufahrt, Schlauchlänge und Liefertermin klären.</li><li>mafi veröffentlicht 453 €/t plus 60 € Einblasgebühr für Lieferungen ab Jänner 2027. Diese undatierte Onlineangabe ist separat geführt; PLZ 5342 im ca. 70-km-Liefergebiet vor Bestellung bestätigen.</li><li>2 von 10 Anbietern nennen in der AK-Liste keinen Tonnenpreis. Ihre genaue 6‑t‑Summe bleibt daher offen.</li><li>Die Angebote sind nicht identisch in Qualität, Liefertermin oder Zuschlägen. Vor Bestellung das verbindliche Endangebot prüfen.</li></ul></article></div></section>
+<article class="panel"><h3>Einheitliche Bezugsgröße</h3><ul><li>Lose Holzpellets, 6.000 kg an eine Lieferstelle in Abersee.</li><li>Alle Zahlen in Euro inklusive Mehrwertsteuer, soweit die jeweilige Quelle das ausweist.</li><li>Bei AK-Salzburg-Zeilen ist die dort angegebene Abfüllpauschale im 6‑t‑Gesamtpreis eingerechnet.</li><li>Das konkrete Lagerhaus-Angebot wurde am 11.12.2026 für PLZ 5342, 6 t und eine Adresse berechnet; das AK-PDF vom 07.12. bestätigt Grundpreis und Abfüllpauschale.</li><li>RZ: ausgewiesene Gesamtsumme des 6‑t‑Angebots; die Kostenaufschlüsselung ist auf der Angebotsseite nicht sichtbar.</li><li>Maier &amp; Korduletsch ist ausgeschlossen, weil die aktuelle AK-Liste das Liefergebiet ausdrücklich auf Stadt Salzburg und Umgebung beschränkt.</li></ul></article>
+<article class="panel"><h3>Wichtige Einschränkungen</h3><ul><li>Ein Preis aus der Salzburg-Erhebung garantiert nicht den gleichen Preis für jede Lieferadresse. Vor Bestellung PLZ, Menge, Zufahrt, Schlauchlänge und Liefertermin klären.</li><li>mafi veröffentlicht 453 €/t plus 60 € Einblasgebühr für Lieferungen ab Jänner 2027. Diese undatierte Onlineangabe ist separat geführt; PLZ 5342 im ca. 70-km-Liefergebiet vor Bestellung bestätigen.</li><li>Drei der zehn aktuell gelisteten Anbieter nennen keinen Tonnenpreis; sie bleiben unbeziffert und ohne Rang. Das ältere Kreuzmayr-Angebot war bis 10.12.2026 terminiert; die aktuelle HeizPellets24-Abfrage vom 11.12.2026 fand kein passendes Angebot, deshalb erscheint es nicht in der aktuellen Rangfolge.</li><li>mafi veröffentlicht 453 €/t plus 60 € Einblasgebühr für Lieferungen ab Jänner 2027. Diese undatierte Onlineangabe ist separat geführt; PLZ 5342 im ca. 70-km-Liefergebiet vor Bestellung bestätigen.</li><li>Bei regionalen AK-Listenpreisen außer dem direkt berechneten Lagerhaus-Angebot sind Zustellung, Endkosten oder Termin für PLZ 5342 nicht vollständig bestätigt.</li><li>Die Angebote sind nicht identisch in Qualität, Liefertermin oder Zuschlägen. Vor Bestellung das verbindliche Endangebot prüfen.</li></ul></article></div></section>
 <section aria-labelledby="sourcesTitle"><div class="section-head"><h2 id="sourcesTitle">Quellen</h2></div><div class="panel"><div class="sources" id="sources"></div></div></section>
 </main>
-<footer class="foot"><div class="wrap">Stand der Recherche: <span id="footerDate">27.11.2026</span> · wöchentliche Aktualisierung · <a href="../">Alle Vergleiche</a><br>Preise sind Momentaufnahmen der verlinkten Quellen und vor Bestellung beim Anbieter zu bestätigen.</div></footer>
+<footer class="foot"><div class="wrap">Stand der Recherche: <span id="footerDate">11.12.2026</span> · wöchentliche Aktualisierung · <a href="../">Alle Vergleiche</a><br>Preise sind Momentaufnahmen der verlinkten Quellen und vor Bestellung beim Anbieter zu bestätigen.</div></footer>
 <script>
 "use strict";
 const fmt=new Intl.NumberFormat("de-AT",{style:"currency",currency:"EUR"});
@@ -56,7 +56,7 @@ function renderChart(list){
  const rows=known.map(o=>{
    const pos=Math.max(0,Math.min(100,(o.effective_per_t-450)/40*100));
    const kind=o.status==="postal"?"exact":o.status==="future"?"future":"regional";
-   const detail=o.status==="future"?"ab Jänner 2027":o.status==="postal"?"PLZ 5342 · "+dateFmt(o.source_date):"AK · "+dateFmt(o.source_date);
+   const detail=o.status==="future"?"ab Jänner 2027":o.status==="postal"?"PLZ 5342 · "+dateFmt(o.source_date||o.checked_date):"AK · "+dateFmt(o.source_date);
    return '<div class="plot-row"><div class="plot-name">'+esc(o.supplier)+'<small>'+detail+'</small></div><div class="track"><i class="marker '+kind+'" style="left:'+pos.toFixed(2)+'%" title="'+esc(fmt.format(o.effective_per_t))+'/t"></i></div><div class="plot-price">'+esc(fmt.format(o.effective_per_t))+'</div></div>';
  }).join("");
  document.getElementById("chart").innerHTML=axis+rows;
@@ -108,15 +108,16 @@ function render(data){
  const date=dateFmt(data.meta.updated);
  document.getElementById("updated").textContent=date;
  document.getElementById("footerDate").textContent=date;
- const ranked=data.offers.filter(o=>Number.isFinite(o.total_6t)&&o.status!=="future");
- const quoteCount=data.offers.filter(o=>o.status==="quote").length;
- const futureCount=data.offers.filter(o=>o.status==="future").length;
- document.getElementById("summaryCount").textContent=ranked.length+" veröffentlichte Preise · "+futureCount+" künftiger Preis · "+quoteCount+" auf Anfrage";
- const winner=data.offers.find(o=>o.status==="postal");
+ const currentOffers=data.offers.filter(o=>o.status!=="unavailable");
+ const ranked=currentOffers.filter(o=>Number.isFinite(o.total_6t)&&o.status!=="future");
+ const quoteCount=currentOffers.filter(o=>o.status==="quote").length;
+ const futureCount=currentOffers.filter(o=>o.status==="future").length;
+ document.getElementById("summaryCount").textContent=ranked.length+" aktuelle Preisränge · "+futureCount+" künftig gültig · "+quoteCount+" auf Anfrage";
+ const winner=currentOffers.filter(o=>o.status==="postal"&&Number.isFinite(o.total_6t)).sort((a,b)=>a.total_6t-b.total_6t)[0];
  if(winner){document.getElementById("winnerSupplier").textContent=winner.supplier;document.getElementById("winnerTotal").textContent=fmt.format(winner.total_6t);document.getElementById("winnerPer").textContent=fmt.format(winner.effective_per_t)+"/t effektiv bei 6 t";document.getElementById("winnerNote").textContent=winner.delivery_note;document.getElementById("winnerLink").href=winner.source_url}
- renderChart(data.offers);
+ renderChart(currentOffers);
  document.getElementById("sources").innerHTML=data.meta.sources.map(s=>{const pub=s.published_date?"Veröffentlichungs-/Quellenstand: "+dateFmt(s.published_date):"Veröffentlichungsdatum nicht angegeben";const check=s.checked_date?" · geprüft: "+dateFmt(s.checked_date):"";const note=s.note?"<small>"+esc(s.note)+"</small>":"";return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.name)+' ↗<small>'+esc(pub+check)+'</small>'+note+'</a>'}).join("");
- const all=orderOffers(data.offers);
+ const all=orderOffers(currentOffers);
  let rank=0;
  document.getElementById("offers").innerHTML=all.map(o=>{const canRank=Number.isFinite(o.total_6t)&&o.status!=="future";if(canRank)rank++;return renderOffer(o,canRank?rank:null)}).join("");
  const groups=new Map();
