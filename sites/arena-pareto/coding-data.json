@@ -5,21 +5,19 @@
   "capturedAt": "November 24, 2026",
   "sessions": 1064228,
   "rankedModels": 69,
-  "withoutCost": 13,
+  "withoutCost": 12,
   "metric": "Coding Index; median cost per task (P50, last 14 days)",
   "currency": "USD",
   "sourceFrontier": [
     "Claude Fable 5.2 (Max)",
-    "Claude Opus 5.5 (Max)",
+    "GPT-6.3 Astra (Max)",
     "Gemini 4 Neon (xHigh)",
+    "Gemini 4 Carbon (High)",
     "GPT-6.1 Terra (Max)",
-    "Claude Sonnet 5.5 (High)",
+    "MiniMax-M4",
     "GPT-6.1 Sol (Medium)",
-    "Hy4",
     "GPT-6.1 Terra (Medium)",
-    "DeepSeek-V4.1-Flash-20261017 (Max)",
-    "GPT-6 Luna (Max)",
-    "MiMo-V2.6-Flash",
+    "Muse Ember 1.1 (Max)",
     "Muse Ember (Max)",
     "GPT-6 Luna (Low)"
   ],
@@ -27,31 +25,30 @@
     {
       "rank": 1,
       "model": "Claude Fable 5.2 (Max)",
-      "score": 1487,
-      "cost": 28.55,
-      "costCapturedAt": "2026-11-30"
+      "score": 1461,
+      "cost": 22.62,
+      "costCapturedAt": "2026-12-12"
     },
     {
+      "model": "GPT-6.3 Astra (Max)",
       "rank": 2,
+      "score": 1439,
+      "cost": 8.22,
+      "costCapturedAt": "2026-12-12"
+    },
+    {
+      "rank": 3,
       "model": "Claude Opus 5.5 (Max)",
       "score": 1380,
       "cost": 7.99,
       "costCapturedAt": "2026-11-30"
     },
     {
-      "rank": 3,
-      "model": "Claude Sonnet 5.5 (Max)",
-      "score": 1329,
-      "cost": null,
-      "costCapturedAt": ""
-    },
-    {
       "rank": 4,
       "model": "Gemini 4 Neon (xHigh)",
-      "score": 1327,
-      "cost": 4.38,
-      "preliminary": true,
-      "costCapturedAt": "2026-11-30"
+      "score": 1318,
+      "cost": 4.6,
+      "costCapturedAt": "2026-12-12"
     },
     {
       "rank": 5,
@@ -62,38 +59,38 @@
     },
     {
       "rank": 6,
-      "model": "GPT-6.2 Astra (Max)",
-      "score": 1313,
-      "cost": 5.53,
-      "costCapturedAt": "2026-11-24"
-    },
-    {
-      "rank": 7,
-      "model": "Gemini 4 Carbon (High)",
-      "score": 1291,
+      "model": "Claude Sonnet 5.5 (Max)",
+      "score": 1329,
       "cost": null,
       "costCapturedAt": ""
     },
     {
+      "rank": 7,
+      "model": "Gemini 4 Carbon (High)",
+      "score": 1294,
+      "cost": 4.55,
+      "costCapturedAt": "2026-12-12"
+    },
+    {
       "rank": 8,
+      "model": "Claude Fable 5.1 (Max)",
+      "score": 1263,
+      "cost": 16.4,
+      "costCapturedAt": "2026-11-24"
+    },
+    {
+      "rank": 9,
       "model": "GPT-6 Astra (Max)",
       "score": 1279,
       "cost": 13.2,
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": 9,
-      "model": "GPT-6.1 Terra (Max)",
-      "score": 1275,
-      "cost": 1.68,
-      "costCapturedAt": "2026-11-30"
-    },
-    {
       "rank": 10,
-      "model": "Claude Fable 5.1 (Max)",
-      "score": 1263,
-      "cost": 16.4,
-      "costCapturedAt": "2026-11-24"
+      "model": "GPT-6.1 Terra (Max)",
+      "score": 1273,
+      "cost": 1.62,
+      "costCapturedAt": "2026-12-12"
     },
     {
       "rank": 11,
@@ -103,14 +100,29 @@
       "costCapturedAt": "2026-11-24"
     },
     {
+      "rank": 11,
+      "model": "Gemini 4 Hydrogen (xHigh)",
+      "score": 1229,
+      "cost": null,
+      "preliminary": true,
+      "costCapturedAt": ""
+    },
+    {
       "rank": 12,
+      "model": "GPT-6.2 Astra (Max)",
+      "score": 1313,
+      "cost": 5.53,
+      "costCapturedAt": "2026-11-24"
+    },
+    {
+      "rank": 13,
       "model": "Claude Sonnet 5.5 (High)",
       "score": 1244,
       "cost": 1.32,
       "costCapturedAt": "2026-11-30"
     },
     {
-      "rank": 13,
+      "rank": 14,
       "model": "GPT-6.1 Sol (Max)",
       "score": 1241,
       "cost": 2.13,
@@ -119,17 +131,16 @@
     {
       "rank": 14,
       "model": "GPT-6.1 Sol (Medium)",
-      "score": 1232,
-      "cost": 0.81,
-      "costCapturedAt": "2026-11-30"
+      "score": 1219,
+      "cost": 0.99,
+      "costCapturedAt": "2026-12-12"
     },
     {
+      "model": "MiniMax-M4",
       "rank": 15,
-      "model": "Gemini 4 Hydrogen (xHigh)",
       "score": 1229,
-      "cost": null,
-      "preliminary": true,
-      "costCapturedAt": ""
+      "cost": 1.27,
+      "costCapturedAt": "2026-12-12"
     },
     {
       "rank": 16,
@@ -178,9 +189,9 @@
     {
       "rank": 22,
       "model": "GPT-6.1 Terra (Medium)",
-      "score": 1190,
-      "cost": 0.22,
-      "costCapturedAt": "2026-11-30"
+      "score": 1189,
+      "cost": 0.27,
+      "costCapturedAt": "2026-12-12"
     },
     {
       "rank": 23,
@@ -188,6 +199,15 @@
       "score": 1175,
       "cost": 10.16,
       "costCapturedAt": "2026-11-24"
+    },
+    {
+      "rank": 23,
+      "model": "Ergo",
+      "score": 1187,
+      "cost": 0.55,
+      "costCapturedAt": "2026-12-04",
+      "scoreCapturedAt": "2026-12-03",
+      "rankingNote": "Ergo from December 3 leaderboard; other records are older"
     },
     {
       "rank": 24,
@@ -312,9 +332,9 @@
     {
       "rank": 41,
       "model": "Muse Ember (Max)",
-      "score": 1093,
+      "score": 1084,
       "cost": 0.02,
-      "costCapturedAt": "2026-11-30"
+      "costCapturedAt": "2026-12-12"
     },
     {
       "rank": 42,
@@ -389,9 +409,9 @@
     {
       "rank": 52,
       "model": "GPT-6 Luna (Low)",
-      "score": 1034,
+      "score": 1036,
       "cost": 0.01,
-      "costCapturedAt": "2026-11-30"
+      "costCapturedAt": "2026-12-12"
     },
     {
       "rank": 53,
@@ -513,15 +533,13 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": 23,
-      "model": "Ergo",
-      "score": 1187,
-      "cost": 0.55,
-      "costCapturedAt": "2026-12-04",
-      "scoreCapturedAt": "2026-12-03",
-      "rankingNote": "Ergo from December 3 leaderboard; other records are older"
+      "model": "Muse Ember 1.1 (Max)",
+      "rank": "—",
+      "score": 1137,
+      "cost": 0.04,
+      "costCapturedAt": "2026-12-12"
     }
   ],
-  "frontierCapturedAt": "November 30, 2026",
+  "frontierCapturedAt": "December 12, 2026",
   "costAvailabilityCheckedAt": "November 30, 2026"
 }
