@@ -1,11 +1,11 @@
 {
-  "checkedDate": "11.12.2026",
-  "checkedAt": "2026-12-11T01:34:04+01:00",
+  "checkedDate": "12.12.2026",
+  "checkedAt": "2026-12-12T01:42:09+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am 11.12.2026 wurde das aktive Citroën Berlingo XL BlueHDi 130 S&S Plus (EZ 07/2026, €30.900, 7 Sitze, aktuell 3.781 km) geprüft. Das Inserat nennt drei Einzelsitze in Reihe 2 und ISOFIX allgemein, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; deshalb kein Treffer. Der Toyota Proace City Verso L2 EZ 10/2023 ist älter als zwei Jahre. Lücke: 10 passende Siebensitzer.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am Samstag, 12. Dezember 2026 wurden die aktuellen Kandidaten anhand der konkreten Inserate geprüft. Der noch aktive Citroën Berlingo XL nennt sieben Sitze und ISOFIX allgemein, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; er bleibt daher ausgeschlossen. Ältere Toyota-Proace-City-Angebote liegen jenseits der neu berechneten Zwei-Jahres-Grenze oder belegen die ISOFIX-Anzahl am konkreten Fahrzeug nicht. Lücke: 10 passende Siebensitzer.",
   "offers": [],
   "staleReferences": [
     {
