@@ -26,16 +26,16 @@
     if (text) el.textContent = text;
     return el;
   };
-  function init(prefix, file) {
+  function init(prefix, file, supplied) {
     const id = (suffix) => prefix + "-" + suffix;
     const $ = (suffix) => document.getElementById(id(suffix));
     const svg = $("plot"), wrap = $("chart-wrap"), tooltip = $("tooltip");
     const scene = {width:6800,height:4800,left:350,right:6450,top:200,bottom:4450,minScore:0,maxScore:100,minCost:0.01,maxCost:10,minLog:0,maxLog:1};
     let snapshot = null, data = [], plotted = [], frontier = [], frontierIds = new Set(), selected = new Set(), placements = new Map(), view = null, dims = {width:1,height:1};
     let pointers = new Map(), dragOrigin = null, pinchDistance = 0, pointerMoved = false, tapItem = null, tableFrontier = false;
-    const costText = (value) => Number.isFinite(value) ? "$" + value.toFixed(snapshot?.costDigits ?? 2) : "N/A";
-    const scoreText = (value) => Number.isFinite(value) ? value.toFixed(snapshot?.scoreDigits ?? 1) + "%" : "N/A";
-    const tickText = (value) => "$" + (value < 0.1 ? value.toFixed(2) : value < 1 ? value.toFixed(1) : Number.isInteger(value) ? String(value) : value.toFixed(1));
+    const costText = (value) => Number.isFinite(value) ? (snapshot.currency ?? "$") + (supplied ? String(value) : value.toFixed(snapshot?.costDigits ?? 2)) : "N/A";
+    const scoreText = (value) => Number.isFinite(value) ? ((supplied ? String(value) : value.toFixed(snapshot?.scoreDigits ?? 1))) + (snapshot.suffix ?? "%") : "N/A";
+    const tickText = (value) => supplied ? snapshot.currency + Number(value.toPrecision(4)) : "$" + (value < 0.1 ? value.toFixed(2) : value < 1 ? value.toFixed(1) : Number.isInteger(value) ? String(value) : value.toFixed(1));
     const xPos = (cost) => scene.left + (Math.log10(Math.max(cost,scene.minCost)) - scene.minLog) / (scene.maxLog - scene.minLog) * (scene.right - scene.left);
     const yPos = (score) => scene.bottom - (score - scene.minScore) / (scene.maxScore - scene.minScore) * (scene.bottom - scene.top);
     const onFrontier = (record) => frontierIds.has(record.id);
@@ -71,7 +71,7 @@
     }
     function drawScene() {
       svg.replaceChildren();
-      svg.append(make("title",{},snapshot.benchmark + ": " + snapshot.scoreAxisLabel + " against " + snapshot.costAxisLabel + " on a logarithmic cost scale"));
+      svg.append(make("title",{},snapshot.benchmark + ": " + snapshot.scoreAxisLabel + " against " + snapshot.costAxisLabel + " on a logarithmic horizontal scale"));
       svg.append(make("rect",{x:0,y:0,width:scene.width,height:scene.height,fill:"#111a21"}));
       for (const tick of snapshot.xTicks) {
         const x=xPos(tick), label=tickText(tick);
@@ -81,9 +81,9 @@
       for (const tick of snapshot.yTicks) {
         const y=yPos(tick);
         svg.append(make("line",{x1:scene.left,y1:y,x2:scene.right,y2:y,stroke:"#36434b","stroke-width":3}));
-        svg.append(make("text",{x:scene.left-28,y:y+13,fill:"#becbcb","font-size":39,"text-anchor":"end"},tick+"%"));
+        svg.append(make("text",{x:scene.left-28,y:y+13,fill:"#becbcb","font-size":39,"text-anchor":"end"},tick+(snapshot.suffix ?? "%")));
       }
-      svg.append(make("text",{x:(scene.left+scene.right)/2,y:scene.height-85,fill:"#d0d8d7","font-size":46,"text-anchor":"middle"},snapshot.costAxisLabel+" (USD · log scale)"));
+      svg.append(make("text",{x:(scene.left+scene.right)/2,y:scene.height-85,fill:"#d0d8d7","font-size":46,"text-anchor":"middle"},snapshot.costAxisLabel+(supplied?" (log scale)":" (USD · log scale)")));
       svg.append(make("text",{x:100,y:(scene.top+scene.bottom)/2,fill:"#d0d8d7","font-size":46,"text-anchor":"middle",transform:"rotate(-90 100 "+((scene.top+scene.bottom)/2)+")"},snapshot.scoreAxisLabel));
       if (frontier.length>1) {
         const points=[...frontier].sort((a,b)=>a.cost-b.cost||a.score-b.score).map(r=>xPos(r.cost)+","+yPos(r.score)).join(" ");
@@ -130,9 +130,9 @@
     function renderRows() {
       const query=$("search").value.trim().toLocaleLowerCase(),sort=$("sort").value;
       let rows=data.filter(record=>(!tableFrontier||onFrontier(record))&&(record.model.toLocaleLowerCase().includes(query)||(record.agent||"").toLocaleLowerCase().includes(query)||(record.release||"").toLocaleLowerCase().includes(query)||brandFor(record.model).name.toLocaleLowerCase().includes(query)));
-      if(sort==="score") rows.sort((a,b)=>b.score-a.score||a.rank-b.rank);
-      else if(sort==="cost") rows.sort((a,b)=>a.cost-b.cost||b.score-a.score||a.rank-b.rank);
-      else rows.sort((a,b)=>a.rank-b.rank||b.score-a.score);
+      if(sort==="score") rows.sort((a,b)=>(snapshot.lower ? a.score-b.score : b.score-a.score)||a.rank-b.rank);
+      else if(sort==="cost") rows.sort((a,b)=>a.cost-b.cost||(snapshot.lower ? a.score-b.score : b.score-a.score)||a.rank-b.rank);
+      else rows.sort((a,b)=>a.rank-b.rank||(snapshot.lower ? a.score-b.score : b.score-a.score));
       const body=$("rows");body.replaceChildren();
       for(const record of rows) {
         const tr=document.createElement("tr"),rank=document.createElement("td"),name=document.createElement("td"),score=document.createElement("td"),cost=document.createElement("td");
@@ -173,17 +173,20 @@
     $("search").addEventListener("input",renderRows);
     $("sort").addEventListener("change",renderRows);
     $("frontier-toggle").addEventListener("click",event=>{tableFrontier=!tableFrontier;event.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-    fetch("./"+file+"?v=20261202a").then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();}).then(result=>{
+    (supplied ? Promise.resolve(supplied) : fetch("./"+file+"?v=20261202a").then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();})).then(result=>{
       snapshot=result;
+      if(supplied) Object.assign(scene,{minScore:snapshot.minScore,maxScore:snapshot.maxScore});
       scene.minCost=snapshot.minCost;scene.maxCost=snapshot.maxCost;scene.minLog=Math.log10(scene.minCost);scene.maxLog=Math.log10(scene.maxCost);
       data=snapshot.records;
       plotted=data.filter(record=>Number.isFinite(record.cost)&&record.cost>0&&Number.isFinite(record.score));
-      frontier=plotted.filter(record=>!plotted.some(other=>other.id!==record.id&&other.cost<=record.cost&&other.score>=record.score&&(other.cost<record.cost||other.score>record.score))).sort((a,b)=>a.cost-b.cost||a.score-b.score);
+      frontier=plotted.filter(record=>!plotted.some(other=>other.id!==record.id&&other.cost<=record.cost&&(snapshot.lower ? other.score<=record.score : other.score>=record.score)&&(other.cost<record.cost||other.score!==record.score))).sort((a,b)=>a.cost-b.cost||a.score-b.score);
       frontierIds=new Set(frontier.map(record=>record.id));
-      placements=positionLabels(plotted);drawScene();renderChips();renderRows();initial();
+      placements=positionLabels(plotted);drawScene();renderChips();renderRows();supplied ? fit() : initial();
       $("snapshot").textContent=snapshot.status;
       new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);
     }).catch(error=>{$("snapshot").textContent="Snapshot could not load. Open the official source to check the leaderboard.";tooltip.textContent=error.message;});
   }
+  window.renderBenchmark = (prefix, snapshot) => init(prefix,null,snapshot);
   init("livebench","livebench-data.json");
 })();
+
