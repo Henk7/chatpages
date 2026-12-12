@@ -223,11 +223,11 @@
     #terminalbench-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
     @media (max-width: 760px) { #terminalbench-plot { height: 500px; } }
     @media (max-width: 430px) { #terminalbench-plot { height: 460px; } }
-#livebench-plot { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
-#livebench-plot text { font-family: inherit; }
-#livebench-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
-@media (max-width: 760px) { #livebench-plot { height: 500px; } }
-@media (max-width: 430px) { #livebench-plot { height: 460px; } }
+:is(#livebench-plot,.aa-plot) { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
+:is(#livebench-plot,.aa-plot) text { font-family: inherit; }
+:is(#livebench-plot,.aa-plot) .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
+@media (max-width: 760px) { :is(#livebench-plot,.aa-plot) { height: 500px; } }
+@media (max-width: 430px) { :is(#livebench-plot,.aa-plot) { height: 460px; } }
     /* Full-screen chart mode keeps zoom, fit, labels, and model details available. */
     .icon-button.fullscreen-toggle { width: auto; min-width: 100px; padding: 0 10px; font-size: .76rem; font-weight: 750; white-space: nowrap; }
     body.chart-fullscreen-open { overflow: hidden; overscroll-behavior: none; }
@@ -258,12 +258,12 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
-      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Terminal-Bench 4.1 and LiveBench 2.0. Each benchmark keeps its own score scale and cost measure.</p>
+      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Terminal-Bench 4.1, LiveBench 2.0 and Artificial Analysis. Each benchmark keeps its own score scale and cost measure.</p>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
-      <p class="availability-note"><strong>Snapshot update · Dec 1:</strong> Added Terminal-Bench 4.1 and LiveBench 2.0 alongside the Arena snapshots. Inkling 2 Mini appears in the overall, coding-only and WebDev snapshots; Coding Index remains separate from WebDev.</p>
-      <p class="availability-note"><strong>Ergo update · Dec 3:</strong> Arena’s homepage listed Amazon Ergo at #41 in WebDev when checked on Dec 3; an Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart below is an older snapshot; Ergo’s rating and task cost could not be verified for plotting. Ergo is plotted on the Agent Arena chart at index 1,108 and $0.28 median per task (rank #32 on Dec 3). The other Agent chart scores and ranks are from the Nov 22 snapshot, so ranks are from different dates; the published frontier is older. Ergo is also plotted in the Coding Index chart at 1,187 and $0.55 per coding task, rank #23 on Dec 3; other coding ranks and the frontier are older snapshots. Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. Ergo is now plotted in the LiveBench 2.0 chart at 63.1 overall and $0.676 per successful task; the official Terminal-Bench snapshot does not yet include it. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
+      <p class="availability-note"><strong>GPT-6.3 Astra (Max) · Dec 12</strong> Ranked second in both Agent Arena (1,385 at $4.00 per task) and Coding (1,439 at $8.22). Both green lines use December 12 data. Other points include older snapshots. WebDev currently lists Astra as AutoEval.</p>
+      <p class="availability-note"><strong>Ergo update · Dec 3:</strong> Arena’s homepage listed Amazon Ergo at #41 in WebDev when checked on Dec 3; an Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart below is an older snapshot; Ergo’s rating and task cost could not be verified for plotting. Ergo is plotted on the Agent Arena chart at index 1,108 and $0.28 median per task (rank #32 on Dec 3). Ergo is also plotted in the Coding Index chart at 1,187 and $0.55 per coding task, rank #23 on Dec 3. Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. Ergo is now plotted in the LiveBench 2.0 chart at 63.1 overall and $0.676 per successful task; the official Terminal-Bench snapshot does not yet include it. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
       <div class="hero-actions">
         <a class="button primary source-link" href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Open Arena source ↗</a>
         <a class="button" href="https://paraplouis.github.io/llm-pareto-frontier/" target="_blank" rel="noopener noreferrer">Text Arena Pareto chart ↗</a>
@@ -338,7 +338,7 @@
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
       <div id="coding-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>This separate chart uses Arena Agent’s code-only Coding Index, not the overall Agent Arena Index or WebDev benchmark. The Nov 22 snapshot has 56 of 69 ranked models with published median task costs. Ergo was added separately from the Dec 3 board, for 57 plotted models. Other ranks and the green 13-model source frontier are older and do not reflect Ergo. Thirteen ranked models have insufficient cost data and remain in the searchable table as N/A. Arena rounds costs to cents, so the published frontier membership is preserved instead of being recalculated from rounded values. Scores use the Coding Index scale and should not be compared numerically with the overall Agent Arena Index or WebDev ratings. <a href="https://arena.ai/leaderboard/agent/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
+        <p>This separate chart uses Arena Agent’s code-only Coding Index, not the overall Agent Arena Index or WebDev benchmark. The green line uses Arena’s December 12 frontier scores and median costs. Top 15 ranks were checked December 12. Other values come from earlier snapshots, including Ergo on December 3. Ranks can repeat. A dash means the rank was unavailable. Scores use the Coding Index scale and should not be compared numerically with the overall Agent Arena Index or WebDev ratings. <a href="https://arena.ai/leaderboard/agent/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
         <details class="coding-list"><summary>Browse coding models</summary>
         <div class="table-controls">
           <div class="control-group">
@@ -797,9 +797,9 @@
         $("#snapshot-strip").innerHTML = `
           <span><i class="snapshot-dot" aria-hidden="true"></i><strong>${data.length} models with cost data</strong></span>
           <span><strong>${sessions}</strong> Arena sessions</span>
-          <span>Leaderboard date <strong>${meta.pageDate}</strong></span>\n          <span>Full table captured <strong>${meta.capturedDate}</strong></span>\n          <span>Cost availability checked <strong>${meta.costAvailabilityCheckedAt}</strong></span>\n          <span>Published frontier checked <strong>${meta.frontierCapturedAt}</strong></span>
+          <span>Base leaderboard <strong>${meta.pageDate}</strong></span>\n          <span>Full table captured <strong>${meta.capturedDate}</strong></span>\n          <span>Cost availability checked <strong>${meta.costAvailabilityCheckedAt}</strong></span>\n          <span>Published frontier checked <strong>${meta.frontierCapturedAt}</strong></span>
         `;
-        $("#snapshot-note").innerHTML = `Arena's Agent leaderboard showed <strong>${meta.boardModels} models</strong> and ${sessions} sessions, dated <strong>${meta.pageDate}</strong>. Rankings were captured ${meta.capturedDate}; cost availability was rechecked ${meta.costAvailabilityCheckedAt}: ${data.length} models have a published cost and appear on the chart; ${missing} lack a published cost and are listed as N/A. The published frontier prices were checked ${meta.frontierCapturedAt}; non-frontier costs retain their full-table capture date, shown per row in the CSV. Ergo’s score, rank and cost were added from December 3; all other scores and ranks are from the older snapshot, so ranks can be duplicated. The green line follows Arena’s older published frontier, which may use unrounded values and does not reflect the added Ergo point. Costs cover the last 14 days. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
+        $("#snapshot-note").innerHTML = `The green line uses Arena’s December 12 frontier scores and median costs. Top 15 ranks were checked December 12. Other values come from earlier snapshots, including Ergo on December 3. Ranks can repeat. A dash means the rank was unavailable. ${data.length} models have costs and ${missing} are listed as N/A. Costs cover the last 14 days. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
       }
     function renderFrontier() {
         const holder = $("#frontier-list");
@@ -1238,14 +1238,14 @@
         const url = URL.createObjectURL(blob);
         const link = document.createElement("a");
         link.href = url;
-        link.download = "arena-agent-pareto-snapshot-2026-11-29.csv";
+        link.download = "arena-agent-pareto-snapshot-2026-12-12.csv";
         document.body.append(link);
         link.click();
         link.remove();
         URL.revokeObjectURL(url);
       });
 
-      fetch("./data.json?v=20261203ergo")
+      fetch("./data.json?v=20261212b")
         .then((response) => { if (!response.ok) throw new Error("Could not load the model snapshot."); return response.json(); })
         .then((snapshot) => {
           allData = snapshot.records;
@@ -1270,11 +1270,11 @@
         });
     })();
   </script>
-  <script src="./agentduel.js?v=20261204a"></script>
-  <script src="./webdev.js?v=20261129a"></script>
-<script src="./coding.js?v=20261204a"></script>
-  <script src="./terminalbench.js?v=20261204a"></script>
-  <script src="./benchmark-pareto.js?v=20261202a"></script>
+  <script src="./agentduel.js?v=20261212b"></script>
+  <script src="./webdev.js?v=20261212b"></script>
+<script src="./coding.js?v=20261212b"></script>
+  <script src="./terminalbench.js?v=20261212b"></script>
+  <script src="./benchmark-pareto.js?v=20261212b"></script>
   <script>
     (() => {
       const charts = [
@@ -1322,6 +1322,13 @@
       for (const chart of charts) {
         chart.button.addEventListener("click", () => isOpen(chart) ? close(chart) : open(chart));
       }
+      window.registerChart = (card,name) => {
+        const button=card.querySelector(".fullscreen-toggle"), chart={card,name,button};
+        charts.push(chart);
+        button.onclick=()=>isOpen(chart)?close(chart):open(chart);
+        sync();
+        return ()=>charts.splice(charts.indexOf(chart),1);
+      };
       document.addEventListener("fullscreenchange", sync);
       document.addEventListener("keydown", (event) => {
         if (event.key !== "Escape") return;
@@ -1334,16 +1341,71 @@
 <section id="artificial-analysis" class="shell" style="margin:3rem auto">
 <h2>Artificial Analysis Pareto charts</h2>
 <p>Public leaderboard snapshot, December 12, 2026. Intelligence Index v5.0.2. Capability charts use overall Intelligence Index task cost as a proxy, not capability-specific cost. Zero-rounded costs are excluded from logarithmic charts. <a href="https://artificialanalysis.ai/leaderboards/models">Model source</a> · <a href="https://artificialanalysis.ai/">Capability source</a>.</p>
-<p>Scroll or pinch to zoom, drag to pan, hover or tap points for names. Green line: nondominated points within this snapshot.</p><div id="aa-charts"></div>
+<p>Scroll or pinch to zoom, drag to pan, hover or tap points for names. The green line shows the best trade-offs in each chart.</p><div id="aa-charts"></div>
 <p>Import official language or coding-agent API JSON files to plot their additional benchmark scores. No API key is stored or transmitted. <a href="https://artificialanalysis.ai/data-api/docs/reference">API documentation</a> · <input id="aa-import" type="file" accept=".json,application/json" multiple></p><p id="aa-status" role="status"></p><div id="aa-extra"></div></section>
-<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+
 <script>
 (()=>{const rows="Claude Fable 5.2 Max|65|26.54|42.1|243.33\nGPT-6.3 Astra Max|64|6.13|12.5|93.76\nGemini 4 Neon Xhigh|62|6.44|20.7|54.54\nGemini 4 Carbon High|60|7.76|25.6|63.95\nClaude Opus 5.5 Max|59|10.04|24.8|350.86\nGPT-6.2 Sol Max|57|1.01|12.2|128.38\nClaude Sonnet 5.5 Max|55|10.02|32.4|264.84\nGemini 4 Hydrogen Xhigh|54|3.16|13.6|40.62\nGPT-6.1 Terra Max|51|0.96|16.1|185.02\nGemini 4 Argon High|51|7.06|32.5|40.08\nMiniMax-M4 Max|47|1.74|32.3|111.31\nKimi K3.1 Pro|47|3.68|40.1|164.33\nMuse Wonder Max|44|6.95|15.6|24.23\nQwen4 Max|43|3.27|19|69.82\nGLM-5.4 Max|42|5.08|14.1|39.65\nMuse Ember 1.1 Max|41|0.0773|6.2|13.2\nStep 5|40|1.48|6.9|27.18\nAmazon Ergo|38|1.67|7.1|14.68\nClaude Haiku 5.5 Max|37|1.87|14.6|167.85\nGrok 4.7 Xhigh|35|12.43|17.4|42.46\nTencent Hy4|35|1.03|13.6|64.95\nLing 3.2 Flash|33|0.76|28.2|34.37\nDeepSeek V4.1 Flash 1017 Max|32|0.60|10.9|31.76\nERNIE 5.5 Flash Preview|31|1.14|13.6|10.33\nInkling 2 Small|31|1.18|20|31.75\nMiMo-V2.6-Pro|30|0.26|45|28.67\nMiniMax-M3.1-Flash|29|0.49|18.5|48.22\nQwen3.8-Flash-Next|28|0.57|28|49.38\nGPT-6 Luna Max|28|0.20|8.4|44.41\nGLM-5.3-Flash Max|28|0.58|37.8|90.15\nMiMo-V2.6-Flash|27|0.13|60.9|36.46\nMistral Large 4 High|26|2.06|17|43.41\nMuse Spark Open Xhigh|25|1.77|5.7|8.30\nQwen4 35B A3B Xhigh|25|0.55|29.4|28.52\nSolar Mini 4.5|24|1.02|11.8|17.22\nTencent Hy4 Flash|24|0.0562|4.9|23.37\nAgnes 2.5 Pro Theta|24|0.45|37.3|10.05\nQuasar 1.2 358B Max|23|0.13|18.5|33.57\nDeepSeek V4 Pro 0813 Max|23|1.77|18|55.04\nInkling 2 Mini|20|0.59|17.5|26.43\nK2 Horizon 375B A23B|18|0|4.5|17.94\nBeam 1.0|18|0.28|1.5|5.48\nSolar Pro 4|14|1.33|34.4|14.93\nApodex 1.1|14|0.76|15.9|15.83\nNemotron 3.5 Super VL|14|0.51|4|9.26\nInkling Xhigh|13|1.35|12.3|19.34\nNemotron 3 Ultra|12|2.50|5.2|3.83\nGemini 3.5 Flash-Lite|12|0.69|1.6|4.69\nMiniCPM5-15B-A2.5B|11|0|13.2|36.21\nMuse Glimmer High|6|0.15|5.3|22.79\nCommand A+|6|0|3.8|13.42\nLFM3-1.7B|6|0.17|7.5|10.52\nNemotron 3.5 Lightning|6|0.24|3.5|10.72\nMistral Medium 3.5|5|1.04|4.7|25.26\nMistral Small 4 Reasoning|4|0.0399|2|14.87\nGemma 4 26B A4B Reasoning|4|0.16|17.3|19.57\ngpt-oss-120b High|4|0.35|6|10.61\nNorth Mini Code|3|0|2|3.05\nLFM3-VL-2B|2|0.12|3|7.39".split('\n').map(l=>{const [name,...v]=l.split('|');return {name,score:+v[0],cost:+v[1],time:+v[2],latency:+v[3]}});const capNames=['Finance & Accounting','Strategy & Ops','Legal','Healthcare & Medical','Engineering','Economics'];const caps="Claude Fable 5.2 Max|65|67|63|65|73|67\nGemini 4 Neon Xhigh|65|64|61|60|67|62\nGemini 4 Carbon High|62|63|60|58|65|60\nClaude Opus 5.5 Max|59|61|58|58|65|60\nGPT-6.2 Sol Max|57|59|55|53|61|57\nGemini 4 Hydrogen Xhigh|58|58|57|56|60|55\nClaude Sonnet 5.5 Max|56|58|52|54|59|54\nKimi K3.1 Pro|53|58|49|52|51|50\nQwen4 Max|54|57|50|49|50|51\nMiniMax-M4 Max|53|55|46|47|51|50\nMuse Wonder Max|51|54|47|49|50|50\nGPT-6.1 Terra Max|49|50|46|45|55|48\nGrok 4.7 Xhigh|52|55|47|47|42|46\nGLM-5.4 Max|51|52|43|44|50|47".split('\n').map(l=>{const [name,...v]=l.split('|');return {name,values:v.map(Number),cost:rows.find(r=>r.name===name)?.cost}});const root=document.getElementById('aa-charts');
-function chart(root,title,xlabel,ylabel,points,{lower=false}={}){const p=points.filter(r=>Number.isFinite(r.x)&&Number.isFinite(r.y)&&r.x>0);if(!p.length)return;const card=document.createElement('article');card.className='chart-card';card.style.margin='1.5rem 0';const h=document.createElement('h3');h.textContent=title;card.append(h);const el=document.createElement('div');el.style.height='480px';card.append(el);root.append(card);const front=[];let best=lower?Infinity:-Infinity;for(const r of [...p].sort((a,b)=>a.x-b.x||(lower?a.y-b.y:b.y-a.y))){if(lower?r.y<best:r.y>best){front.push(r);best=r.y;}}Plotly.newPlot(el,[{type:'scatter',mode:'lines',name:'Pareto frontier',x:front.map(r=>r.x),y:front.map(r=>r.y),line:{color:'#a9e45b',width:3},hoverinfo:'skip'},{type:'scatter',mode:'markers+text',name:'Models',x:p.map(r=>r.x),y:p.map(r=>r.y),text:p.map(r=>r.name),textposition:'top center',textfont:{size:10},marker:{size:8,color:'#75b9e8'},hovertemplate:'%{text}<br>%{x}<br>%{y}<extra></extra>'}],{paper_bgcolor:'#111a21',plot_bgcolor:'#131e25',font:{color:'#e4eeec'},margin:{l:65,r:35,t:25,b:65},xaxis:{title:xlabel,type:'log',gridcolor:'#35424a'},yaxis:{title:ylabel,gridcolor:'#35424a'},dragmode:'pan',showlegend:true,legend:{orientation:'h'}},{responsive:true,scrollZoom:true,displaylogo:false});}
-if(!window.Plotly){root.textContent='Chart library failed to load.';return;}
+let serial=0;
+function chart(root,title,xlabel,ylabel,points,{lower=false}={}){
+  const p=points.filter(r=>r.name && Number.isFinite(r.x)&&Number.isFinite(r.y)&&r.x>0);
+  if(!p.length)return;
+  const prefix="aa-"+(++serial);
+  const card=document.getElementById("livebench").cloneNode(true);
+  for(const node of [card,...card.querySelectorAll("*")]){
+    for(const attr of [...node.attributes]){
+      if(["id","aria-labelledby"].includes(attr.name))attr.value=attr.value.replace("livebench",prefix);
+      if(["title","aria-label"].includes(attr.name))attr.value=attr.value.replace("LiveBench","Artificial Analysis");
+    }
+  }
+  const get=sel=>card.querySelector(sel);
+  get("h2").textContent=title;
+  get(".card-head p").textContent=ylabel+" vs. "+xlabel+" · "+(lower?"Lower is better":"Higher is better");
+  get(".coding-source").remove();
+  get(".coding-details p").remove();
+  get("summary").textContent="Browse all "+p.length+" models";
+  const plot=get(".chart-wrap svg");
+  plot.classList.add("aa-plot");
+  plot.setAttribute("aria-label",title);
+  for(const sel of ["svg.aa-plot",".developer-chips","tbody",".tooltip",".empty-state", ".row-count"]){
+    const node=get(sel);
+    if(sel!==".empty-state")node.replaceChildren();
+    node.removeAttribute("style");
+  }
+  get("input").value="";
+  get("select").selectedIndex=0;
+  get(".filter-button").setAttribute("aria-pressed","false");
+  get(".filter-button").textContent="Pareto frontier";
+  get("option[value=rank]").textContent="Chart rank";
+  get("option[value=score]").textContent=lower?"Lowest time":"Highest score";
+  get("option[value=cost]").textContent="Lowest "+xlabel;
+  get("th:nth-child(3)").textContent=ylabel;
+  get("th:nth-child(4)").textContent=xlabel;
+  get(".legend-line").parentNode.lastChild.textContent="Pareto frontier";
+  root.append(card);
+  card.unregister=window.registerChart(card,title);
+  const xs=p.map(r=>r.x),ys=p.map(r=>r.y);
+  const lo=Math.log10(Math.min(...xs)), hi=Math.log10(Math.max(...xs));
+  const pad=Math.max(.12,(hi-lo)*.05);
+  const low=Math.min(...ys), high=Math.max(...ys);
+  const step=10**Math.floor(Math.log10((high-low||1)/5));
+  const dy=Math.ceil((high-low||1)/step/6)*step;
+  const minScore=Math.floor(low/dy)*dy-dy,maxScore=Math.ceil(high/dy)*dy+dy;
+  const yTicks=[];
+  for(let i=0;i<=Math.round((maxScore-minScore)/dy);i++)yTicks.push(+((minScore+i*dy).toPrecision(8)));
+  const xTicks=Array.from({length:7},(_,i)=>10**(lo-pad+(hi-lo+2*pad)*i/6));
+  const records=p.sort((a,b)=>(lower?a.y-b.y:b.y-a.y)||a.x-b.x).map((r,i)=>({
+    id:prefix+"-"+i,rank:i+1,model:String(r.name),cost:r.x,score:r.y
+  }));
+  window.renderBenchmark(prefix,{benchmark:title,lower,records,xTicks,yTicks,minScore,maxScore,
+    minCost:xTicks[0],maxCost:xTicks.at(-1),scoreAxisLabel:ylabel,costAxisLabel:xlabel,
+    costLabel:xlabel,currency:xlabel.includes("USD")?"$":"",costUnit:xlabel,suffix:lower?" min":"",
+    scoreDigits:lower?2:4,costDigits:2,status:p.length+" models · Artificial Analysis"});
+}
 for(const [key,label] of [['cost','Cost per task (USD)'],['time','Time per task (minutes)'],['latency','First answer token (seconds)']])chart(root,'Intelligence Index vs. '+label,label,'Intelligence Index',rows.map(r=>({name:r.name,x:r[key],y:r.score})));chart(root,'Cost vs. time per task','Cost per task (USD)','Time per task (minutes)',rows.map(r=>({name:r.name,x:r.cost,y:r.time})),{lower:true});capNames.forEach((n,i)=>chart(root,n+' vs. overall task cost','Intelligence Index task cost (USD)',n,caps.map(r=>({name:r.name,x:r.cost,y:r.values[i]}))));
-document.getElementById('aa-import').addEventListener('change',async e=>{const out=document.getElementById('aa-extra'),status=document.getElementById('aa-status');out.replaceChildren();try{const files=await Promise.all([...e.target.files].map(async f=>JSON.parse(await f.text())));const groups=new Map();for(const f of files){for(const r of f.data||[]){const agent=Object.hasOwn(r,'coding_agent_index')||Array.isArray(r.evaluations);const name=agent?[r.agent?.name,r.model_label||r.model?.name].filter(Boolean).join(' / '):r.name;const cost=agent?r.cost_per_task:r.artificial_analysis_intelligence_index_cost?.cost_per_task?.total_cost;const scores=agent?{coding_agent_index:r.coding_agent_index,...Object.fromEntries((r.evaluations||[]).filter(v=>v.name||v.slug||v.benchmark).map(v=>[v.name||v.slug||v.benchmark,v.score]))}:r.evaluations||{};for(const [k,v] of Object.entries(scores)){if(typeof v!=='number'||typeof cost!=='number')continue;const key=(agent?'Agent: ':'Language: ')+k;if(!groups.has(key))groups.set(key,[]);groups.get(key).push({name,x:cost,y:v});}}}for(const [k,p] of groups)chart(out,k,'Overall index task cost (USD)',k,p);status.textContent=out.children.length+' imported charts. Individual benchmark charts use overall task cost.';}catch(err){status.textContent='Import failed: '+err.message;}});
+document.getElementById('aa-import').addEventListener('change',async e=>{const out=document.getElementById('aa-extra'),status=document.getElementById('aa-status');for(const c of out.children)c.unregister();out.replaceChildren();try{const files=await Promise.all([...e.target.files].map(async f=>JSON.parse(await f.text())));const groups=new Map();for(const f of files){for(const r of f.data||[]){const agent=Object.hasOwn(r,'coding_agent_index')||Array.isArray(r.evaluations);const name=agent?[r.agent?.name,r.model_label||r.model?.name].filter(Boolean).join(' / '):r.name;const cost=agent?r.cost_per_task:r.artificial_analysis_intelligence_index_cost?.cost_per_task?.total_cost;const scores=agent?{coding_agent_index:r.coding_agent_index,...Object.fromEntries((r.evaluations||[]).filter(v=>v.name||v.slug||v.benchmark).map(v=>[v.name||v.slug||v.benchmark,v.score]))}:r.evaluations||{};for(const [k,v] of Object.entries(scores)){if(typeof v!=='number'||typeof cost!=='number')continue;const key=(agent?'Agent: ':'Language: ')+k;if(!groups.has(key))groups.set(key,[]);groups.get(key).push({name,x:cost,y:v});}}}for(const [k,p] of groups)chart(out,k,'Overall index task cost (USD)',k,p);status.textContent=out.children.length+' imported charts. Individual benchmark charts use overall task cost.';}catch(err){status.textContent='Import failed: '+err.message;}});
 })();
 </script>
 </body>
 </html>
+
