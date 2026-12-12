@@ -40,7 +40,7 @@
   let pointers=new Map(), dragOrigin=null, pinchDistance=0, pointerMoved=false, tapItem=null, tableFrontier=false;
   const xPos = (n) => scene.left+(Math.log10(n)-scene.minLog)/(scene.maxLog-scene.minLog)*(scene.right-scene.left);
   const yPos = (n) => scene.bottom-(n-scene.minScore)/(scene.maxScore-scene.minScore)*(scene.bottom-scene.top);
-  const onFrontier = (r) => frontier.some((x) => x.rank===r.rank);
+  const onFrontier = (r) => frontier.some((x) => x.model===r.model);
   function showItem(r) {tooltip.textContent=`${r.model} · ${getBrand(r.model).name} · Coding Index rank ${r.rank} · ${r.score.toLocaleString("en-US")} rating · ${costText(r.cost)} per task${onFrontier(r)?" · Arena Pareto frontier":""}`;}
   function positionLabels(items) {
     const result=new Map(), occupied=[], height=60, gap=10;
@@ -59,7 +59,7 @@
         if(chosen)break;
       }
       if(!chosen)chosen={x:Math.max(scene.left+5,Math.min(scene.right-width-5,px+25)),y:Math.max(scene.top+5,Math.min(scene.bottom-height-5,py-height/2)),width,height};
-      occupied.push(chosen);result.set(item.rank,chosen);
+      occupied.push(chosen);result.set(item.model,chosen);
     }
     return result;
   }
@@ -80,8 +80,8 @@
     const path=[...frontier].reverse().map(r=>`${xPos(r.cost)},${yPos(r.score)}`).join(" ");
     svg.append(make("polyline",{points:path,fill:"none",stroke:"#a9e45b","stroke-width":8,"stroke-linecap":"round","stroke-linejoin":"round"}));
     for(const r of plotted){
-      const b=getBrand(r.model),box=placements.get(r.rank),px=xPos(r.cost),py=yPos(r.score),active=selected.has(b.name),muted=selected.size>0&&!active;
-      const group=make("g",{class:"model-label coding-model","data-rank":r.rank,"data-developer":b.name,tabindex:0,role:"button",opacity:muted ? .35 : 1,"aria-label":`${r.model}, ${b.name}, rank ${r.rank}, rating ${r.score}, ${costText(r.cost)} per task`});
+      const b=getBrand(r.model),box=placements.get(r.model),px=xPos(r.cost),py=yPos(r.score),active=selected.has(b.name),muted=selected.size>0&&!active;
+      const group=make("g",{class:"model-label coding-model","data-model":r.model,"data-developer":b.name,tabindex:0,role:"button",opacity:muted ? .35 : 1,"aria-label":`${r.model}, ${b.name}, rank ${r.rank}, rating ${r.score}, ${costText(r.cost)} per task`});
       group.append(make("line",{x1:px,y1:py,x2:Math.max(box.x,Math.min(box.x+box.width,px)),y2:box.y+box.height/2,stroke:"#768990","stroke-width":3}));
       group.append(make("circle",{cx:px,cy:py,r:13,fill:b.color,stroke:onFrontier(r)?"#b7e66b":"#edf3f0","stroke-width":5}));
       group.append(make("rect",{class:"label-bg",x:box.x,y:box.y,width:box.width,height:box.height,rx:11,fill:"#24333a",stroke:onFrontier(r)?"#a9e45b":"#4b5d63","stroke-width":onFrontier(r)?3:2}));
@@ -139,7 +139,7 @@
   function initial(){dims=metrics();const mobile=dims.width<600,w=mobile?1900:3400,h=w*dims.height/dims.width;view=clamp({x:xPos(mobile?3:1.3)-w/2,y:yPos(1680)-h/2,w,h});display();}
   function zoom(factor,px=dims.width/2,py=dims.height/2){if(!view)return;const ax=view.x+px/dims.width*view.w,ay=view.y+py/dims.height*view.h;view=clamp({x:ax+(view.x-ax)*factor,y:ay+(view.y-ay)*factor,w:view.w*factor,h:view.h*factor});display();}
   function pan(dx,dy,start){view=clamp({...start,x:start.x-dx/dims.width*start.w,y:start.y-dy/dims.height*start.h});display();}
-  function itemAt(e){const n=e.target.closest?.("[data-rank]");return n?data.find(r=>r.rank===Number(n.getAttribute("data-rank"))):null;}
+  function itemAt(e){const n=e.target.closest?.("[data-model]");return n?data.find(r=>r.model===n.getAttribute("data-model")):null;}
   svg.addEventListener("pointerdown",e=>{if(!view)return;e.preventDefault();tapItem=itemAt(e);svg.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});pointerMoved=false;if(pointers.size===1)dragOrigin={x:e.clientX,y:e.clientY,view:{...view}};if(pointers.size===2){const p=[...pointers.values()];pinchDistance=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);dragOrigin=null;}});
   svg.addEventListener("pointermove",e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pointers.size>=2){const p=[...pointers.values()],d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y),rect=svg.getBoundingClientRect();if(pinchDistance&&d){zoom(pinchDistance/d,(p[0].x+p[1].x)/2-rect.left,(p[0].y+p[1].y)/2-rect.top);pointerMoved=true;}pinchDistance=d;}else if(dragOrigin){const dx=e.clientX-dragOrigin.x,dy=e.clientY-dragOrigin.y;if(Math.abs(dx)+Math.abs(dy)>3)pointerMoved=true;if(pointerMoved)pan(dx,dy,dragOrigin.view);}});
   function end(e){const pinching=pointers.size>1;pointers.delete(e.pointerId);if(pointers.size===1){const p=[...pointers.values()][0];dragOrigin={x:p.x,y:p.y,view:{...view}};pinchDistance=0;}else if(!pointers.size){if(!pointerMoved&&!pinching&&tapItem)showItem(tapItem);dragOrigin=null;pinchDistance=0;tapItem=null;}}
@@ -149,12 +149,13 @@
   $("coding-zoom-in").addEventListener("click",()=>zoom(.72));$("coding-zoom-out").addEventListener("click",()=>zoom(1.38));$("coding-zoom-reset").addEventListener("click",()=>{if(view)fit();});
   $("coding-search").addEventListener("input",renderRows);$("coding-sort").addEventListener("change",renderRows);
   $("coding-frontier-toggle").addEventListener("click",e=>{tableFrontier=!tableFrontier;e.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-  fetch("./coding-data.json?v=20261204a").then(r=>{if(!r.ok)throw new Error("Coding Index snapshot could not load.");return r.json();}).then(snapshot=>{
+  fetch("./coding-data.json?v=20261212b").then(r=>{if(!r.ok)throw new Error("Coding Index snapshot could not load.");return r.json();}).then(snapshot=>{
     data=snapshot.records;plotted=data.filter(r=>Number.isFinite(r.cost)&&r.cost>0&&Number.isFinite(r.score));
     frontier=snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
     if(frontier.length!==snapshot.sourceFrontier.length)throw new Error("The source frontier could not be matched to the snapshot.");
     placements=positionLabels(plotted);drawScene();renderChips();renderRows();initial();
-    $("coding-snapshot").textContent=`Board: ${snapshot.boardDate} · rankings captured ${snapshot.capturedAt} · cost availability checked ${snapshot.costAvailabilityCheckedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${snapshot.sessions.toLocaleString("en-US")} sessions · ${plotted.length} models plotted · ${frontier.length} on the source frontier · ${snapshot.withoutCost} without cost · Ergo added from Dec 3 separately`;
+    $("coding-snapshot").textContent=`Base board: ${snapshot.boardDate} · rankings captured ${snapshot.capturedAt} · cost availability checked ${snapshot.costAvailabilityCheckedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${snapshot.sessions.toLocaleString("en-US")} sessions · ${plotted.length} models plotted · ${frontier.length} on the source frontier · ${snapshot.withoutCost} without cost · mixed dates outside the frontier`;
     new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);
   }).catch(e=>{$("coding-snapshot").textContent=e.message;tooltip.textContent="Open the Arena Coding Index source for the current leaderboard.";});
 })();
+
