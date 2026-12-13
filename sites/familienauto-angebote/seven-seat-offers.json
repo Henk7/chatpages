@@ -1,11 +1,11 @@
 {
-  "checkedDate": "12.12.2026",
-  "checkedAt": "2026-12-12T01:42:09+01:00",
+  "checkedDate": "13.12.2026",
+  "checkedAt": "2026-12-13T01:51:05+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am Samstag, 12. Dezember 2026 wurden die aktuellen Kandidaten anhand der konkreten Inserate geprüft. Der noch aktive Citroën Berlingo XL nennt sieben Sitze und ISOFIX allgemein, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; er bleibt daher ausgeschlossen. Ältere Toyota-Proace-City-Angebote liegen jenseits der neu berechneten Zwei-Jahres-Grenze oder belegen die ISOFIX-Anzahl am konkreten Fahrzeug nicht. Lücke: 10 passende Siebensitzer.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am Sonntag, 13. Dezember 2026 um 01:51:05 Uhr wurde das aktive Willhaben-Inserat Citroën Berlingo XL (EZ 07/2026, 3.848 km, €30.900 Barpreis, 7 Sitze) direkt geöffnet. Die Inseratsbeschreibung nennt drei Einzelsitze in Reihe 2 und die Ausstattungsliste „ISOFIX“, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; daher bleibt es ausgeschlossen. Lücke: 10 passende Siebensitzer.",
   "offers": [],
   "staleReferences": [
     {
@@ -973,7 +973,7 @@
       "location": "Österreich · Willhaben-Inserat",
       "price": 30900,
       "reg": "07/2026",
-      "km": 3781,
+      "km": 3848,
       "fuel": "Diesel",
       "hp": 131,
       "gearbox": "Schaltgetriebe",
@@ -993,15 +993,15 @@
         "3× ISOFIX Reihe 2 laut Citroën-Produktblatt; Inserat nennt ISOFIX und drei Einzelsitze Reihe 2",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "11.12.2026",
-      "checkedAt": "2026-12-11T01:34:04+01:00",
+      "checkedDate": "13.12.2026",
+      "checkedAt": "2026-12-13T01:51:05+01:00",
       "checked": false,
       "lowestMatchingTrim": false,
-      "change": "Am 11.12.2026 erneut direkt geprüft: aktives Inserat, €30.900, EZ 07/2026, 3.781 km und sieben Sitze bestätigt; drei ISOFIX-Plätze am konkreten Fahrzeug weiterhin nicht ausdrücklich belegt.",
+      "change": "Am Sonntag, 13. Dezember 2026 um 01:51:05 Uhr direkt geprüft: aktives Inserat, €30.900 Barpreis (Finanzierung €31.957), EZ 07/2026, 3.848 km und sieben Sitze. Beschreibung nennt drei Einzelsitze in Reihe 2; Ausstattung listet ISOFIX allgemein, aber keine drei ISOFIX-Anker am konkreten Fahrzeug. Nicht als Treffer gezählt.",
       "rank": 2,
       "rankLabel": "#2",
-      "lastCheckAttemptAt": "2026-12-11T01:34:04+01:00",
-      "staleReferenceReason": "Keine drei ISOFIX-Ankerpunkte am konkreten Fahrzeug nachgewiesen; daher nicht als passender Treffer gewertet."
+      "lastCheckAttemptAt": "2026-12-13T01:51:05+01:00",
+      "staleReferenceReason": "Keine drei ISOFIX-Ankerpunkte am konkreten Fahrzeug direkt nachgewiesen; daher nicht in der 7-Sitzer-Trefferliste."
     },
     {
       "model": "Opel Combo XL 1.5 Diesel 130",
