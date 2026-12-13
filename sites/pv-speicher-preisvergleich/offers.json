@@ -2828,7 +2828,7 @@
         },
         {
           "label": "PV-Bestellen · Liefer-/Versandbedingungen",
-          "url": "https://pv-bestellen.at/versand/"
+          "url": "https://pv-bestellen.at/versand-und-lieferung/"
         },
         {
           "label": "Deye SUN-SG05LP3 · Netzladung/Technik",
@@ -2852,13 +2852,14 @@
           },
           {
             "label": "PV-Bestellen · Liefer-/Versandbedingungen",
-            "url": "https://pv-bestellen.at/versand/"
+            "url": "https://pv-bestellen.at/versand-und-lieferung/"
           },
           {
             "label": "Deye SUN-SG05LP3 · Netzladung/Technik",
             "url": "https://de.deyeinverter.com/deyeinverter/2025/11/17/%E3%80%90B%E3%80%91Manual_SUN-4-12K-SG05LP3-EU-SM2_20251115_de.pdf"
           }
-        ]
+        ],
+        "checked": "2026-12-13"
       },
       "roof": {
         "moduleCount": 22,
