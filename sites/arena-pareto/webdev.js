@@ -3,7 +3,7 @@
   const $ = (id) => document.getElementById(id);
   const svg = $("webdev-plot"), wrap = document.querySelector(".webdev-chart-wrap"), tooltip = $("webdev-tooltip");
   const ns = "http://www.w3.org/2000/svg";
-  const scene = {width:6800,height:4800,left:350,right:6450,top:200,bottom:4450,minScore:1100,maxScore:1900,minLog:Math.log10(.008),maxLog:Math.log10(15)};
+  const scene = {width:6800,height:4800,left:350,right:6450,top:200,bottom:4450,minScore:1100,maxScore:2000,minLog:Math.log10(.008),maxLog:Math.log10(15)};
   const brands = [
     {pattern:/^Claude\b/i,name:"Anthropic",mark:"A",color:"#d87954"},
     {pattern:/^GPT\b/i,name:"OpenAI",mark:"O",color:"#12806a"},
@@ -40,10 +40,10 @@
   const xPos = (n) => scene.left+(Math.log10(n)-scene.minLog)/(scene.maxLog-scene.minLog)*(scene.right-scene.left);
   const yPos = (n) => scene.bottom-(n-scene.minScore)/(scene.maxScore-scene.minScore)*(scene.bottom-scene.top);
   const onFrontier = (r) => frontier.some((x) => x.rank===r.rank);
-  function showItem(r) {tooltip.textContent=`${r.model} · ${getBrand(r.model).name} · WebDev rank ${r.rank} · ${r.score.toLocaleString("en-US")} rating · ${costText(r.cost)} per task${onFrontier(r)?" · Arena Pareto frontier":""}`;}
+  function showItem(r) {tooltip.textContent=`${r.model} · ${getBrand(r.model).name} · WebDev rank ${r.rank<0?"—":r.rank} · ${r.score.toLocaleString("en-US")} rating · ${costText(r.cost)} per task${onFrontier(r)?" · Arena Pareto frontier":""}`;}
   function positionLabels(items) {
     const result=new Map(), occupied=[], height=60, gap=10;
-    const ordered=[...items].sort((a,b)=>Number(onFrontier(b))-Number(onFrontier(a))||a.rank-b.rank);
+    const ordered=[...items].sort((a,b)=>Number(onFrontier(b))-Number(onFrontier(a))||(a.rank<0?100-a.rank:a.rank)-(b.rank<0?100-b.rank:b.rank));
     for(const item of ordered){
       const px=xPos(item.cost),py=yPos(item.score),width=Math.max(245,80+item.model.length*16.5);
       const xs=[px+25,px-width-25,px+260,px-width-260,px+570,px-width-570];let chosen=null;
@@ -70,7 +70,7 @@
       const x=xPos(tick);svg.append(make("line",{x1:x,y1:scene.top,x2:x,y2:scene.bottom,stroke:"#36434b","stroke-width":3}));
       svg.append(make("text",{x,y:scene.bottom+70,fill:"#becbcb","font-size":39,"text-anchor":"middle"},tick<1?`$${tick.toFixed(2)}`:`$${tick}`));
     }
-    for(let tick=1100;tick<=1900;tick+=100){
+    for(let tick=1100;tick<=2000;tick+=100){
       const y=yPos(tick);svg.append(make("line",{x1:scene.left,y1:y,x2:scene.right,y2:y,stroke:"#36434b","stroke-width":3}));
       svg.append(make("text",{x:scene.left-28,y:y+13,fill:"#becbcb","font-size":39,"text-anchor":"end"},String(tick)));
     }
@@ -80,7 +80,7 @@
     svg.append(make("polyline",{points:path,fill:"none",stroke:"#a9e45b","stroke-width":8,"stroke-linecap":"round","stroke-linejoin":"round"}));
     for(const r of plotted){
       const b=getBrand(r.model),box=placements.get(r.rank),px=xPos(r.cost),py=yPos(r.score),active=selected.has(b.name),muted=selected.size>0&&!active;
-      const group=make("g",{class:"model-label webdev-model","data-rank":r.rank,"data-developer":b.name,tabindex:0,role:"button",opacity:muted ? .35 : 1,"aria-label":`${r.model}, ${b.name}, rank ${r.rank}, rating ${r.score}, ${costText(r.cost)} per task`});
+      const group=make("g",{class:"model-label webdev-model","data-rank":r.rank,"data-developer":b.name,tabindex:0,role:"button",opacity:muted ? .35 : 1,"aria-label":`${r.model}, ${b.name}, rank ${r.rank<0?"—":r.rank}, rating ${r.score}, ${costText(r.cost)} per task`});
       group.append(make("line",{x1:px,y1:py,x2:Math.max(box.x,Math.min(box.x+box.width,px)),y2:box.y+box.height/2,stroke:"#768990","stroke-width":3}));
       group.append(make("circle",{cx:px,cy:py,r:13,fill:b.color,stroke:onFrontier(r)?"#b7e66b":"#edf3f0","stroke-width":5}));
       group.append(make("rect",{class:"label-bg",x:box.x,y:box.y,width:box.width,height:box.height,rx:11,fill:"#24333a",stroke:onFrontier(r)?"#a9e45b":"#4b5d63","stroke-width":onFrontier(r)?3:2}));
@@ -113,19 +113,19 @@
   function renderRows(){
     const query=$("webdev-search").value.trim().toLocaleLowerCase(),sort=$("webdev-sort").value;
     let rows=data.filter(r=>(!tableFrontier||onFrontier(r))&&(r.model.toLocaleLowerCase().includes(query)||getBrand(r.model).name.toLocaleLowerCase().includes(query)));
-    if(sort==="score")rows.sort((a,b)=>b.score-a.score||a.rank-b.rank);
-    else if(sort==="cost")rows.sort((a,b)=>(Number.isFinite(a.cost)?a.cost:Infinity)-(Number.isFinite(b.cost)?b.cost:Infinity)||a.rank-b.rank);
-    else rows.sort((a,b)=>a.rank-b.rank);
+    if(sort==="score")rows.sort((a,b)=>b.score-a.score||(a.rank<0?100-a.rank:a.rank)-(b.rank<0?100-b.rank:b.rank));
+    else if(sort==="cost")rows.sort((a,b)=>(Number.isFinite(a.cost)?a.cost:Infinity)-(Number.isFinite(b.cost)?b.cost:Infinity)||(a.rank<0?100-a.rank:a.rank)-(b.rank<0?100-b.rank:b.rank));
+    else rows.sort((a,b)=>(a.rank<0?100-a.rank:a.rank)-(b.rank<0?100-b.rank:b.rank));
     const body=$("webdev-rows");body.replaceChildren();
     for(const r of rows){
       const tr=document.createElement("tr"),rank=document.createElement("td"),name=document.createElement("td"),score=document.createElement("td"),cost=document.createElement("td");
-      rank.className="rank-cell";rank.textContent=r.rank;name.className="model-cell";name.append(document.createTextNode(r.model+" "));
+      rank.className="rank-cell";rank.textContent=r.rank<0?"—":r.rank;name.className="model-cell";name.append(document.createTextNode(r.model+" "));
       if(onFrontier(r)){const badge=document.createElement("span");badge.className="frontier-pill";badge.textContent="FRONTIER";name.append(badge);}
       const brand=document.createElement("span");brand.className="model-small";brand.textContent=getBrand(r.model).name;name.append(brand);
       score.className="number-cell";score.dataset.label="WebDev rating";score.textContent=r.score.toLocaleString("en-US");
       cost.className="number-cell";cost.dataset.label="Median cost / task";cost.textContent=costText(r.cost);tr.append(rank,name,score,cost);body.append(tr);
     }
-    $("webdev-row-count").textContent=`${rows.length} of ${data.length} ranked models`;$("webdev-empty").style.display=rows.length?"none":"block";
+    $("webdev-row-count").textContent=`${rows.length} of ${data.length} models`;$("webdev-empty").style.display=rows.length?"none":"block";
   }
   function metrics(){const r=svg.getBoundingClientRect();return {width:Math.max(1,r.width),height:Math.max(1,r.height)};}
   function clamp(v){
@@ -135,7 +135,7 @@
   }
   function display(){svg.setAttribute("viewBox",[view.x,view.y,view.w,view.h].join(" "));}
   function fit(){dims=metrics();const w=Math.max(scene.width,scene.height*dims.width/dims.height),h=w*dims.height/dims.width;view=clamp({x:(scene.width-w)/2,y:(scene.height-h)/2,w,h});display();}
-  function initial(){dims=metrics();const mobile=dims.width<600,w=mobile?1900:3400,h=w*dims.height/dims.width;view=clamp({x:xPos(mobile?3:1.3)-w/2,y:yPos(1680)-h/2,w,h});display();}
+  function initial(){dims=metrics();const mobile=dims.width<600,w=mobile?2000:3400,h=w*dims.height/dims.width;view=clamp({x:xPos(mobile?3:1.3)-w/2,y:yPos(1780)-h/2,w,h});display();}
   function zoom(factor,px=dims.width/2,py=dims.height/2){if(!view)return;const ax=view.x+px/dims.width*view.w,ay=view.y+py/dims.height*view.h;view=clamp({x:ax+(view.x-ax)*factor,y:ay+(view.y-ay)*factor,w:view.w*factor,h:view.h*factor});display();}
   function pan(dx,dy,start){view=clamp({...start,x:start.x-dx/dims.width*start.w,y:start.y-dy/dims.height*start.h});display();}
   function itemAt(e){const n=e.target.closest?.("[data-rank]");return n?data.find(r=>r.rank===Number(n.getAttribute("data-rank"))):null;}
@@ -148,12 +148,17 @@
   $("webdev-zoom-in").addEventListener("click",()=>zoom(.72));$("webdev-zoom-out").addEventListener("click",()=>zoom(1.38));$("webdev-zoom-reset").addEventListener("click",()=>{if(view)fit();});
   $("webdev-search").addEventListener("input",renderRows);$("webdev-sort").addEventListener("change",renderRows);
   $("webdev-frontier-toggle").addEventListener("click",e=>{tableFrontier=!tableFrontier;e.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-  fetch("./webdev-data.json?v=20261129").then(r=>{if(!r.ok)throw new Error("WebDev snapshot could not load.");return r.json();}).then(snapshot=>{
-    data=snapshot.records;plotted=data.filter(r=>Number.isFinite(r.cost)&&r.cost>0&&Number.isFinite(r.score));
-    frontier=snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
-    if(frontier.length!==snapshot.sourceFrontier.length)throw new Error("The source frontier could not be matched to the snapshot.");
+  fetch("./webdev-data.json?v=20261214a").then(r=>{if(!r.ok)throw new Error("WebDev snapshot could not load.");return r.json();}).then(snapshot=>{
+    const picker=$("webdev-period");
+    function refresh(){
+    const latest=picker.value==="latest";
+    data=latest?snapshot.latest:snapshot.records;plotted=data.filter(r=>Number.isFinite(r.cost)&&r.cost>0&&Number.isFinite(r.score));
+    frontier=latest?data.slice():snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
+    if(!latest&&frontier.length!==snapshot.sourceFrontier.length)throw new Error("The source frontier could not be matched to the snapshot.");
     placements=positionLabels(plotted);drawScene();renderChips();renderRows();initial();
-    $("webdev-snapshot").textContent=`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
+    $("webdev-snapshot").textContent=latest?"December 13, 2026 · All 13 frontier models · Ranks shown where published in the top 15":`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
+    }
+    picker.addEventListener("change",refresh);refresh();
     new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);
   }).catch(e=>{$("webdev-snapshot").textContent=e.message;tooltip.textContent="Open the Arena WebDev source for the current leaderboard.";});
 })();
