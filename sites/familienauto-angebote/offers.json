@@ -1,11 +1,11 @@
 {
-  "checkedDate": "13.12.2026",
-  "checkedAt": "2026-12-13T01:51:05+01:00",
+  "checkedDate": "14.12.2026",
+  "checkedAt": "2026-12-14T01:34:43+01:00",
   "checked": true,
   "requiredCount": 20,
   "confirmedCount": 2,
   "shortfall": 18,
-  "statusNote": "2 von 20 direkt bestätigten Hauptangeboten. Am Sonntag, 13. Dezember 2026 um 01:51:05 Uhr (Europe/Vienna) wurden die konkreten Willhaben-Inserate erneut geöffnet: Toyota Proace City Verso L1 (EZ 07/2026, 50 km, €27.990, 5 Sitze, 3× ISOFIX ausdrücklich in der Inseratsbeschreibung) und Citroën Berlingo M (EZ 06/2025, 200 km, €29.990, 5 Sitze, 3× ISOFIX ausdrücklich in der Inseratsbeschreibung) sind aktiv. Die Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 wurden für den 13.12.2026 neu berechnet. Lücke: 18 passende Hauptangebote.",
+  "statusNote": "2 von 20 direkt bestätigten Hauptangeboten. Am Montag, 14. Dezember 2026 um 01:34:43 Uhr (Europe/Vienna) wurden die konkreten Willhaben-Inserate erneut geöffnet: Toyota Proace City Verso L1 (EZ 07/2026, 50 km, €27.990, 5 Sitze, 3× ISOFIX ausdrücklich in der Inseratsbeschreibung) und Citroën Berlingo M (EZ 06/2025, 200 km, €29.990, 5 Sitze, 3× ISOFIX ausdrücklich in der Inseratsbeschreibung) sind aktiv. Die Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 wurden für den 14.12.2026 neu berechnet. Lücke: 18 passende Hauptangebote.",
   "unqualifiedLeads": [
     {
       "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/nutzfahrzeuge/toyota-pro-ace-proace-city-verso-l2-1-5-d-4d-130-auto-7-sitze-1016423009/",
@@ -43,9 +43,9 @@
       "basis": "Active · 5-Sitzer",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/toyota-sonstige-proace-city-verso-l1-1-2-active-top-finanzi-2063439353/",
       "cost": "Österreichischer Verkaufspreis laut Inserat; Finanzierung wird separat angeboten. Eventuelle Nebenkosten beim Händler klären.",
-      "change": "Am Sonntag, 13. Dezember 2026 um 01:51:05 Uhr direkt erneut geprüft: aktives Inserat, Preis, EZ, km, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze bestätigt. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Tag neu berechnet.",
-      "checkedDate": "13.12.2026",
-      "checkedAt": "2026-12-13T01:51:05+01:00",
+      "change": "Am Montag, 14. Dezember 2026 um 01:34:43 Uhr (Europe/Vienna) direkt erneut am konkreten Willhaben-Inserat geprüft: Angebot aktiv; Preis, Erstzulassung, Laufleistung, Sitzanzahl und drei ausdrücklich genannte ISOFIX-Plätze bestätigt. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Tag neu berechnet.",
+      "checkedDate": "14.12.2026",
+      "checkedAt": "2026-12-14T01:34:43+01:00",
       "checked": true,
       "lowestMatchingTrim": true,
       "rank": 1,
@@ -55,8 +55,8 @@
       "country": "AT",
       "iso": "3× ISOFIX · alle drei Plätze in Reihe 2 laut Inserat",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "checkedDate": "13.12.2026",
-      "checkedAt": "2026-12-13T01:51:05+01:00",
+      "checkedDate": "14.12.2026",
+      "checkedAt": "2026-12-14T01:34:43+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
       "seats": "5",
@@ -83,7 +83,7 @@
       ],
       "basis": "Plus · Gebrauchtwagen",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-m-bhdi-100-plus-top-finanzieren-2132326872/",
-      "change": "Am Sonntag, 13. Dezember 2026 um 01:51:05 Uhr direkt erneut geprüft: aktives Inserat, Preis, EZ, km, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze bestätigt. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Tag neu berechnet.",
+      "change": "Am Montag, 14. Dezember 2026 um 01:34:43 Uhr (Europe/Vienna) direkt erneut am konkreten Willhaben-Inserat geprüft: Angebot aktiv; Preis, Erstzulassung, Laufleistung, Sitzanzahl und drei ausdrücklich genannte ISOFIX-Plätze bestätigt. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Tag neu berechnet.",
       "rank": 2,
       "rankLabel": "#2"
     }
