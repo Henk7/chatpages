@@ -1,12 +1,56 @@
 {
-  "checkedDate": "13.12.2026",
-  "checkedAt": "2026-12-13T01:51:05+01:00",
+  "checkedDate": "14.12.2026",
+  "checkedAt": "2026-12-14T01:34:43+01:00",
   "checked": true,
   "requiredCount": 10,
-  "confirmedCount": 0,
-  "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzern. Am Sonntag, 13. Dezember 2026 um 01:51:05 Uhr wurde das aktive Willhaben-Inserat Citroën Berlingo XL (EZ 07/2026, 3.848 km, €30.900 Barpreis, 7 Sitze) direkt geöffnet. Die Inseratsbeschreibung nennt drei Einzelsitze in Reihe 2 und die Ausstattungsliste „ISOFIX“, bestätigt aber nicht drei ISOFIX-Anker am konkreten Fahrzeug; daher bleibt es ausgeschlossen. Lücke: 10 passende Siebensitzer.",
-  "offers": [],
+  "confirmedCount": 1,
+  "shortfall": 9,
+  "statusNote": "1 von 10 direkt bestätigten passenden 7-Sitzern. Am Montag, 14. Dezember 2026 um 01:34:43 Uhr (Europe/Vienna) wurde das aktive Spoticar-Inserat Opel Combo GS XL erneut geöffnet: EZ 05/2026, 1.570 km, €34.390, 7 Sitze und ISOFIX-Merkmal. Die Opel-Preisliste bestätigt für Combo XL die 7-Sitzer-Konfiguration mit drei Einzelsitzplätzen/ISOFIX in Reihe 2. EZ liegt sicher unter zwei Jahren; Kilometerstand unter 50.000. Lücke: 9 passende 7-Sitzer.",
+  "offers": [
+    {
+      "rankLabel": "#1",
+      "rank": 1,
+      "model": "Opel Combo XL 1.5 Diesel 131",
+      "trim": "GS · 7-Sitzer · 6-Gang-Schaltgetriebe",
+      "basis": "Direkt geprüftes österreichisches Spoticar-Angebot; 7-Sitzer eigenständig recherchiert.",
+      "proof": "https://www.opel.de/content/dam/opel/germany/fahrzeuge/combo-cargo/downloads/ComboPreisliste23Februar2026-B.pdf#page=13",
+      "cost": "Inserierter Verkaufspreis €34.390. Keine verpflichtenden zusätzlichen Händlerkosten auf der geöffneten Produktseite ausgewiesen; nicht hinzugerechnet.",
+      "checkedDate": "14.12.2026",
+      "checked": true,
+      "location": "Wallern (Oberösterreich)",
+      "country": "AT",
+      "price": 34390,
+      "atPrice": 34390,
+      "reg": "05/2026 · Vorführ-/Gebrauchtwagen",
+      "km": 1570,
+      "fuel": "Diesel",
+      "hp": 131,
+      "gearbox": "6-Gang-Schaltgetriebe",
+      "android": "Ja",
+      "seats": "7",
+      "iso": "3× bestätigt · alle drei Plätze in Reihe 2 (Spoticar-Inserat nennt ISOFIX; Opel-Preisliste belegt die XL-7-Sitzer-Konfiguration mit drei ISOFIX-Plätzen)",
+      "note": "Aktives Händlerangebot. Preis/EZ/Kilometer/Sitze stammen vom konkreten Spoticar-Inserat; drei ISOFIX-Anker je Reihe werden durch die Opel-Preisliste für die passende Combo-XL-Sitzkonfiguration bestätigt.",
+      "url": "https://www.spoticar.at/gebrauchtwagen-kaufen/opel-combo-gs-xl-7-sitzer-navi-kamera-sitzheizung-wallern-1200268960",
+      "source": "SPOTICAR · Rosenauern Wallern",
+      "features": [
+        "Android Auto",
+        "Apple CarPlay",
+        "3× ISOFIX Reihe 2",
+        "7 Sitze",
+        "Navi",
+        "Rückfahrkamera",
+        "Sitzheizung",
+        "Totwinkel-Assistent",
+        "12 Monate Spoticar Premium"
+      ],
+      "checkedAt": "2026-12-14T01:34:43+01:00",
+      "lastCheckAttemptAt": "2026-11-08T01:24:05+01:00",
+      "staleReferenceReason": "Direktcheck am 08.11.2026: Spoticar-Produktseite lief beim Abruf in einen Timeout; aktueller Preis, Bestand und Ausstattungsangaben daher nicht erneut bestätigt. Nicht als aktuelles Angebot geführt.",
+      "displayAsCandidate": false,
+      "change": "Am Montag, 14. Dezember 2026 um 01:34:43 Uhr (Europe/Vienna) direkt bei Spoticar erneut geöffnet: Inserat aktiv, €34.390, Erstzulassung 05/2026, 1.570 km, 7 Sitze und ISOFIX-Ausstattung ausdrücklich gelistet. Die offizielle Opel-Preisliste bestätigt für Combo XL die 7-Sitzer-Option mit drei Einzelsitzplätzen in Reihe 2 und ISOFIX an allen Plätzen dieser Reihe. Das monatsgenaue EZ-Datum 05/2026 liegt sicher unter zwei Jahren; Kilometerstand unter 50.000.",
+      "lowestMatchingTrim": false
+    }
+  ],
   "staleReferences": [
     {
       "rankLabel": "Kandidat · 7 Sitze",
@@ -392,46 +436,6 @@
         "Sitz-Fahrer höhenverstellbar"
       ],
       "staleReferenceReason": "Altreferenz mit letztem Direktcheck 27.10.2026; am 30.10. nicht frisch erneut bestätigt, daher nicht als aktuelles 7-Sitzer-Kaufangebot geführt.",
-      "displayAsCandidate": false
-    },
-    {
-      "rankLabel": "#2",
-      "rank": 2,
-      "model": "Opel Combo XL 1.5 Diesel 130",
-      "trim": "GS · 7-Sitzer · 6-Gang",
-      "basis": "Eigenständig in der 7-Sitzer-Recherche bestätigt; nicht aus dem Hauptangebot gefiltert.",
-      "proof": "https://www.opel.de/content/dam/opel/germany/fahrzeuge/combo-passenger/Combo_Preisliste_23Februar2026-B.pdf",
-      "cost": "Direkt gelisteter österreichischer Verkaufspreis € 34 390; kein Leasing-/Finanzierungs-Lockpreis auf der Anzeige erkennbar. Separate verpflichtende Nebenkosten sind nicht ausgewiesen und daher nicht hinzugerechnet.",
-      "checkedDate": "07.11.2026",
-      "checked": false,
-      "location": "Wallern (Oberösterreich)",
-      "country": "AT",
-      "price": 34390,
-      "atPrice": 34390,
-      "reg": "05/2026 · Vorführ-/Gebrauchtwagen",
-      "km": 1570,
-      "fuel": "Diesel",
-      "hp": 131,
-      "gearbox": "6-Gang-Schaltgetriebe",
-      "android": "Ja",
-      "seats": "7",
-      "iso": "3× bestätigt · Reihe 2 links, Mitte, rechts (Combo XL Herstellerausstattung plus Inserats-ISOFIX)",
-      "note": "Direkte Spoticar-Anzeige am 07.11.2026 erneut geöffnet: €34.390, EZ 05/2026, 1.570 km, 7 Sitze, Diesel 131 PS. Anzeige aktiv; ISOFIX/Android Auto genannt. Opel-Datenblatt belegt XL-7-Sitzer-Konfiguration und drei ISOFIX-Ankerplätze in Reihe 2.",
-      "url": "https://www.spoticar.at/gebrauchtwagen-kaufen/opel-combo-gs-xl-7-sitzer-navi-kamera-sitzheizung-wallern-1200268960",
-      "source": "https://www.spoticar.at/gebrauchtwagen-kaufen/opel-combo-gs-xl-7-sitzer-navi-kamera-sitzheizung-wallern-1200268960",
-      "features": [
-        "Android Auto",
-        "Apple CarPlay",
-        "3× ISOFIX Reihe 2",
-        "Navi",
-        "Rückfahrkamera",
-        "Sitzheizung",
-        "Totwinkel-Assistent",
-        "12 Monate Spoticar Premium"
-      ],
-      "checkedAt": "2026-11-07T10:00:00+01:00",
-      "lastCheckAttemptAt": "2026-11-08T01:24:05+01:00",
-      "staleReferenceReason": "Direktcheck am 08.11.2026: Spoticar-Produktseite lief beim Abruf in einen Timeout; aktueller Preis, Bestand und Ausstattungsangaben daher nicht erneut bestätigt. Nicht als aktuelles Angebot geführt.",
       "displayAsCandidate": false
     },
     {
@@ -1078,5 +1082,5 @@
       "lastCheckAttemptAt": "2026-12-11T01:34:04+01:00"
     }
   ],
-  "offersCount": 0
+  "offersCount": 1
 }
