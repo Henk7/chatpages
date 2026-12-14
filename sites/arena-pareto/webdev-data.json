@@ -1164,5 +1164,85 @@
       "costCapturedAt": ""
     }
   ],
-  "frontierCapturedAt": "November 29, 2026"
+  "frontierCapturedAt": "November 29, 2026",
+  "latest": [
+    {
+      "model": "GPT-6.3 Astra (Max)",
+      "rank": 1,
+      "score": 1951,
+      "cost": 9.37
+    },
+    {
+      "model": "Claude Opus 5.5 (Max)",
+      "rank": 2,
+      "score": 1818,
+      "cost": 8.94
+    },
+    {
+      "model": "GPT-6.2 Astra (Max)",
+      "rank": 4,
+      "score": 1774,
+      "cost": 5.45
+    },
+    {
+      "model": "Claude Sonnet 5.5 (xHigh)",
+      "rank": 5,
+      "score": 1771,
+      "cost": 3.08
+    },
+    {
+      "model": "Gemini 4 Neon (xHigh)",
+      "rank": 8,
+      "score": 1757,
+      "cost": 2.44
+    },
+    {
+      "model": "GPT-6.2 Sol (Max)",
+      "rank": 9,
+      "score": 1754,
+      "cost": 1.49
+    },
+    {
+      "model": "MiniMax-M4",
+      "rank": 13,
+      "score": 1733,
+      "cost": 1.05
+    },
+    {
+      "model": "MAI-Code-2.1",
+      "rank": 14,
+      "score": 1726,
+      "cost": 0.34
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
+      "rank": -9,
+      "score": 1656,
+      "cost": 0.11
+    },
+    {
+      "model": "Muse Ember 1.1 (Max)",
+      "rank": -10,
+      "score": 1646,
+      "cost": 0.03
+    },
+    {
+      "model": "MiMo-V2.5",
+      "rank": -11,
+      "score": 1438,
+      "cost": 0.02
+    },
+    {
+      "model": "Gemma 4 31B",
+      "rank": -12,
+      "score": 1371,
+      "cost": 0.01
+    },
+    {
+      "model": "Granite 4.1 8B",
+      "rank": -13,
+      "score": 1194,
+      "cost": 0.01
+    }
+  ]
 }
