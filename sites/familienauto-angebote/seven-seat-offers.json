@@ -1,11 +1,11 @@
 {
   "checkedDate": "15.12.2026",
-  "checkedAt": "2026-12-15T02:05:01+01:00",
+  "checkedAt": "2026-12-15T02:39:04+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "Am Dienstag, 15. Dezember 2026 um 02:05:01 Uhr (Europe/Vienna) separat recherchierte 7-Sitzer: 0 von 10 Angeboten erfüllen aktuell die direkte Beleganforderung. Das aktive Spoticar-Inserat zum Opel Combo GS XL bestätigt Preis, EZ, Laufleistung, 7 Sitze und ISOFIX-Merkmal, nicht aber drei ISOFIX-Plätze am konkreten Fahrzeug; deshalb aus der Trefferliste entfernt und als ungeprüfter Kandidat archiviert. Lücke: 10 direkt bestätigte passende 7-Sitzer.",
+  "statusNote": "Separat recherchierte 7-Sitzer am Dienstag, 15. Dezember 2026 um 02:39:04 Uhr (Europe/Vienna): 0 von 10 Angeboten erfüllen aktuell die direkte Beleganforderung. Das aktive Spoticar-Inserat Opel Combo GS XL bestätigt €34.390, EZ 05/2026, 1.570 km und 7 Sitze, nennt auf der konkreten Angebotsseite aber keine ISOFIX-Anzahl; daher kein Treffer. Ein direkt geöffnetes Ford Grand Tourneo Connect-Angebot (EZ 02/2025, 21.915 km, €29.990) nennt 5 Sitze trotz zusätzlicher 3. Sitzreihe und ISOFIX ohne Anzahl; wegen der widersprüchlichen Sitzangabe nicht aufgenommen. Alters- und Kilometergrenzen für 15.12.2026 neu berechnet. Lücke: 10 direkt bestätigte passende 7-Sitzer.",
   "offers": [],
   "staleReferences": [
     {
@@ -1073,12 +1073,33 @@
         "Totwinkel-Assistent",
         "12 Monate Spoticar Premium"
       ],
-      "checkedAt": "2026-12-15T02:05:01+01:00",
-      "lastCheckAttemptAt": "2026-12-15T02:05:01+01:00",
-      "staleReferenceReason": "Am 15.12.2026 direkt beim Spoticar-Inserat geprüft: Angebot aktiv, €34.390, EZ 05/2026, 1.570 km und 7 Sitze bestätigt. Die konkrete Angebotsseite nennt ISOFIX, bestätigt aber keine drei ISOFIX-Plätze; daher nicht als passenden 7-Sitzer geführt.",
+      "checkedAt": "2026-12-15T02:39:04+01:00",
+      "lastCheckAttemptAt": "2026-12-15T02:39:04+01:00",
+      "staleReferenceReason": "Am 15.12.2026 um 02:39 Uhr direkt beim Spoticar-Inserat geprüft: aktiv, €34.390, EZ 05/2026, 1.570 km und 7 Sitze bestätigt. Die konkrete Angebotsseite nennt keine ISOFIX-Ausstattung bzw. Anzahl; mindestens drei ISOFIX-Plätze daher nicht direkt bestätigt.",
       "displayAsCandidate": false,
       "change": "Am Dienstag, 15. Dezember 2026 um 02:05:01 Uhr (Europe/Vienna) direkt erneut geöffnet. Fahrzeugdaten bestätigt, aber am konkreten Inserat keine Anzahl von mindestens drei ISOFIX-Plätzen belegt.",
       "lowestMatchingTrim": false
+    },
+    {
+      "rankLabel": "Nicht passend · Sitz-/ISOFIX-Angabe ungeklärt",
+      "rank": 0,
+      "model": "Ford Grand Tourneo Connect Titanium",
+      "trim": "EZ 02/2025 · Automatik",
+      "basis": "Direkt geprüftes österreichisches Willhaben-Inserat, aufgrund widersprüchlicher Sitzangabe ausgeschlossen.",
+      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/ford-tourneo-connect-titanium-1205241120/",
+      "source": "Willhaben · Autopark GmbH",
+      "location": "Innsbruck (Tirol)",
+      "country": "AT",
+      "price": 29990,
+      "reg": "02/2025",
+      "km": 21915,
+      "seats": "5 laut Inserat; Beschreibung führt dritte Sitzreihe als Sonderausstattung",
+      "iso": "ISOFIX genannt, konkrete Anzahl nicht belegt",
+      "checkedDate": "15.12.2026",
+      "checkedAt": "2026-12-15T02:39:04+01:00",
+      "checked": false,
+      "lastCheckAttemptAt": "2026-12-15T02:39:04+01:00",
+      "staleReferenceReason": "Am 15.12.2026 direkt geprüft: Inserat aktiv, €29.990, EZ 02/2025, 21.915 km. Fahrzeugdaten nennen 5 Sitze, während die Beschreibung eine dritte Sitzreihe aufführt; ISOFIX wird ohne Anzahl genannt. Erfüllt daher nicht die explizite 7-Sitzer-/3-ISOFIX-Prüfung."
     }
   ],
   "offersCount": 0
