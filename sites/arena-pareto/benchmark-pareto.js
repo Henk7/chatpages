@@ -173,7 +173,7 @@
     $("search").addEventListener("input",renderRows);
     $("sort").addEventListener("change",renderRows);
     $("frontier-toggle").addEventListener("click",event=>{tableFrontier=!tableFrontier;event.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-    (supplied ? Promise.resolve(supplied) : fetch("./"+file+"?v=20261202a").then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();})).then(result=>{
+    (supplied ? Promise.resolve(supplied) : fetch("./"+file+(file==="livebench-data.json"?"?v=20261215a":"?v=20261202a")).then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();})).then(result=>{
       snapshot=result;
       if(supplied) Object.assign(scene,{minScore:snapshot.minScore,maxScore:snapshot.maxScore});
       scene.minCost=snapshot.minCost;scene.maxCost=snapshot.maxCost;scene.minLog=Math.log10(scene.minCost);scene.maxLog=Math.log10(scene.maxCost);
