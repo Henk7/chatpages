@@ -108,6 +108,7 @@
     .frontier-name { overflow: hidden; color: var(--ink); font-size: .9rem; font-weight: 750; text-overflow: ellipsis; white-space: nowrap; }
     .frontier-values { margin-top: 2px; color: var(--muted); font-size: .78rem; font-variant-numeric: tabular-nums; }
     .table-card { overflow: hidden; }
+    .ranking-list > summary { padding: 16px 18px; color: var(--forest); cursor: pointer; font-size: .9rem; font-weight: 750; }
     .table-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 17px 18px; border-bottom: 1px solid var(--line); }
     .control-group { display: flex; flex: 1 1 280px; flex-wrap: wrap; align-items: center; gap: 9px; }
     .search-box { flex: 1 1 200px; min-width: 170px; }
@@ -385,10 +386,12 @@
       <div id="duel-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model to see its exact values.</div>
       <div class="duel-details">
         <p>Higher Elo and lower cost are better. Cost and time are adjusted for average battle difficulty by AgentDuel; 95% intervals describe uncertainty in Elo. The green line uses only ranked models. Provisional models have fewer than 100 eligible votes and are shown for context, but do not determine that line. Elo and the Agent Arena Index measure different things and must not be directly compared. <a href="https://agentduel.com/leaderboard/methodology" target="_blank" rel="noopener noreferrer">Methodology ↗</a></p>
+        <details class="coding-list"><summary>Browse ranked models</summary>
         <div class="table-scroll"><table>
           <thead><tr><th scope="col">Rank</th><th scope="col">Model</th><th scope="col" class="number-cell">Elo · 95% CI</th><th scope="col" class="number-cell">Median cost / task</th><th scope="col" class="number-cell">Median time / task</th></tr></thead>
           <tbody id="duel-rows"></tbody>
         </table></div>
+        </details>
       </div>
     </section>
 
@@ -451,6 +454,7 @@
         <div><h2 id="models-heading">All Agent Arena models</h2><p>Search and sort the captured Arena Index values. Models without task costs are listed as N/A.</p></div>
       </div>
       <div class="card table-card">
+        <details class="ranking-list"><summary>Browse ranked models</summary>
         <div class="table-controls">
           <div class="control-group">
             <label class="search-box"><span class="sr-only">Search models</span><input id="search" class="control-input" type="search" placeholder="Search models…" autocomplete="off"></label>
@@ -470,6 +474,7 @@
           </table>
           <div id="empty-state" class="empty-state">No models match that search.</div>
         </div>
+        </details>
       </div>
     </section>
 
