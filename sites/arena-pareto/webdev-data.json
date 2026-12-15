@@ -1164,19 +1164,19 @@
       "costCapturedAt": ""
     }
   ],
-  "frontierCapturedAt": "November 29, 2026",
+  "frontierCapturedAt": "December 15, 2026",
   "latest": [
     {
       "model": "GPT-6.3 Astra (Max)",
       "rank": 1,
       "score": 1951,
-      "cost": 9.37
+      "cost": 9.4
     },
     {
       "model": "Claude Opus 5.5 (Max)",
       "rank": 2,
       "score": 1818,
-      "cost": 8.94
+      "cost": 8.95
     },
     {
       "model": "GPT-6.2 Astra (Max)",
@@ -1200,7 +1200,7 @@
       "model": "GPT-6.2 Sol (Max)",
       "rank": 9,
       "score": 1754,
-      "cost": 1.49
+      "cost": 1.48
     },
     {
       "model": "MiniMax-M4",
@@ -1216,33 +1216,39 @@
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
-      "rank": -9,
+      "rank": 28,
       "score": 1656,
       "cost": 0.11
     },
     {
       "model": "Muse Ember 1.1 (Max)",
-      "rank": -10,
+      "rank": 31,
       "score": 1646,
       "cost": 0.03
     },
     {
-      "model": "MiMo-V2.5",
-      "rank": -11,
-      "score": 1438,
+      "model": "Hy4 Flash",
+      "rank": 59,
+      "score": 1577,
       "cost": 0.02
     },
     {
       "model": "Gemma 4 31B",
-      "rank": -12,
+      "rank": 131,
       "score": 1371,
       "cost": 0.01
     },
     {
       "model": "Granite 4.1 8B",
-      "rank": -13,
+      "rank": 167,
       "score": 1194,
       "cost": 0.01
     }
-  ]
+  ],
+  "latestCheckedAt": "2026-12-15",
+  "autoEval": {
+    "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
+    "status": "AutoEval; no verified median task cost",
+    "source": "https://arena.ai/leaderboard/code/webdev?autoevalScroll=deepseek-v4.1-flash-20261214-max-tp2u"
+  }
 }

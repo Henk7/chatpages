@@ -132,17 +132,17 @@
     let rows=data.filter(r=>(!tableFrontier||onFrontier(r))&&(r.model.toLocaleLowerCase().includes(query)||r.agent.toLocaleLowerCase().includes(query)||r.effort.toLocaleLowerCase().includes(query)||getBrand(r.model).name.toLocaleLowerCase().includes(query)));
     if(sort==="score") rows.sort((a,b)=>b.score-a.score||a.rank-b.rank);
     else if(sort==="cost") rows.sort((a,b)=>(Number.isFinite(a.costK)?a.costK:Infinity)-(Number.isFinite(b.costK)?b.costK:Infinity)||b.score-a.score||a.rank-b.rank);
-    else rows.sort((a,b)=>a.rank-b.rank||b.score-a.score);
+    else rows.sort((a,b)=>(a.rank??Infinity)-(b.rank??Infinity)||b.score-a.score);
     const body=$("terminalbench-rows");body.replaceChildren();
     for(const r of rows) {
       const tr=document.createElement("tr"),rank=document.createElement("td"),name=document.createElement("td"),score=document.createElement("td"),cost=document.createElement("td"),tokens=document.createElement("td");
-      rank.className="rank-cell";rank.textContent=r.rank;
+      rank.className="rank-cell";rank.textContent=r.rank??"—";
       name.className="model-cell";name.append(document.createTextNode(r.model+" "));
       if(onFrontier(r)){const badge=document.createElement("span");badge.className="frontier-pill";badge.textContent="FRONTIER*";name.append(badge);}
-      const subtitle=document.createElement("span");subtitle.className="model-small";subtitle.textContent=getBrand(r.model).name+" · "+r.agent+" · "+r.effort;name.append(subtitle);
-      score.className="number-cell";score.dataset.label="Resolution rate · 95% CI";score.textContent=r.score.toFixed(1)+"% ± "+r.ci95.toFixed(1)+"%";
+      const subtitle=document.createElement("span");subtitle.className="model-small";subtitle.textContent=r.sourceNote||getBrand(r.model).name+" · "+r.agent+" · "+r.effort;name.append(subtitle);
+      score.className="number-cell";score.dataset.label="Resolution rate · 95% CI";score.textContent=r.score.toFixed(1)+"%"+(Number.isFinite(r.ci95)?" ± "+r.ci95.toFixed(1)+"%":"");
       cost.className="number-cell";cost.dataset.label="Total cost";cost.textContent=costText(r.costK);
-      tokens.className="number-cell";tokens.dataset.label="Tokens";tokens.textContent=r.tokensB.toFixed(1)+"B";
+      tokens.className="number-cell";tokens.dataset.label="Tokens";tokens.textContent=Number.isFinite(r.tokensB)?r.tokensB.toFixed(1)+"B":"N/A";
       tr.append(rank,name,score,cost,tokens);body.append(tr);
     }
     $("terminalbench-row-count").textContent=rows.length+" of "+data.length+" configurations";
@@ -174,7 +174,7 @@
   $("terminalbench-search").addEventListener("input",renderRows);
   $("terminalbench-sort").addEventListener("change",renderRows);
   $("terminalbench-frontier-toggle").addEventListener("click",e=>{tableFrontier=!tableFrontier;e.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-  fetch("./terminalbench-data.json?v=20261204a").then(r=>{if(!r.ok)throw new Error("Terminal-Bench snapshot could not load.");return r.json();}).then(snapshot=>{
+  fetch("./terminalbench-data.json?v=20261215c").then(r=>{if(!r.ok)throw new Error("Terminal-Bench snapshot could not load.");return r.json();}).then(snapshot=>{
     data=snapshot.records;
     plotted=data.filter(r=>Number.isFinite(r.costK)&&Number.isFinite(r.score));
     frontier=plotted.filter(r=>!plotted.some(q=>q.id!==r.id&&q.costK<=r.costK&&q.score>=r.score&&(q.costK<r.costK||q.score>r.score))).sort((a,b)=>a.costK-b.costK||a.score-b.score);

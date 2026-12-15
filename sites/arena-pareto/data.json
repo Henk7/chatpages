@@ -3,19 +3,20 @@
   "sourceUrl": "https://arena.ai/leaderboard/agent/pareto",
   "pageDate": "November 22, 2026",
   "capturedDate": "November 24, 2026",
-  "sessions": 3175883,
+  "sessions": 5455122,
   "boardModels": 69,
   "metric": "Agent Arena Index; median cost per task (50th percentile, last 14 days)",
   "currency": "USD",
   "sourceFrontier": [
     "Claude Fable 5.2 (Max)",
+    "Claude Opus 5.5 (Max)",
     "GPT-6.3 Astra (Max)",
     "Gemini 4 Neon (xHigh)",
     "Gemini 4 Carbon (High)",
-    "Gemini 4 Hydrogen (xHigh)",
-    "GPT-6.1 Terra (Max)",
+    "GPT-6.3 Astra (Medium)",
     "GPT-6.1 Sol (Medium)",
     "GPT-6.1 Terra (Medium)",
+    "DeepSeek-V4.1-Flash-20261214 (Max)",
     "Muse Ember 1.1 (Max)",
     "Muse Ember (Max)",
     "GPT-6 Luna (Low)"
@@ -24,37 +25,42 @@
     {
       "rank": 1,
       "model": "Claude Fable 5.2 (Max)",
-      "score": 1431,
+      "score": 1433,
       "cost": 10.99,
-      "costCapturedAt": "2026-12-12"
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "model": "GPT-6.3 Astra (Max)",
-      "rank": 2,
-      "score": 1385,
-      "cost": 4,
-      "costCapturedAt": "2026-12-12"
+      "rank": 3,
+      "score": 1340,
+      "cost": 4.25,
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "model": "Claude Opus 5.5 (Max)",
-      "score": 1342,
-      "cost": 5.32,
-      "costCapturedAt": "2026-11-30"
+      "score": 1361,
+      "cost": 7.91,
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "rank": 4,
       "model": "Gemini 4 Neon (xHigh)",
-      "score": 1318,
-      "cost": 2.56,
-      "costCapturedAt": "2026-12-12"
+      "score": 1331,
+      "cost": 2.55,
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "rank": 5,
       "model": "Gemini 4 Carbon (High)",
-      "score": 1309,
-      "cost": 2.23,
-      "costCapturedAt": "2026-12-12"
+      "score": 1310,
+      "cost": 2.22,
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "rank": 6,
@@ -134,11 +140,12 @@
       "costCapturedAt": "2026-11-30"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "model": "GPT-6.1 Sol (Medium)",
-      "score": 1196,
-      "cost": 0.45,
-      "costCapturedAt": "2026-12-12"
+      "score": 1197,
+      "cost": 0.44,
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "rank": 17,
@@ -185,11 +192,12 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": 23,
+      "rank": 26,
       "model": "GPT-6.1 Terra (Medium)",
-      "score": 1158,
+      "score": 1154,
       "cost": 0.18,
-      "costCapturedAt": "2026-12-12"
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "rank": 24,
@@ -307,11 +315,12 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": 39,
+      "rank": 46,
       "model": "Muse Ember (Max)",
       "score": 1089,
       "cost": 0.02,
-      "costCapturedAt": "2026-12-12"
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "rank": 40,
@@ -412,11 +421,12 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": 54,
+      "rank": 62,
       "model": "GPT-6 Luna (Low)",
-      "score": 1009,
+      "score": 1008,
       "cost": 0.01,
-      "costCapturedAt": "2026-12-12"
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     },
     {
       "rank": 55,
@@ -525,13 +535,31 @@
     },
     {
       "model": "Muse Ember 1.1 (Max)",
-      "rank": "—",
+      "rank": 30,
       "score": 1118,
       "cost": 0.03,
-      "costCapturedAt": "2026-12-12"
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
+    },
+    {
+      "model": "GPT-6.3 Astra (Medium)",
+      "rank": 8,
+      "score": 1270,
+      "cost": 0.8,
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
+      "rank": 28,
+      "score": 1152,
+      "cost": 0.15,
+      "costCapturedAt": "2026-12-15",
+      "scoreCapturedAt": "2026-12-15"
     }
   ],
-  "frontierCapturedAt": "December 12, 2026",
+  "frontierCapturedAt": "December 15, 2026",
   "costAvailabilityCheckedAt": "November 30, 2026",
-  "withoutCost": 6
+  "withoutCost": 6,
+  "frontierCostWindowDays": 60
 }

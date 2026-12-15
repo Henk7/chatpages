@@ -688,11 +688,25 @@
       "releaseDate": "Jul 17, 2026",
       "tokensB": 1.4,
       "costK": 1
+    },
+    {
+      "id": "deepseek-1214-reported",
+      "rank": null,
+      "model": "DeepSeek V4.1 Flash 1214",
+      "agent": "Claude Code",
+      "effort": "not reported",
+      "score": 61.1,
+      "ci95": null,
+      "releaseDate": "Dec 14, 2026",
+      "tokensB": null,
+      "costK": null,
+      "sourceNote": "DeepSeek-reported · unranked; task cost unavailable"
     }
   ],
   "astra63Update": {
     "capturedAt": "2026-12-12",
     "source": "https://www.tbench.ai/?_bhlid=66a2a32d1b89b873240ec6eb38fcb388db25967d",
     "note": "GPT-6.3 Astra added to December 4 snapshot; other rows retained, ranks shifted."
-  }
+  },
+  "reportedResultsCheckedAt": "2026-12-15"
 }
