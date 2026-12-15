@@ -1,18 +1,18 @@
 {
   "source": "Agent Duel Leaderboard",
   "sourceUrl": "https://agentduel.com/leaderboard",
-  "generatedAt": "2026-12-15T11:20:00Z",
-  "generatedLabel": "Dec 15, 2026, 12:20 CET",
+  "generatedAt": "2026-12-15T12:20:00Z",
+  "generatedLabel": "Dec 15, 2026, 13:20 CET",
   "records": [
     {
       "rank": 1,
       "model": "GPT-6.3 Astra",
       "provider": "OpenAI",
-      "elo": 1107,
+      "elo": 1101,
       "ciPlus": 45,
-      "ciMinus": 46,
-      "cost": 2.87,
-      "minutes": 5
+      "ciMinus": 47,
+      "cost": 2.86,
+      "minutes": 5.1
     },
     {
       "rank": 2,
@@ -20,7 +20,7 @@
       "provider": "Anthropic",
       "elo": 1069,
       "ciPlus": 38,
-      "ciMinus": 39,
+      "ciMinus": 40,
       "cost": 4.91,
       "minutes": 6
     },
@@ -29,7 +29,7 @@
       "model": "Gemini 4 Neon",
       "provider": "Google",
       "elo": 1065,
-      "ciPlus": 36,
+      "ciPlus": 37,
       "ciMinus": 38,
       "cost": 1.48,
       "minutes": 5.6
@@ -40,7 +40,7 @@
       "provider": "Anthropic",
       "elo": 1055,
       "ciPlus": 33,
-      "ciMinus": 34,
+      "ciMinus": 36,
       "cost": 2.02,
       "minutes": 4.2
     },
@@ -49,18 +49,18 @@
       "model": "Gemini Carbon",
       "provider": "Google",
       "elo": 1006,
-      "ciPlus": 37,
-      "ciMinus": 39,
-      "cost": 1.9,
+      "ciPlus": 38,
+      "ciMinus": 40,
+      "cost": 1.91,
       "minutes": 12.2
     },
     {
       "rank": 6,
       "model": "Qwen 4 Max",
       "provider": "Qwen",
-      "elo": 1005,
+      "elo": 1004,
       "ciPlus": 38,
-      "ciMinus": 40,
+      "ciMinus": 41,
       "cost": 0.42,
       "minutes": 5.3
     },
@@ -68,9 +68,9 @@
       "rank": 7,
       "model": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
-      "elo": 992,
-      "ciPlus": 30,
-      "ciMinus": 32,
+      "elo": 991,
+      "ciPlus": 31,
+      "ciMinus": 33,
       "cost": 0.09,
       "minutes": 3.3
     },
@@ -78,9 +78,9 @@
       "rank": 8,
       "model": "Kimi K3.1 Pro",
       "provider": "Moonshot AI",
-      "elo": 988,
-      "ciPlus": 36,
-      "ciMinus": 39,
+      "elo": 987,
+      "ciPlus": 37,
+      "ciMinus": 40,
       "cost": 0.65,
       "minutes": 3.6
     },
@@ -90,7 +90,7 @@
       "provider": "Meta",
       "elo": 982,
       "ciPlus": 35,
-      "ciMinus": 37,
+      "ciMinus": 39,
       "cost": 1.48,
       "minutes": 3.6
     },
@@ -98,19 +98,19 @@
       "rank": 10,
       "model": "MiniMax M4",
       "provider": "MiniMax",
-      "elo": 978,
-      "ciPlus": 54,
-      "ciMinus": 56,
+      "elo": 977,
+      "ciPlus": 53,
+      "ciMinus": 57,
       "cost": 0.42,
-      "minutes": 6.6
+      "minutes": 6.7
     },
     {
       "rank": 11,
       "model": "GPT-6.2 Sol",
       "provider": "OpenAI",
-      "elo": 976,
-      "ciPlus": 33,
-      "ciMinus": 36,
+      "elo": 975,
+      "ciPlus": 34,
+      "ciMinus": 37,
       "cost": 0.64,
       "minutes": 2.9
     },
@@ -118,9 +118,9 @@
       "rank": 12,
       "model": "GLM-5.4",
       "provider": "Z.ai",
-      "elo": 950,
-      "ciPlus": 54,
-      "ciMinus": 57,
+      "elo": 951,
+      "ciPlus": 53,
+      "ciMinus": 59,
       "cost": 0.83,
       "minutes": 5.3
     },
@@ -128,9 +128,9 @@
       "rank": 13,
       "model": "MiMo-V2.6 Flash",
       "provider": "Xiaomi",
-      "elo": 948,
-      "ciPlus": 30,
-      "ciMinus": 33,
+      "elo": 947,
+      "ciPlus": 31,
+      "ciMinus": 35,
       "cost": 0.04,
       "minutes": 4.9
     },
@@ -138,9 +138,9 @@
       "rank": 14,
       "model": "Grok 4.7",
       "provider": "xAI",
-      "elo": 931,
-      "ciPlus": 36,
-      "ciMinus": 39,
+      "elo": 930,
+      "ciPlus": 37,
+      "ciMinus": 41,
       "cost": 0.91,
       "minutes": 4.2
     },
@@ -148,11 +148,11 @@
       "rank": null,
       "model": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
-      "elo": 1018,
-      "ciPlus": 125,
-      "ciMinus": 132,
+      "elo": 1033,
+      "ciPlus": 124,
+      "ciMinus": 121,
       "cost": 0.07,
-      "minutes": 4,
+      "minutes": 4.9,
       "provisional": true
     }
   ]
