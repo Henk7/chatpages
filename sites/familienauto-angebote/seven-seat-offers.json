@@ -1,11 +1,11 @@
 {
-  "checkedDate": "15.12.2026",
-  "checkedAt": "2026-12-15T02:39:04+01:00",
+  "checkedDate": "16.12.2026",
+  "checkedAt": "2026-12-16T01:38:12+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "Separat recherchierte 7-Sitzer am Dienstag, 15. Dezember 2026 um 02:39:04 Uhr (Europe/Vienna): 0 von 10 Angeboten erfüllen aktuell die direkte Beleganforderung. Das aktive Spoticar-Inserat Opel Combo GS XL bestätigt €34.390, EZ 05/2026, 1.570 km und 7 Sitze, nennt auf der konkreten Angebotsseite aber keine ISOFIX-Anzahl; daher kein Treffer. Ein direkt geöffnetes Ford Grand Tourneo Connect-Angebot (EZ 02/2025, 21.915 km, €29.990) nennt 5 Sitze trotz zusätzlicher 3. Sitzreihe und ISOFIX ohne Anzahl; wegen der widersprüchlichen Sitzangabe nicht aufgenommen. Alters- und Kilometergrenzen für 15.12.2026 neu berechnet. Lücke: 10 direkt bestätigte passende 7-Sitzer.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten. Am Mittwoch, 16. Dezember 2026 um 01:32 Uhr (Europe/Vienna) wurde das Spoticar-Angebot Opel Combo GS XL (EZ 05/2026, 1.570 km, €34.390, 7 Sitze) erneut geöffnet; die konkrete Fahrzeugseite nennt keine ISOFIX-Ausstattung oder Anzahl, daher nicht qualifiziert. Ein separat geprüftes Ford-Angebot nennt fünf Sitze und wurde ebenfalls ausgeschlossen. Lücke: 10 passende 7-Sitzer mit direkt belegten mindestens drei ISOFIX-Plätzen.",
   "offers": [],
   "staleReferences": [
     {
@@ -1045,7 +1045,7 @@
       "basis": "Direkt geprüftes österreichisches Spoticar-Angebot; 7-Sitzer eigenständig recherchiert.",
       "proof": "https://www.opel.de/content/dam/opel/germany/fahrzeuge/combo-cargo/downloads/ComboPreisliste23Februar2026-B.pdf#page=13",
       "cost": "Inserierter Verkaufspreis €34.390. Keine verpflichtenden zusätzlichen Händlerkosten auf der geöffneten Produktseite ausgewiesen; nicht hinzugerechnet.",
-      "checkedDate": "15.12.2026",
+      "checkedDate": "16.12.2026",
       "checked": false,
       "location": "Wallern (Oberösterreich)",
       "country": "AT",
@@ -1073,11 +1073,11 @@
         "Totwinkel-Assistent",
         "12 Monate Spoticar Premium"
       ],
-      "checkedAt": "2026-12-15T02:39:04+01:00",
-      "lastCheckAttemptAt": "2026-12-15T02:39:04+01:00",
-      "staleReferenceReason": "Am 15.12.2026 um 02:39 Uhr direkt beim Spoticar-Inserat geprüft: aktiv, €34.390, EZ 05/2026, 1.570 km und 7 Sitze bestätigt. Die konkrete Angebotsseite nennt keine ISOFIX-Ausstattung bzw. Anzahl; mindestens drei ISOFIX-Plätze daher nicht direkt bestätigt.",
+      "checkedAt": "2026-12-16T01:38:12+01:00",
+      "lastCheckAttemptAt": "2026-12-16T01:38:12+01:00",
+      "staleReferenceReason": "Am 16.12.2026 direkt auf der aktiven Spoticar-Fahrzeugseite erneut geprüft: €34.390, EZ 05/2026, 1.570 km und sieben Sitze bestätigt; die konkrete Angebotsseite nennt keine ISOFIX-Ausstattung oder Anzahl. Mindestens drei ISOFIX-Plätze sind daher nicht direkt belegt und das Fahrzeug wird nicht in die 7-Sitzer-Trefferliste aufgenommen.",
       "displayAsCandidate": false,
-      "change": "Am Dienstag, 15. Dezember 2026 um 02:05:01 Uhr (Europe/Vienna) direkt erneut geöffnet. Fahrzeugdaten bestätigt, aber am konkreten Inserat keine Anzahl von mindestens drei ISOFIX-Plätzen belegt.",
+      "change": "Aktives Angebot direkt geöffnet; Fahrzeugdaten bestätigt, aber keine ausdrückliche Angabe zu drei ISOFIX-Plätzen auf der konkreten Fahrzeugseite.",
       "lowestMatchingTrim": false
     },
     {
