@@ -1,11 +1,11 @@
 {
-  "checkedDate": "16.12.2026",
-  "checkedAt": "2026-12-16T01:38:12+01:00",
+  "checkedDate": "17.12.2026",
+  "checkedAt": "2026-12-17T01:28:34+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten. Am Mittwoch, 16. Dezember 2026 um 01:32 Uhr (Europe/Vienna) wurde das Spoticar-Angebot Opel Combo GS XL (EZ 05/2026, 1.570 km, €34.390, 7 Sitze) erneut geöffnet; die konkrete Fahrzeugseite nennt keine ISOFIX-Ausstattung oder Anzahl, daher nicht qualifiziert. Ein separat geprüftes Ford-Angebot nennt fünf Sitze und wurde ebenfalls ausgeschlossen. Lücke: 10 passende 7-Sitzer mit direkt belegten mindestens drei ISOFIX-Plätzen.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten am Donnerstag, 17. Dezember 2026 um 01:28:34 Uhr (Europe/Vienna). Ein aktuelles Opel Combo XL-Inserat nennt sieben Sitze, aber keine ISOFIX-Ausstattung oder Anzahl; ein Ford-Angebot nennt fünf Sitze. Beide damit nicht qualifiziert. Gebrauchtwagenfilter am Prüftag neu berechnet: Erstzulassung höchstens zwei Jahre und maximal 50.000 km. Lücke: 10 passende 7-Sitzer.",
   "offers": [],
   "staleReferences": [
     {
