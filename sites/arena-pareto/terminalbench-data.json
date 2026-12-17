@@ -1,12 +1,12 @@
 {
   "benchmark": "Terminal-Bench 4.1",
-  "source": "https://www.tbench.ai/?view=pareto",
-  "boardDate": "2026-12-04",
-  "capturedAt": "2026-12-04",
+  "source": "https://www.tbench.ai/?version=4.1",
+  "boardDate": "2026-12-17",
+  "capturedAt": "2026-12-17",
   "sourceCostUnit": "USD thousands, rounded to one decimal",
   "records": [
     {
-      "id": "tb-01",
+      "id": "tb-current-01",
       "rank": 1,
       "model": "Copilot Fusion",
       "agent": "GitHub Copilot",
@@ -18,7 +18,7 @@
       "costK": 2
     },
     {
-      "id": "tb-astra-63",
+      "id": "tb-current-02",
       "rank": 2,
       "model": "GPT-6.3 Astra",
       "agent": "Codex",
@@ -30,7 +30,7 @@
       "costK": 1.7
     },
     {
-      "id": "tb-02",
+      "id": "tb-current-03",
       "rank": 3,
       "model": "Opus 5.5",
       "agent": "Claude Code",
@@ -42,7 +42,7 @@
       "costK": 4.7
     },
     {
-      "id": "tb-03",
+      "id": "tb-current-04",
       "rank": 3,
       "model": "Fable 5.2",
       "agent": "Claude Code",
@@ -54,7 +54,7 @@
       "costK": 16.5
     },
     {
-      "id": "tb-04",
+      "id": "tb-current-05",
       "rank": 5,
       "model": "Gemini 4 Carbon",
       "agent": "Antigravity CLI",
@@ -66,7 +66,7 @@
       "costK": 1.4
     },
     {
-      "id": "tb-05",
+      "id": "tb-current-06",
       "rank": 6,
       "model": "Sonnet 5.5",
       "agent": "Claude Code",
@@ -78,7 +78,7 @@
       "costK": 7.3
     },
     {
-      "id": "tb-06",
+      "id": "tb-current-07",
       "rank": 7,
       "model": "GPT-6.2 Astra",
       "agent": "Codex",
@@ -90,7 +90,7 @@
       "costK": 1.4
     },
     {
-      "id": "tb-07",
+      "id": "tb-current-08",
       "rank": 8,
       "model": "GPT-6.2 Sol",
       "agent": "Codex",
@@ -102,7 +102,7 @@
       "costK": 0.3
     },
     {
-      "id": "tb-08",
+      "id": "tb-current-09",
       "rank": 9,
       "model": "Gemini 4 Neon",
       "agent": "Antigravity CLI",
@@ -114,7 +114,7 @@
       "costK": 1.9
     },
     {
-      "id": "tb-09",
+      "id": "tb-current-10",
       "rank": 10,
       "model": "GPT-6.1 Sol",
       "agent": "Codex",
@@ -126,7 +126,7 @@
       "costK": 0.6
     },
     {
-      "id": "tb-10",
+      "id": "tb-current-11",
       "rank": 11,
       "model": "GPT-6 Astra",
       "agent": "Codex",
@@ -138,7 +138,7 @@
       "costK": 3.3
     },
     {
-      "id": "tb-11",
+      "id": "tb-current-12",
       "rank": 12,
       "model": "Kimi K3.1 Pro",
       "agent": "Claude Code",
@@ -150,7 +150,7 @@
       "costK": 1.1
     },
     {
-      "id": "tb-12",
+      "id": "tb-current-13",
       "rank": 13,
       "model": "Fable 5.1",
       "agent": "Claude Code",
@@ -162,8 +162,20 @@
       "costK": 4.9
     },
     {
-      "id": "tb-13",
+      "id": "tb-current-14",
       "rank": 14,
+      "model": "DeepSeek V4.1 Flash 1214",
+      "agent": "Claude Code",
+      "effort": "max",
+      "score": 57,
+      "ci95": 3.6,
+      "releaseDate": "Dec 14, 2026",
+      "tokensB": 11,
+      "costK": 0.1
+    },
+    {
+      "id": "tb-current-15",
+      "rank": 15,
       "model": "Gemini 4 Hydrogen",
       "agent": "Antigravity CLI",
       "effort": "high",
@@ -174,8 +186,8 @@
       "costK": 0.8
     },
     {
-      "id": "tb-14",
-      "rank": 15,
+      "id": "tb-current-16",
+      "rank": 16,
       "model": "Gemini 4 Argon",
       "agent": "Antigravity CLI",
       "effort": "high",
@@ -186,8 +198,8 @@
       "costK": 1.1
     },
     {
-      "id": "tb-15",
-      "rank": 16,
+      "id": "tb-current-17",
+      "rank": 17,
       "model": "Opus 5",
       "agent": "Claude Code",
       "effort": "xhigh",
@@ -198,8 +210,8 @@
       "costK": 6.1
     },
     {
-      "id": "tb-16",
-      "rank": 16,
+      "id": "tb-current-18",
+      "rank": 17,
       "model": "GPT-6.1 Terra",
       "agent": "Codex",
       "effort": "max",
@@ -210,8 +222,8 @@
       "costK": 0.9
     },
     {
-      "id": "tb-17",
-      "rank": 18,
+      "id": "tb-current-19",
+      "rank": 19,
       "model": "GPT-6 Sol",
       "agent": "Codex",
       "effort": "max",
@@ -222,8 +234,20 @@
       "costK": 1.5
     },
     {
-      "id": "tb-18",
-      "rank": 19,
+      "id": "tb-current-20",
+      "rank": 20,
+      "model": "Muse Ember 1.1",
+      "agent": "Muse Code",
+      "effort": "xhigh",
+      "score": 47.3,
+      "ci95": 3.6,
+      "releaseDate": "Dec 7, 2026",
+      "tokensB": 4.9,
+      "costK": 0
+    },
+    {
+      "id": "tb-current-21",
+      "rank": 21,
       "model": "Muse Wonder",
       "agent": "Muse Code",
       "effort": "xhigh",
@@ -234,8 +258,8 @@
       "costK": 2.5
     },
     {
-      "id": "tb-qwen4-max",
-      "rank": 20,
+      "id": "tb-current-22",
+      "rank": 22,
       "model": "Qwen4 Max",
       "agent": "mini-swe-agent",
       "effort": "xhigh",
@@ -246,8 +270,8 @@
       "costK": 1.3
     },
     {
-      "id": "tb-19",
-      "rank": 21,
+      "id": "tb-current-23",
+      "rank": 23,
       "model": "Fable 5",
       "agent": "Claude Code",
       "effort": "max",
@@ -258,8 +282,8 @@
       "costK": 7.3
     },
     {
-      "id": "tb-glm54",
-      "rank": 22,
+      "id": "tb-current-24",
+      "rank": 24,
       "model": "GLM 5.4",
       "agent": "Claude Code",
       "effort": "max",
@@ -270,8 +294,8 @@
       "costK": 1.5
     },
     {
-      "id": "tb-20",
-      "rank": 23,
+      "id": "tb-current-25",
+      "rank": 25,
       "model": "GLM-5.3",
       "agent": "Claude Code",
       "effort": "max",
@@ -282,8 +306,8 @@
       "costK": 2.7
     },
     {
-      "id": "tb-21",
-      "rank": 24,
+      "id": "tb-current-26",
+      "rank": 26,
       "model": "Haiku 5.5",
       "agent": "Claude Code",
       "effort": "max",
@@ -294,8 +318,8 @@
       "costK": 1
     },
     {
-      "id": "tb-22",
-      "rank": 25,
+      "id": "tb-current-27",
+      "rank": 27,
       "model": "Grok 4.7",
       "agent": "Grok Build",
       "effort": "xhigh",
@@ -306,8 +330,8 @@
       "costK": 3.7
     },
     {
-      "id": "tb-23",
-      "rank": 26,
+      "id": "tb-current-28",
+      "rank": 28,
       "model": "GPT-5.6 Sol",
       "agent": "Codex",
       "effort": "max",
@@ -318,8 +342,8 @@
       "costK": 2.5
     },
     {
-      "id": "tb-24",
-      "rank": 26,
+      "id": "tb-current-29",
+      "rank": 28,
       "model": "DeepSeek V4.1 Flash 1017",
       "agent": "Claude Code",
       "effort": "max",
@@ -330,8 +354,8 @@
       "costK": 0.2
     },
     {
-      "id": "tb-25",
-      "rank": 28,
+      "id": "tb-current-30",
+      "rank": 30,
       "model": "Hy4",
       "agent": "Claude Code",
       "effort": "max",
@@ -342,8 +366,8 @@
       "costK": 0.3
     },
     {
-      "id": "tb-26",
-      "rank": 29,
+      "id": "tb-current-31",
+      "rank": 31,
       "model": "GLM-5.3-Flash",
       "agent": "Claude Code",
       "effort": "max",
@@ -354,8 +378,20 @@
       "costK": 0.4
     },
     {
-      "id": "tb-27",
-      "rank": 30,
+      "id": "tb-current-32",
+      "rank": 32,
+      "model": "Amazon Ergo 1.0",
+      "agent": "mini-swe-agent",
+      "effort": "max",
+      "score": 33.9,
+      "ci95": 3.8,
+      "releaseDate": "Dec 1, 2026",
+      "tokensB": 25.1,
+      "costK": 1.7
+    },
+    {
+      "id": "tb-current-33",
+      "rank": 33,
       "model": "Muse Ember",
       "agent": "Muse Code",
       "effort": "xhigh",
@@ -366,8 +402,8 @@
       "costK": 0.2
     },
     {
-      "id": "tb-28",
-      "rank": 31,
+      "id": "tb-current-34",
+      "rank": 34,
       "model": "Mistral Large 4",
       "agent": "Claude Code",
       "effort": "max",
@@ -378,8 +414,8 @@
       "costK": 0.7
     },
     {
-      "id": "tb-29",
-      "rank": 32,
+      "id": "tb-current-35",
+      "rank": 35,
       "model": "Qwen3.8-Max-0902",
       "agent": "Claude Code",
       "effort": "max",
@@ -390,8 +426,8 @@
       "costK": 4.6
     },
     {
-      "id": "tb-30",
-      "rank": 32,
+      "id": "tb-current-36",
+      "rank": 35,
       "model": "MiMo V2.6 Pro",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -402,8 +438,8 @@
       "costK": 0.3
     },
     {
-      "id": "tb-31",
-      "rank": 34,
+      "id": "tb-current-37",
+      "rank": 37,
       "model": "Opus 4.8",
       "agent": "Claude Code",
       "effort": "max",
@@ -414,8 +450,8 @@
       "costK": 6.5
     },
     {
-      "id": "tb-32",
-      "rank": 35,
+      "id": "tb-current-38",
+      "rank": 38,
       "model": "Kimi K3",
       "agent": "Claude Code",
       "effort": "max",
@@ -426,8 +462,8 @@
       "costK": 1.9
     },
     {
-      "id": "tb-33",
-      "rank": 36,
+      "id": "tb-current-39",
+      "rank": 39,
       "model": "Ember-1",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -438,8 +474,8 @@
       "costK": 4.7
     },
     {
-      "id": "tb-34",
-      "rank": 37,
+      "id": "tb-current-40",
+      "rank": 40,
       "model": "GPT-5.6 Terra",
       "agent": "Codex",
       "effort": "max",
@@ -450,8 +486,8 @@
       "costK": 1.7
     },
     {
-      "id": "tb-35",
-      "rank": 38,
+      "id": "tb-current-41",
+      "rank": 41,
       "model": "Grok 4.6",
       "agent": "Grok Build",
       "effort": "high",
@@ -462,8 +498,8 @@
       "costK": 3.6
     },
     {
-      "id": "tb-36",
-      "rank": 39,
+      "id": "tb-current-42",
+      "rank": 42,
       "model": "Hy4 Preview",
       "agent": "Claude Code",
       "effort": "max",
@@ -474,8 +510,8 @@
       "costK": 0.7
     },
     {
-      "id": "tb-37",
-      "rank": 40,
+      "id": "tb-current-43",
+      "rank": 43,
       "model": "Gemini 3.8 Flash",
       "agent": "mini-SWE-agent",
       "effort": "high",
@@ -486,8 +522,8 @@
       "costK": 1.8
     },
     {
-      "id": "tb-38",
-      "rank": 41,
+      "id": "tb-current-44",
+      "rank": 44,
       "model": "GPT-5.6 Luna",
       "agent": "Codex",
       "effort": "max",
@@ -498,8 +534,8 @@
       "costK": 0.3
     },
     {
-      "id": "tb-39",
-      "rank": 42,
+      "id": "tb-current-45",
+      "rank": 45,
       "model": "MiMo V2.6 Flash",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -510,8 +546,8 @@
       "costK": 0.2
     },
     {
-      "id": "tb-40",
-      "rank": 43,
+      "id": "tb-current-46",
+      "rank": 46,
       "model": "GPT-6 Luna",
       "agent": "Codex",
       "effort": "max",
@@ -522,8 +558,8 @@
       "costK": 0.1
     },
     {
-      "id": "tb-41",
-      "rank": 44,
+      "id": "tb-current-47",
+      "rank": 47,
       "model": "Muse Spark 1.3",
       "agent": "Muse Code",
       "effort": "xhigh",
@@ -534,8 +570,8 @@
       "costK": null
     },
     {
-      "id": "tb-42",
-      "rank": 45,
+      "id": "tb-current-48",
+      "rank": 48,
       "model": "Inkling Small 2",
       "agent": "mini-swe-agent",
       "effort": "xhigh",
@@ -546,8 +582,8 @@
       "costK": 1
     },
     {
-      "id": "tb-43",
-      "rank": 46,
+      "id": "tb-current-49",
+      "rank": 49,
       "model": "Gemini 3.7 Flash",
       "agent": "mini-SWE-agent",
       "effort": "high",
@@ -558,8 +594,8 @@
       "costK": 1.3
     },
     {
-      "id": "tb-44",
-      "rank": 46,
+      "id": "tb-current-50",
+      "rank": 49,
       "model": "Grok 4.5",
       "agent": "Grok Build",
       "effort": "high",
@@ -570,8 +606,8 @@
       "costK": 2.1
     },
     {
-      "id": "tb-45",
-      "rank": 48,
+      "id": "tb-current-51",
+      "rank": 51,
       "model": "Sonnet 5",
       "agent": "Claude Code",
       "effort": "max",
@@ -582,8 +618,8 @@
       "costK": 9.6
     },
     {
-      "id": "tb-46",
-      "rank": 49,
+      "id": "tb-current-52",
+      "rank": 52,
       "model": "Hy4 Flash",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -594,8 +630,8 @@
       "costK": 0
     },
     {
-      "id": "tb-47",
-      "rank": 50,
+      "id": "tb-current-53",
+      "rank": 53,
       "model": "MiniMax M3",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -606,8 +642,8 @@
       "costK": 1.1
     },
     {
-      "id": "tb-48",
-      "rank": 51,
+      "id": "tb-current-54",
+      "rank": 54,
       "model": "DeepSeek V4 Pro 0813",
       "agent": "Claude Code",
       "effort": "max",
@@ -618,8 +654,8 @@
       "costK": 0.7
     },
     {
-      "id": "tb-49",
-      "rank": 52,
+      "id": "tb-current-55",
+      "rank": 55,
       "model": "Beam 1.0",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -630,8 +666,8 @@
       "costK": 0.2
     },
     {
-      "id": "tb-50",
-      "rank": 53,
+      "id": "tb-current-56",
+      "rank": 56,
       "model": "Gemini 3.1 Pro",
       "agent": "Antigravity CLI",
       "effort": "high",
@@ -642,8 +678,8 @@
       "costK": 3.7
     },
     {
-      "id": "tb-51",
-      "rank": 54,
+      "id": "tb-current-57",
+      "rank": 57,
       "model": "GPT-5.4 Mini",
       "agent": "Codex",
       "effort": "xhigh",
@@ -654,8 +690,8 @@
       "costK": 0.7
     },
     {
-      "id": "tb-52",
-      "rank": 55,
+      "id": "tb-current-58",
+      "rank": 58,
       "model": "Inkling Small",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -666,8 +702,8 @@
       "costK": 0
     },
     {
-      "id": "tb-53",
-      "rank": 56,
+      "id": "tb-current-59",
+      "rank": 59,
       "model": "Nemotron 3.5 Super VL",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -678,8 +714,8 @@
       "costK": 0.2
     },
     {
-      "id": "tb-54",
-      "rank": 57,
+      "id": "tb-current-60",
+      "rank": 60,
       "model": "Inkling",
       "agent": "mini-swe-agent",
       "effort": "none",
@@ -688,25 +724,8 @@
       "releaseDate": "Jul 17, 2026",
       "tokensB": 1.4,
       "costK": 1
-    },
-    {
-      "id": "deepseek-1214-reported",
-      "rank": null,
-      "model": "DeepSeek V4.1 Flash 1214",
-      "agent": "Claude Code",
-      "effort": "not reported",
-      "score": 61.1,
-      "ci95": null,
-      "releaseDate": "Dec 14, 2026",
-      "tokensB": null,
-      "costK": null,
-      "sourceNote": "DeepSeek-reported · unranked; task cost unavailable"
     }
   ],
-  "astra63Update": {
-    "capturedAt": "2026-12-12",
-    "source": "https://www.tbench.ai/?_bhlid=66a2a32d1b89b873240ec6eb38fcb388db25967d",
-    "note": "GPT-6.3 Astra added to December 4 snapshot; other rows retained, ranks shifted."
-  },
-  "reportedResultsCheckedAt": "2026-12-15"
+  "reportedResultsCheckedAt": "2026-12-15",
+  "sourceChecked": "2026-12-17"
 }

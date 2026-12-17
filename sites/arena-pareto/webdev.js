@@ -156,7 +156,7 @@
     frontier=latest?data.slice():snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
     if(!latest&&frontier.length!==snapshot.sourceFrontier.length)throw new Error("The source frontier could not be matched to the snapshot.");
     placements=positionLabels(plotted);drawScene();renderChips();renderRows();initial();
-    $("webdev-snapshot").textContent=latest?"Frontier checked December 15, 2026 · 13 models · WebDev board dated December 13":`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
+    $("webdev-snapshot").textContent=latest?"13 frontier models · WebDev board dated December 15, 2026 · checked December 17":`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
     }
     picker.addEventListener("change",refresh);refresh();
     new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);

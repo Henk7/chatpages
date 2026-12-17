@@ -1,9 +1,9 @@
 {
   "benchmark": "LiveBench 2.0",
   "source": "https://livebench.ai/#/",
-  "releaseDate": "2026-11-06",
-  "lastUpdated": "2026-11-11",
-  "capturedAt": "2026-12-15",
+  "releaseDate": "2026-12-16",
+  "lastUpdated": "2026-12-16",
+  "capturedAt": "2026-12-17",
   "scoreLabel": "Overall",
   "scoreAxisLabel": "Overall score",
   "scoreDigits": 1,
@@ -34,7 +34,7 @@
   ],
   "initialCost": 1,
   "initialScore": 65,
-  "status": "LiveBench 2.0 · official leaderboard checked December 15, 2026 · 48 models",
+  "status": "LiveBench 2.0 · release December 16, 2026 · DeepSeek Flash 1214 refreshed Dec 16 · other rows retain the earlier snapshot",
   "records": [
     {
       "id": "live-01",
@@ -167,10 +167,12 @@
     {
       "id": "live-deepseek-v4-1-flash-1214",
       "model": "DeepSeek V4.1 Flash 1214",
-      "score": 72.6,
-      "cost": 0.151,
+      "score": 70.2,
+      "cost": 0.161,
       "agent": "LiveBench 2.0",
-      "rank": 17
+      "rank": null,
+      "scoreCapturedAt": "2026-12-16",
+      "costCapturedAt": "2026-12-16"
     },
     {
       "id": "live-15",

@@ -46,7 +46,7 @@
     }
     function positionLabels(items) {
       const result = new Map(), occupied = [], height = 68, gap = 10;
-      const ordered = [...items].sort((a,b) => Number(onFrontier(b)) - Number(onFrontier(a)) || a.rank - b.rank);
+      const ordered = [...items].sort((a,b) => Number(onFrontier(b)) - Number(onFrontier(a)) || (Number.isFinite(a.rank)?a.rank:Infinity) - (Number.isFinite(b.rank)?b.rank:Infinity));
       for (const item of ordered) {
         const px = xPos(item.cost), py = yPos(item.score), width = Math.max(260,104 + item.model.length * 15);
         const xs = [px+25,px-width-25,px+260,px-width-260,px+570,px-width-570];
@@ -130,13 +130,14 @@
     function renderRows() {
       const query=$("search").value.trim().toLocaleLowerCase(),sort=$("sort").value;
       let rows=data.filter(record=>(!tableFrontier||onFrontier(record))&&(record.model.toLocaleLowerCase().includes(query)||(record.agent||"").toLocaleLowerCase().includes(query)||(record.release||"").toLocaleLowerCase().includes(query)||brandFor(record.model).name.toLocaleLowerCase().includes(query)));
-      if(sort==="score") rows.sort((a,b)=>(snapshot.lower ? a.score-b.score : b.score-a.score)||a.rank-b.rank);
-      else if(sort==="cost") rows.sort((a,b)=>a.cost-b.cost||(snapshot.lower ? a.score-b.score : b.score-a.score)||a.rank-b.rank);
-      else rows.sort((a,b)=>a.rank-b.rank||(snapshot.lower ? a.score-b.score : b.score-a.score));
+      const rankOrder=(a,b)=>(Number.isFinite(a.rank)?a.rank:Infinity)-(Number.isFinite(b.rank)?b.rank:Infinity);
+      if(sort==="score") rows.sort((a,b)=>(snapshot.lower ? a.score-b.score : b.score-a.score)||rankOrder(a,b));
+      else if(sort==="cost") rows.sort((a,b)=>a.cost-b.cost||(snapshot.lower ? a.score-b.score : b.score-a.score)||rankOrder(a,b));
+      else rows.sort((a,b)=>rankOrder(a,b)||(snapshot.lower ? a.score-b.score : b.score-a.score));
       const body=$("rows");body.replaceChildren();
       for(const record of rows) {
         const tr=document.createElement("tr"),rank=document.createElement("td"),name=document.createElement("td"),score=document.createElement("td"),cost=document.createElement("td");
-        rank.className="rank-cell";rank.textContent=record.rank;
+        rank.className="rank-cell";rank.textContent=Number.isFinite(record.rank)?record.rank:"—";
         name.className="model-cell";name.append(document.createTextNode(record.model+" "));
         if(onFrontier(record)){const badge=document.createElement("span");badge.className="frontier-pill";badge.textContent="FRONTIER*";name.append(badge);}
         const subtitle=document.createElement("span");subtitle.className="model-small";subtitle.textContent=brandFor(record.model).name+(record.agent?" · "+record.agent:"")+(record.release?" · "+record.release:"");name.append(subtitle);
@@ -173,7 +174,7 @@
     $("search").addEventListener("input",renderRows);
     $("sort").addEventListener("change",renderRows);
     $("frontier-toggle").addEventListener("click",event=>{tableFrontier=!tableFrontier;event.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-    (supplied ? Promise.resolve(supplied) : fetch("./"+file+(file==="livebench-data.json"?"?v=20261215a":"?v=20261202a")).then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();})).then(result=>{
+    (supplied ? Promise.resolve(supplied) : fetch("./"+file+(file==="livebench-data.json"?"?v=20261217a":"?v=20261202a")).then(response=>{if(!response.ok)throw new Error(prefix+" snapshot could not load.");return response.json();})).then(result=>{
       snapshot=result;
       if(supplied) Object.assign(scene,{minScore:snapshot.minScore,maxScore:snapshot.maxScore});
       scene.minCost=snapshot.minCost;scene.maxCost=snapshot.maxCost;scene.minLog=Math.log10(scene.minCost);scene.maxLog=Math.log10(scene.maxCost);

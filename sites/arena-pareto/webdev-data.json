@@ -1169,8 +1169,8 @@
     {
       "model": "GPT-6.3 Astra (Max)",
       "rank": 1,
-      "score": 1951,
-      "cost": 9.4
+      "score": 1949,
+      "cost": 9.43
     },
     {
       "model": "Claude Opus 5.5 (Max)",
@@ -1181,8 +1181,8 @@
     {
       "model": "GPT-6.2 Astra (Max)",
       "rank": 4,
-      "score": 1774,
-      "cost": 5.45
+      "score": 1776,
+      "cost": 5.44
     },
     {
       "model": "Claude Sonnet 5.5 (xHigh)",
@@ -1193,62 +1193,66 @@
     {
       "model": "Gemini 4 Neon (xHigh)",
       "rank": 8,
-      "score": 1757,
+      "score": 1758,
       "cost": 2.44
     },
     {
       "model": "GPT-6.2 Sol (Max)",
       "rank": 9,
-      "score": 1754,
-      "cost": 1.48
-    },
-    {
-      "model": "MiniMax-M4",
-      "rank": 13,
-      "score": 1733,
-      "cost": 1.05
+      "score": 1755,
+      "cost": 1.49
     },
     {
       "model": "MAI-Code-2.1",
-      "rank": 14,
-      "score": 1726,
-      "cost": 0.34
+      "rank": 13,
+      "score": 1737,
+      "cost": 0.36
+    },
+    {
+      "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
+      "rank": 17,
+      "score": 1710,
+      "cost": 0.19
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
-      "rank": 28,
+      "rank": 30,
       "score": 1656,
       "cost": 0.11
     },
     {
       "model": "Muse Ember 1.1 (Max)",
-      "rank": 31,
-      "score": 1646,
+      "rank": 33,
+      "score": 1645,
       "cost": 0.03
     },
     {
       "model": "Hy4 Flash",
-      "rank": 59,
-      "score": 1577,
+      "rank": 61,
+      "score": 1578,
       "cost": 0.02
     },
     {
       "model": "Gemma 4 31B",
-      "rank": 131,
+      "rank": 133,
       "score": 1371,
       "cost": 0.01
     },
     {
       "model": "Granite 4.1 8B",
-      "rank": 167,
-      "score": 1194,
+      "rank": 168,
+      "score": 1193,
       "cost": 0.01
     }
   ],
-  "latestCheckedAt": "2026-12-15",
+  "latestCheckedAt": "2026-12-17",
   "autoEval": {
     "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
-    "status": "AutoEval; no verified median task cost",
-    "source": "https://arena.ai/leaderboard/code/webdev?autoevalScroll=deepseek-v4.1-flash-20261214-max-tp2u"
-  }
+    "status": "Now ranked on the WebDev leaderboard",
+    "rank": 17,
+    "score": 1710,
+    "cost": 0.19,
+    "source": "https://arena.ai/leaderboard/code/webdev/models/deepseek-v4.1-flash-20261214-max-tp2u"
+  },
+  "latestBoardDate": "December 15, 2026"
 }
