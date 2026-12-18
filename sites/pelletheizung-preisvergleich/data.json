@@ -57,10 +57,10 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Am 2026-12-11 erneut geprüft: eBay-Artikel 116168297373 ist nicht verlässlich abrufbar; aktueller Preis/Bestand nicht bestätigt. Letzter gespeicherter Preis 6.072,00 € vom 2026-11-19; keine neue Verlaufzeile.",
+      "source_note": "eBay-Artikel 116168297373 am 18.12.2026 erneut geprüft, aber der Artikel ließ sich nicht verlässlich öffnen; Preis und Bestand bleiben unbestätigt. Letzter gespeicherter Wert 6.072 € vom 19.11.2026; kein neuer Verlaufspunkt.",
       "tank": "Pelletlager zusätzlich nötig",
       "lambda_": "",
-      "verified_date": "2026-12-11",
+      "verified_date": "2026-12-18",
       "history": [
         {
           "date": "2026-11-19",
@@ -70,7 +70,7 @@
       ],
       "price_status": "unbestätigt",
       "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis/Bestand am 2026-12-11 nicht zuverlässig direkt verifiziert.",
+      "availability": "Aktueller Artikelpreis/Bestand am 18.12.2026 nicht zuverlässig direkt verifiziert. Letzter gespeicherter Preis: € 6.072,00 vom 2026-11-19.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -91,10 +91,10 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Am 2026-12-11 erneut geprüft: eBay-Artikel 126463283564 ist nicht verlässlich abrufbar; aktueller Preis/Bestand nicht bestätigt. Letzter gespeicherter Preis 6.047,00 € vom 2026-11-19; keine neue Verlaufzeile.",
+      "source_note": "eBay-Artikel 126463283564 am 18.12.2026 erneut geprüft, aber der Artikel ließ sich nicht verlässlich öffnen; Preis und Bestand bleiben unbestätigt. Letzter gespeicherter Wert 6.047 € vom 19.11.2026; kein neuer Verlaufspunkt.",
       "tank": "Pelletlager zusätzlich nötig",
       "lambda_": "",
-      "verified_date": "2026-12-11",
+      "verified_date": "2026-12-18",
       "history": [
         {
           "date": "2026-11-19",
@@ -104,7 +104,7 @@
       ],
       "price_status": "unbestätigt",
       "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis/Bestand am 2026-12-11 nicht zuverlässig direkt verifiziert.",
+      "availability": "Aktueller Artikelpreis/Bestand am 18.12.2026 nicht zuverlässig direkt verifiziert. Letzter gespeicherter Preis: € 6.047,00 vom 2026-11-19.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -496,10 +496,10 @@
       "puffer": "own",
       "buffer_price": 2300.4,
       "starting": false,
-      "source_note": "Am 2026-12-11 erneut geprüft: vorhanden ist nur eine alte Hersteller-Preisliste mit Stand 12/2023; aktueller Hersteller-/Händlerpreis nicht bestätigt. Letzter gespeicherter Preis 17.073,60 € vom 2026-11-19; keine neue Verlaufzeile.",
+      "source_note": "Am 18.12.2026 aktuelle Hersteller-/Händlerangebote geprüft; die einzige gefundene Preisliste ist von 12/2023. 17.073,60 € bleiben ein historischer, unbestätigter Wert vom 19.11.2026; kein neuer Verlaufspunkt.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-12-11",
+      "verified_date": "2026-12-18",
       "history": [
         {
           "date": "2026-11-19",
@@ -509,7 +509,7 @@
       ],
       "price_status": "unbestätigt",
       "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis/Bestand am 2026-12-11 nicht zuverlässig direkt verifiziert.",
+      "availability": "Aktueller Artikelpreis/Bestand am 18.12.2026 nicht zuverlässig direkt verifiziert. Letzter gespeicherter Preis: € 17.073,60 vom 2026-11-19.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -530,10 +530,10 @@
       "puffer": "add",
       "buffer_price": 1060.8,
       "starting": false,
-      "source_note": "Am 2026-12-11 erneut geprüft: aktuelle Deltastav-Preis-/Bestandsangabe nicht belastbar abrufbar. Letzter gespeicherter Preis 6.110,64 € vom 2026-11-19; keine neue Verlaufzeile.",
+      "source_note": "Deltastav-Artikel am 18.12.2026 erneut geprüft; aktuelle Preis-/Bestandsangabe nicht belastbar abrufbar. Letzter gespeicherter Wert 6.110,64 € vom 19.11.2026; kein neuer Verlaufspunkt.",
       "tank": "",
       "lambda_": "ja",
-      "verified_date": "2026-12-11",
+      "verified_date": "2026-12-18",
       "history": [
         {
           "date": "2026-11-19",
@@ -543,7 +543,7 @@
       ],
       "price_status": "unbestätigt",
       "last_price_date": "2026-11-19",
-      "availability": "Aktueller Artikelpreis/Bestand am 2026-12-11 nicht zuverlässig direkt verifiziert.",
+      "availability": "Aktueller Artikelpreis/Bestand am 18.12.2026 nicht zuverlässig direkt verifiziert. Letzter gespeicherter Preis: € 6.110,64 vom 2026-11-19.",
       "filter": "Im konkret verlinkten Angebot nicht ausgewiesen."
     },
     {
@@ -703,10 +703,10 @@
       "puffer": "select",
       "buffer_price": null,
       "starting": true,
-      "source_note": "Heizprofishop-Direktseite am 11.12.2026 geprüft: Ab-Preis 6.230,40 € inkl. 20 % AT-USt.; gegenüber dem gespeicherten Stand 5.997,00 € um 233,40 € höher. Ab-Preis, keine eindeutig festgelegte konkrete Puffer-/Zusatzkonfiguration.",
+      "source_note": "Willhaben-/Marktplatzanzeige am 18.12.2026 geprüft: dort wird nur gerundet „6.230 €“ angezeigt; der exakte Centpreis von 6.230,40 € und die konkrete Speicher-/Zubehörvariante konnten heute nicht direkt beim Verkäufer bestätigt werden. Letzter präziser Preisstand 6.230,40 € vom 11.12.2026; kein neuer Verlaufspunkt.",
       "tank": "",
       "lambda_": "",
-      "verified_date": "2026-12-11",
+      "verified_date": "2026-12-18",
       "history": [
         {
           "date": "2026-11-19",
@@ -729,12 +729,12 @@
           "type": "Ab-Preis"
         }
       ],
-      "availability": "Sofort verfügbar; Lieferzeit 1–5 Werktage laut Händler (Österreich).",
+      "availability": "Inserat/Preisbeispiel auffindbar, aber exakte Variante und Centpreis am 18.12.2026 nicht unabhängig bestätigt; vor Bestellung anfragen.",
       "filter": "Kein Abgas-/Feinstaubfilter im konkreten Angebot ausgewiesen.",
       "buffer_details": "KHT-Hygienepuffer wählbar 800 oder 1.000 l; tatsächlicher Wasserinhalt und Aufpreis je Variante nicht ausgewiesen.",
       "source_url": "https://www.heizprofishop.at/Pelletkessel-Komplettpaket-Hygiene-PKO25B-25kW-135kg",
       "last_price_date": "2026-12-11",
-      "price_status": "aktuell geprüft",
+      "price_status": "unbestätigt",
       "buffer": "select"
     },
     {
@@ -1679,10 +1679,10 @@
       "tank": "105-kg-Behälter; Nachfüll-/Lagerentnahmemodus im Inserat nicht vollständig beschrieben.",
       "lambda_": "",
       "filter": "Im Inserat nicht ausgewiesen.",
-      "availability": "Aktueller Artikelpreis/Bestand am 2026-12-11 nicht zuverlässig direkt verifiziert.",
+      "availability": "Aktueller Artikelpreis/Bestand am 18.12.2026 nicht zuverlässig direkt verifiziert. Letzter gespeicherter Preis: € 3.550,00 vom 2026-12-04.",
       "buffer_details": "Puffer nicht enthalten; 1.000-l-Referenzspeicher separat addiert.",
-      "source_note": "Am 2026-12-11 erneut geprüft: Willhaben-Direktseite nicht zuverlässig abrufbar; früher genannter 3.550-€-Preis und Bestand heute nicht bestätigt. Letzter gespeicherter Preis 3.550,00 € vom 2026-12-04; keine neue Verlaufzeile.",
-      "verified_date": "2026-12-11",
+      "source_note": "Willhaben-Direktseite am 18.12.2026 nicht zuverlässig abrufbar; aktueller 24-kW-Preis und Bestand bleiben unbestätigt. Letzter gespeicherter Wert 3.550 € vom 04.12.2026; kein neuer Verlaufspunkt.",
+      "verified_date": "2026-12-18",
       "last_price_date": "2026-12-04",
       "price_status": "unbestätigt",
       "history": [
@@ -1759,10 +1759,10 @@
       "tank": "Pelletlager-/Behältervariante im Angebot nicht präzisiert.",
       "lambda_": "",
       "filter": "Im Angebot nicht ausgewiesen.",
-      "availability": "Aktueller Artikelpreis/Bestand am 2026-12-11 nicht zuverlässig direkt verifiziert.",
+      "availability": "Aktueller Artikelpreis/Bestand am 18.12.2026 nicht zuverlässig direkt verifiziert. Letzter gespeicherter Preis: € 7.910,00 vom 2026-12-04.",
       "buffer_details": "Unitrading-Puffer 1.000 l Nenninhalt; tatsächlicher Wasserinhalt im Angebot nicht angegeben.",
-      "source_note": "Am 2026-12-11 erneut geprüft: Direkte Produktseite ist nicht erreichbar und Such-/Marktplatztreffer ordnen unterschiedliche Preise/Varianten zu. Letzter gespeicherter Preis 7.910,00 € vom 2026-12-04; keine neue Verlaufzeile.",
-      "verified_date": "2026-12-11",
+      "source_note": "Direkte Produktseite am 18.12.2026 nicht verlässlich erreichbar; Preis/Variante und Bestand nicht bestätigt. Letzter gespeicherter Wert 7.910 € vom 04.12.2026; kein neuer Verlaufspunkt.",
+      "verified_date": "2026-12-18",
       "last_price_date": "2026-12-04",
       "price_status": "unbestätigt",
       "history": [
