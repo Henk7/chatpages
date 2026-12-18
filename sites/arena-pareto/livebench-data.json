@@ -3,7 +3,7 @@
   "source": "https://livebench.ai/#/",
   "releaseDate": "2026-12-16",
   "lastUpdated": "2026-12-16",
-  "capturedAt": "2026-12-17",
+  "capturedAt": "2026-12-18",
   "scoreLabel": "Overall",
   "scoreAxisLabel": "Overall score",
   "scoreDigits": 1,
@@ -34,7 +34,7 @@
   ],
   "initialCost": 1,
   "initialScore": 65,
-  "status": "LiveBench 2.0 · release December 16, 2026 · DeepSeek Flash 1214 refreshed Dec 16 · other rows retain the earlier snapshot",
+  "status": "LiveBench 2.0 · Mistral 5 Flash checked Dec 18 · DeepSeek Flash 1214 refreshed Dec 16 · other rows retain earlier snapshots",
   "records": [
     {
       "id": "live-01",
@@ -421,6 +421,14 @@
       "score": 32.4,
       "cost": 0.218,
       "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-mistral-5-flash-preview",
+      "model": "Mistral 5 Flash (Preview)",
+      "score": 70,
+      "cost": 0.197,
+      "agent": "LiveBench 2.0",
+      "date": "2026-12-18"
     }
   ]
 }
