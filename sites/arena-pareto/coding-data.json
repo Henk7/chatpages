@@ -565,6 +565,14 @@
       "cost": 0.24,
       "costCapturedAt": "2026-12-15",
       "scoreCapturedAt": "2026-12-15"
+    },
+    {
+      "rank": 17,
+      "model": "Gemini Helium (xHigh)",
+      "score": 1245,
+      "cost": 2.01,
+      "scoreCapturedAt": "2026-12-18",
+      "costCapturedAt": "2026-12-18"
     }
   ],
   "frontierCapturedAt": "December 15, 2026",
