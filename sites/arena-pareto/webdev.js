@@ -39,8 +39,8 @@
   let pointers=new Map(), dragOrigin=null, pinchDistance=0, pointerMoved=false, tapItem=null, tableFrontier=false;
   const xPos = (n) => scene.left+(Math.log10(n)-scene.minLog)/(scene.maxLog-scene.minLog)*(scene.right-scene.left);
   const yPos = (n) => scene.bottom-(n-scene.minScore)/(scene.maxScore-scene.minScore)*(scene.bottom-scene.top);
-  const onFrontier = (r) => frontier.some((x) => x.rank===r.rank);
-  function showItem(r) {tooltip.textContent=`${r.model} · ${getBrand(r.model).name} · WebDev rank ${r.rank<0?"—":r.rank} · ${r.score.toLocaleString("en-US")} rating · ${costText(r.cost)} per task${onFrontier(r)?" · Arena Pareto frontier":""}`;}
+  const onFrontier = (r) => frontier.some((x) => x.model===r.model);
+  function showItem(r) {tooltip.textContent=`${r.model} · ${getBrand(r.model).name} · WebDev rank ${r.rank<0?"—":r.rank} · ${r.score.toLocaleString("en-US")} rating · ${costText(r.cost)} per task · ${r.captureLabel}${onFrontier(r)?" · Arena Pareto frontier":""}`;}
   function positionLabels(items) {
     const result=new Map(), occupied=[], height=60, gap=10;
     const ordered=[...items].sort((a,b)=>Number(onFrontier(b))-Number(onFrontier(a))||(a.rank<0?100-a.rank:a.rank)-(b.rank<0?100-b.rank:b.rank));
@@ -58,7 +58,7 @@
         if(chosen)break;
       }
       if(!chosen)chosen={x:Math.max(scene.left+5,Math.min(scene.right-width-5,px+25)),y:Math.max(scene.top+5,Math.min(scene.bottom-height-5,py-height/2)),width,height};
-      occupied.push(chosen);result.set(item.rank,chosen);
+      occupied.push(chosen);result.set(item.model,chosen);
     }
     return result;
   }
@@ -79,8 +79,8 @@
     const path=[...frontier].reverse().map(r=>`${xPos(r.cost)},${yPos(r.score)}`).join(" ");
     svg.append(make("polyline",{points:path,fill:"none",stroke:"#a9e45b","stroke-width":8,"stroke-linecap":"round","stroke-linejoin":"round"}));
     for(const r of plotted){
-      const b=getBrand(r.model),box=placements.get(r.rank),px=xPos(r.cost),py=yPos(r.score),active=selected.has(b.name),muted=selected.size>0&&!active;
-      const group=make("g",{class:"model-label webdev-model","data-rank":r.rank,"data-developer":b.name,tabindex:0,role:"button",opacity:muted ? .35 : 1,"aria-label":`${r.model}, ${b.name}, rank ${r.rank<0?"—":r.rank}, rating ${r.score}, ${costText(r.cost)} per task`});
+      const b=getBrand(r.model),box=placements.get(r.model),px=xPos(r.cost),py=yPos(r.score),active=selected.has(b.name),muted=selected.size>0&&!active;
+      const group=make("g",{class:"model-label webdev-model","data-model":r.model,"data-developer":b.name,tabindex:0,role:"button",opacity:muted ? .35 : 1,"aria-label":`${r.model}, ${b.name}, rank ${r.rank<0?"—":r.rank}, rating ${r.score}, ${costText(r.cost)} per task`});
       group.append(make("line",{x1:px,y1:py,x2:Math.max(box.x,Math.min(box.x+box.width,px)),y2:box.y+box.height/2,stroke:"#768990","stroke-width":3}));
       group.append(make("circle",{cx:px,cy:py,r:13,fill:b.color,stroke:onFrontier(r)?"#b7e66b":"#edf3f0","stroke-width":5}));
       group.append(make("rect",{class:"label-bg",x:box.x,y:box.y,width:box.width,height:box.height,rx:11,fill:"#24333a",stroke:onFrontier(r)?"#a9e45b":"#4b5d63","stroke-width":onFrontier(r)?3:2}));
@@ -121,7 +121,7 @@
       const tr=document.createElement("tr"),rank=document.createElement("td"),name=document.createElement("td"),score=document.createElement("td"),cost=document.createElement("td");
       rank.className="rank-cell";rank.textContent=r.rank<0?"—":r.rank;name.className="model-cell";name.append(document.createTextNode(r.model+" "));
       if(onFrontier(r)){const badge=document.createElement("span");badge.className="frontier-pill";badge.textContent="FRONTIER";name.append(badge);}
-      const brand=document.createElement("span");brand.className="model-small";brand.textContent=getBrand(r.model).name;name.append(brand);
+      const brand=document.createElement("span");brand.className="model-small";brand.textContent=getBrand(r.model).name+" · "+r.captureLabel;name.append(brand);
       score.className="number-cell";score.dataset.label="WebDev rating";score.textContent=r.score.toLocaleString("en-US");
       cost.className="number-cell";cost.dataset.label="Median cost / task";cost.textContent=costText(r.cost);tr.append(rank,name,score,cost);body.append(tr);
     }
@@ -138,7 +138,7 @@
   function initial(){dims=metrics();const mobile=dims.width<600,w=mobile?2000:3400,h=w*dims.height/dims.width;view=clamp({x:xPos(mobile?3:1.3)-w/2,y:yPos(1780)-h/2,w,h});display();}
   function zoom(factor,px=dims.width/2,py=dims.height/2){if(!view)return;const ax=view.x+px/dims.width*view.w,ay=view.y+py/dims.height*view.h;view=clamp({x:ax+(view.x-ax)*factor,y:ay+(view.y-ay)*factor,w:view.w*factor,h:view.h*factor});display();}
   function pan(dx,dy,start){view=clamp({...start,x:start.x-dx/dims.width*start.w,y:start.y-dy/dims.height*start.h});display();}
-  function itemAt(e){const n=e.target.closest?.("[data-rank]");return n?data.find(r=>r.rank===Number(n.getAttribute("data-rank"))):null;}
+  function itemAt(e){const n=e.target.closest?.("[data-model]");return n?data.find(r=>r.model===n.getAttribute("data-model")):null;}
   svg.addEventListener("pointerdown",e=>{if(!view)return;e.preventDefault();tapItem=itemAt(e);svg.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});pointerMoved=false;if(pointers.size===1)dragOrigin={x:e.clientX,y:e.clientY,view:{...view}};if(pointers.size===2){const p=[...pointers.values()];pinchDistance=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);dragOrigin=null;}});
   svg.addEventListener("pointermove",e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pointers.size>=2){const p=[...pointers.values()],d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y),rect=svg.getBoundingClientRect();if(pinchDistance&&d){zoom(pinchDistance/d,(p[0].x+p[1].x)/2-rect.left,(p[0].y+p[1].y)/2-rect.top);pointerMoved=true;}pinchDistance=d;}else if(dragOrigin){const dx=e.clientX-dragOrigin.x,dy=e.clientY-dragOrigin.y;if(Math.abs(dx)+Math.abs(dy)>3)pointerMoved=true;if(pointerMoved)pan(dx,dy,dragOrigin.view);}});
   function end(e){const pinching=pointers.size>1;pointers.delete(e.pointerId);if(pointers.size===1){const p=[...pointers.values()][0];dragOrigin={x:p.x,y:p.y,view:{...view}};pinchDistance=0;}else if(!pointers.size){if(!pointerMoved&&!pinching&&tapItem)showItem(tapItem);dragOrigin=null;pinchDistance=0;tapItem=null;}}
@@ -148,15 +148,19 @@
   $("webdev-zoom-in").addEventListener("click",()=>zoom(.72));$("webdev-zoom-out").addEventListener("click",()=>zoom(1.38));$("webdev-zoom-reset").addEventListener("click",()=>{if(view)fit();});
   $("webdev-search").addEventListener("input",renderRows);$("webdev-sort").addEventListener("change",renderRows);
   $("webdev-frontier-toggle").addEventListener("click",e=>{tableFrontier=!tableFrontier;e.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-  fetch("./webdev-data.json?v=20261219-helium").then(r=>{if(!r.ok)throw new Error("WebDev snapshot could not load.");return r.json();}).then(snapshot=>{
+  fetch("./webdev-data.json?v=20261219-archive").then(r=>{if(!r.ok)throw new Error("WebDev snapshot could not load.");return r.json();}).then(snapshot=>{
     const picker=$("webdev-period");
     function refresh(){
     const latest=picker.value==="latest";
-    data=latest?snapshot.latest:snapshot.records;plotted=data.filter(r=>Number.isFinite(r.cost)&&r.cost>0&&Number.isFinite(r.score));
-    frontier=latest?data.slice():snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
+    const current=snapshot.latest.map(r=>({...r,captureLabel:"Dec 18, 2026 frontier"}));
+    const currentNames=new Set(current.map(r=>r.model));
+    const archive=snapshot.records.filter(r=>!currentNames.has(r.model) && !(r.model==="Muse Ember (Max)" && currentNames.has("Muse Ember 1.0 (Max)"))).map(r=>({...r,captureLabel:`Archive: score Nov 23, cost ${r.costCapturedAt || "unavailable"}`}));
+    data=latest?[...current,...archive]:snapshot.records.map(r=>({...r,captureLabel:`Archive: score Nov 23, cost ${r.costCapturedAt || "unavailable"}`}));
+    plotted=data.filter(r=>Number.isFinite(r.cost)&&r.cost>0&&Number.isFinite(r.score));
+    frontier=latest?current:snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
     if(!latest&&frontier.length!==snapshot.sourceFrontier.length)throw new Error("The source frontier could not be matched to the snapshot.");
     placements=positionLabels(plotted);drawScene();renderChips();renderRows();initial();
-    $("webdev-snapshot").textContent=latest?"14 frontier models · WebDev board dated December 18, 2026 · checked December 19":`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
+    $("webdev-snapshot").textContent=latest?`${plotted.length} models plotted · Dec 18 frontier plus Nov 23 archive · ${frontier.length} frontier models`:`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
     }
     picker.addEventListener("change",refresh);refresh();
     new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);
