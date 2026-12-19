@@ -573,6 +573,14 @@
       "cost": 2.01,
       "scoreCapturedAt": "2026-12-18",
       "costCapturedAt": "2026-12-18"
+    },
+    {
+      "rank": 28,
+      "model": "Mistral 5 Flash (Max)",
+      "score": 1166,
+      "cost": 0.33,
+      "scoreCapturedAt": "2026-12-18",
+      "costCapturedAt": "2026-12-18"
     }
   ],
   "frontierCapturedAt": "December 15, 2026",
