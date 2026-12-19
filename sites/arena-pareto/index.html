@@ -263,6 +263,7 @@
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
+      <p class="availability-note"><strong>Gemini Helium · Dec 18 Arena results</strong> Agent Index: 1,285 at $1.16 per task (#9); Coding Index: 1,245 at $2.01 (#17); WebDev: 1,755 at $1.06 per battle (#9, on the frontier). These are newer individual points; the other Agent and Coding points and their frontier lines retain earlier snapshots, so ranks can repeat. AgentDuel reports too few votes for a rating. Artificial Analysis reports Intelligence Index v5.1: 55 at $3.80 per task (xHigh), which is not comparable to the v5.0.2 charts below. <a href="https://arena.ai/leaderboard/agent/models/gemini-helium-xhigh-u26j">Agent ↗</a> · <a href="https://arena.ai/leaderboard/agent/code/models/gemini-helium-xhigh-u26j">Coding ↗</a> · <a href="https://arena.ai/leaderboard/code/webdev/models/gemini-helium-xhigh-u26j">WebDev ↗</a> · <a href="https://artificialanalysis.ai/articles/gemini-helium">Artificial Analysis ↗</a></p>
       <p class="availability-note"><strong>Mistral 5 Flash and Nano · Dec 18</strong> Artificial Analysis published Intelligence Index v5.0.2 results: Flash (Max) 40 at $0.83 per task; Nano (Max) 36 at $0.48 per task. LiveBench lists Flash Preview at 70.0 and $0.197 per successful task. The source now also displays Intelligence Index v5.1; the charts below retain the comparable v5.0.2 snapshot. <a href="https://artificialanalysis.ai/articles/mistral-5-flash-and-nano/">Artificial Analysis results ↗</a> · <a href="https://livebench.ai/#/">LiveBench ↗</a></p>
       <p class="availability-note"><strong>DeepSeek V4.1 Flash 1214 · checked Dec 17</strong> Arena’s Dec 15 frontier scores are 1,152 at $0.15 for Agent and 1,160 at $0.24 for Coding. AgentDuel ranked it #11 at 969 Elo and $0.08 per task on Dec 19. WebDev ranks it #17 at 1,710 and $0.19 per battle. Artificial Analysis reports 41 at $0.86 per index task, 14.9 minutes per task and 27.66 seconds to first token.</p>
       <p class="availability-note"><strong>LiveBench 2.0 · Dec 16 release</strong> · Flash 1214 scores 70.2 overall at $0.161 per successful task. This row is refreshed from the Dec 16 release; the other chart points retain the earlier Nov 11 snapshot. <a href="#livebench">Open the LiveBench chart</a>.</p>
@@ -401,7 +402,7 @@
         <div>
           <h2 id="webdev-chart-title">WebDev Arena · Pareto frontier</h2>
           <p>Web-app ratings vs. median cost per task · all models with cost data stay visible</p>
-          <label>WebDev data <select id="webdev-period"><option value="latest">Dec 15 check · Current frontier</option><option value="archive">Nov 23 · Full leaderboard archive</option></select></label><p id="webdev-snapshot">Loading WebDev snapshot…</p>
+          <label>WebDev data <select id="webdev-period"><option value="latest">Dec 18 · Current frontier</option><option value="archive">Nov 23 · Full leaderboard archive</option></select></label><p id="webdev-snapshot">Loading WebDev snapshot…</p>
         </div>
         <div class="legend" aria-label="WebDev chart legend">
           <span class="legend-item"><i class="legend-dot" aria-hidden="true"></i>Model name + provider mark</span>
@@ -1255,7 +1256,7 @@
         URL.revokeObjectURL(url);
       });
 
-      fetch("./data.json?v=20261215c")
+      fetch("./data.json?v=20261219-helium")
         .then((response) => { if (!response.ok) throw new Error("Could not load the model snapshot."); return response.json(); })
         .then((snapshot) => {
           allData = snapshot.records;
@@ -1281,8 +1282,8 @@
     })();
   </script>
   <script src="./agentduel.js?v=20261219"></script>
-  <script src="./webdev.js?v=20261217a"></script>
-<script src="./coding.js?v=20261215c"></script>
+  <script src="./webdev.js?v=20261219-helium"></script>
+<script src="./coding.js?v=20261219-helium"></script>
   <script src="./terminalbench.js?v=20261217a"></script>
   <script src="./benchmark-pareto.js?v=20261218a"></script>
   <script>
