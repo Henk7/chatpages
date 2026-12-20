@@ -1,11 +1,11 @@
 {
-  "checkedDate": "17.12.2026",
-  "checkedAt": "2026-12-17T01:28:34+01:00",
+  "checkedDate": "20.12.2026",
+  "checkedAt": "2026-12-20T01:37:56+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten am Donnerstag, 17. Dezember 2026 um 01:28:34 Uhr (Europe/Vienna). Ein aktuelles Opel Combo XL-Inserat nennt sieben Sitze, aber keine ISOFIX-Ausstattung oder Anzahl; ein Ford-Angebot nennt fünf Sitze. Beide damit nicht qualifiziert. Gebrauchtwagenfilter am Prüftag neu berechnet: Erstzulassung höchstens zwei Jahre und maximal 50.000 km. Lücke: 10 passende 7-Sitzer.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten am Sonntag, 20. Dezember 2026 um 01:37:56 Uhr (Europe/Vienna). Das zuvor gespeicherte Toyota-Proace-City-Verso-L2-Inserat ließ sich bei der heutigen Direktprüfung nicht mehr als aktives konkretes Angebot bestätigen; der Abruf leitete auf eine Modell-/Suchseite um. Für Gebrauchtwagen gilt am Prüftag erneut: Erstzulassung höchstens zwei Jahre und maximal 50.000 km. Lücke: 10 passende 7-Sitzer.",
   "offers": [],
   "staleReferences": [
     {
