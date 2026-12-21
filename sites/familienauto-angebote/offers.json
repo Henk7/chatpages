@@ -1,11 +1,11 @@
 {
-  "checkedDate": "20.12.2026",
-  "checkedAt": "2026-12-20T01:37:56+01:00",
+  "checkedDate": "21.12.2026",
+  "checkedAt": "2026-12-21T01:35:13+01:00",
   "checked": true,
   "requiredCount": 20,
   "confirmedCount": 2,
   "shortfall": 18,
-  "statusNote": "2 von 20 direkt bestätigten passenden Hauptangeboten. Am Sonntag, 20. Dezember 2026 um 01:37:56 Uhr (Europe/Vienna) erneut direkt geprüft: Toyota Proace City Verso L1 (EZ 07/2026, 50 km, €27.990, fünf Sitze) und Citroën Berlingo M (EZ 06/2025, 200 km, €29.990, fünf Sitze); beide Inserate nennen drei ISOFIX-Plätze ausdrücklich. Beide Erstzulassungen liegen am Prüftag innerhalb von zwei Jahren, Laufleistungen unter 50.000 km. Lücke: 18 passende Hauptangebote.",
+  "statusNote": "2 von 20 direkt bestätigten passenden Hauptangeboten. Am Montag, 21. Dezember 2026 um 01:35:13 Uhr (Europe/Vienna) am konkreten Inserat erneut bestätigt: Toyota Proace City Verso L1 (EZ 07/2026, 50 km, €27.990, fünf Sitze) und Citroën Berlingo M (EZ 06/2025, 200 km, €29.990, fünf Sitze); beide Inserate nennen drei ISOFIX-Plätze ausdrücklich. Beide Erstzulassungen liegen am Prüftag innerhalb von zwei Jahren, Laufleistungen unter 50.000 km. Lücke: 18 passende Hauptangebote.",
   "unqualifiedLeads": [
     {
       "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/nutzfahrzeuge/toyota-pro-ace-proace-city-verso-l2-1-5-d-4d-130-auto-7-sitze-1016423009/",
@@ -43,9 +43,9 @@
       "basis": "Active · 5-Sitzer",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/toyota-sonstige-proace-city-verso-l1-1-2-active-top-finanzi-2063439353/",
       "cost": "Österreichischer Verkaufspreis laut Inserat; Finanzierung wird separat angeboten. Eventuelle Nebenkosten beim Händler klären.",
-      "change": "Am Sonntag, 20. Dezember 2026 um 01:37:56 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Prüftag neu berechnet.",
-      "checkedDate": "20.12.2026",
-      "checkedAt": "2026-12-20T01:37:56+01:00",
+      "change": "Am Montag, 21. Dezember 2026 um 01:35:13 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Prüftag neu berechnet.",
+      "checkedDate": "21.12.2026",
+      "checkedAt": "2026-12-21T01:35:13+01:00",
       "checked": true,
       "lowestMatchingTrim": true,
       "rank": 1,
@@ -55,8 +55,8 @@
       "country": "AT",
       "iso": "3× ISOFIX · alle drei Plätze in Reihe 2 laut Inserat",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "checkedDate": "20.12.2026",
-      "checkedAt": "2026-12-20T01:37:56+01:00",
+      "checkedDate": "21.12.2026",
+      "checkedAt": "2026-12-21T01:35:13+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
       "seats": "5",
@@ -83,7 +83,7 @@
       ],
       "basis": "Plus · Gebrauchtwagen",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-m-bhdi-100-plus-top-finanzieren-2132326872/",
-      "change": "Am Sonntag, 20. Dezember 2026 um 01:37:56 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Prüftag neu berechnet.",
+      "change": "Am Montag, 21. Dezember 2026 um 01:35:13 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Altersgrenze von zwei Jahren und Kilometergrenze von 50.000 für den heutigen Prüftag neu berechnet.",
       "rank": 2,
       "rankLabel": "#2"
     }
