@@ -1,12 +1,12 @@
 # AI Pareto Explorer
 
-A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel, Arena WebDev, Terminal-Bench and LiveBench 2.0. Each chart uses its own score scale and cost measure.
+A mobile-friendly explorer of dated snapshots from the overall and coding-only Arena Agent leaderboards, AgentDuel, Arena WebDev and LiveBench 2.0. Each chart uses its own score scale and cost measure.
 
 ## Amazon Ergo status · December 3, 2026
 
 Arena’s homepage listed Ergo at #41 in WebDev when checked December 3. An Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. The WebDev chart is an older snapshot and the numeric score and cost could not be verified for plotting. Arena's Agent leaderboard listed Ergo at #32, index 1,108 (95% interval 1,075–1,142), and $0.28 median cost per task on December 3. It is plotted in the Agent chart. Other Agent scores and ranks are from the November 22 snapshot; the published frontier remains older and is not recalculated with Ergo. Arena's Coding Index lists Ergo at 1,187 and $0.55 median per coding task, rank #23 as of December 3; this point is added separately to the older coding snapshot. Source: https://arena.ai/leaderboard/agent/code/models/ergo-wjmq.
 
-Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench 2.0 lists Ergo at 63.1 overall and $0.676 per successful task; it is included in that chart. The tbench.ai snapshot does not contain an Ergo run.
+Artificial Analysis independently reports 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench 2.0 lists Ergo at 63.1 overall and $0.676 per successful task; it is included in that chart.
 
 Sources: [Arena Agent Arena](https://arena.ai/leaderboard/agent/pareto), [Arena WebDev](https://arena.ai/leaderboard/code/pareto), [Artificial Analysis Ergo results](https://artificialanalysis.ai/models/amazon-ergo).
 
@@ -64,16 +64,6 @@ The Arena WebDev chart is a separate overall leaderboard snapshot for November 2
 - The current 13-model frontier membership is copied from Arena's WebDev Pareto view and stored in `sourceFrontier`. Do not recompute it from displayed prices: Arena rounds values to cents and unrounded prices can distinguish entries that look equal.
 - `webdev.js` draws the labels and source frontier, builds the table, and supports highlighting, pan, pinch, zoom, Fit and full-screen mode.
 - To update the snapshot, capture the full overall leaderboard and Pareto view together. Update the board date, capture time, all values, missing costs and source frontier, then bump the data and script cache versions. Check that all plotted labels remain visible and the published frontier agrees.
-
-## Terminal-Bench 4.1 Pareto chart
-
-- Source: <https://www.tbench.ai/?view=pareto>
-- The leaderboard snapshot was captured December 4, 2026: 56 configurations, 55 with a published cost.
-- Metric: resolution rate, with the published 95% confidence interval, plotted against total cost summed across all trials.
-- The x-axis is logarithmic from $0.05k to $20k. Source costs are rounded to $0.1k; entries shown as $0.0k are placed at the $0.05k axis floor, so their horizontal positions are approximate.
-- The green frontier is calculated from the rounded source costs and may differ from tbench.ai's frontier, which can use unrounded values.
-- This is a dated snapshot and must be refreshed manually. The aggregate cost is not directly comparable with the per-task median cost used by other charts.
-
 
 ## LiveBench 2.0 Pareto chart
 
