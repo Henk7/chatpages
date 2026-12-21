@@ -16,8 +16,8 @@
     "MiniMax-M4",
     "GPT-6.1 Sol (Medium)",
     "GPT-6.1 Terra (Medium)",
-    "Mistral 5 Flash (Max)",
     "DeepSeek-V4.1-Flash-20261214 (Max)",
+    "Claude Haiku 5.5 (High)",
     "Muse Ember 1.1 (Max)",
     "Muse Ember (Max)",
     "GPT-6 Luna (Low)"
@@ -27,17 +27,17 @@
       "rank": 1,
       "model": "Claude Fable 5.2 (Max)",
       "score": 1448,
-      "cost": 11.01,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "cost": 11.02,
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "model": "GPT-6.3 Astra (Max)",
       "rank": 2,
-      "score": 1396,
-      "cost": 4.03,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "score": 1395,
+      "cost": 3.98,
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 2,
@@ -50,18 +50,18 @@
     {
       "rank": 4,
       "model": "Gemini 4 Neon (xHigh)",
-      "score": 1342,
+      "score": 1338,
       "cost": 2.55,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 5,
       "model": "Gemini 4 Carbon (High)",
-      "score": 1314,
-      "cost": 2.22,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "score": 1315,
+      "cost": 2.21,
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 6,
@@ -143,10 +143,10 @@
     {
       "rank": 20,
       "model": "GPT-6.1 Sol (Medium)",
-      "score": 1205,
+      "score": 1204,
       "cost": 0.43,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 17,
@@ -195,10 +195,10 @@
     {
       "rank": 25,
       "model": "GPT-6.1 Terra (Medium)",
-      "score": 1164,
+      "score": 1166,
       "cost": 0.18,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 24,
@@ -297,9 +297,10 @@
     {
       "rank": 36,
       "model": "Claude Haiku 5.5 (High)",
-      "score": 1097,
-      "cost": 0.1,
-      "costCapturedAt": "2026-11-24"
+      "score": 1111,
+      "cost": 0.12,
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 37,
@@ -318,10 +319,10 @@
     {
       "rank": 46,
       "model": "Muse Ember (Max)",
-      "score": 1098,
+      "score": 1102,
       "cost": 0.02,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 40,
@@ -424,10 +425,10 @@
     {
       "rank": 62,
       "model": "GPT-6 Luna (Low)",
-      "score": 1016,
+      "score": 1013,
       "cost": 0.01,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 55,
@@ -537,26 +538,26 @@
     {
       "model": "Muse Ember 1.1 (Max)",
       "rank": 30,
-      "score": 1113,
-      "cost": 0.04,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "score": 1103,
+      "cost": 0.05,
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "model": "GPT-6.3 Astra (Medium)",
       "rank": 6,
-      "score": 1313,
-      "cost": 0.77,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "score": 1312,
+      "cost": 0.78,
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
       "rank": 28,
-      "score": 1156,
+      "score": 1154,
       "cost": 0.16,
-      "costCapturedAt": "2026-12-18",
-      "scoreCapturedAt": "2026-12-18"
+      "costCapturedAt": "2026-12-21",
+      "scoreCapturedAt": "2026-12-21"
     },
     {
       "rank": 9,
@@ -569,10 +570,10 @@
     {
       "model": "MiniMax-M4",
       "rank": 19,
-      "score": 1212,
+      "score": 1215,
       "cost": 0.66,
-      "scoreCapturedAt": "2026-12-18",
-      "costCapturedAt": "2026-12-18"
+      "scoreCapturedAt": "2026-12-21",
+      "costCapturedAt": "2026-12-21"
     },
     {
       "model": "Mistral 5 Flash (Max)",
@@ -583,7 +584,7 @@
       "costCapturedAt": "2026-12-18"
     }
   ],
-  "frontierCapturedAt": "December 18, 2026",
+  "frontierCapturedAt": "December 21, 2026",
   "costAvailabilityCheckedAt": "November 30, 2026",
   "withoutCost": 6,
   "frontierCostWindowDays": 60
