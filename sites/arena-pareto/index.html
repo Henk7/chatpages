@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f6f7">
-  <meta name="description" content="Interactive Pareto charts for Arena, AgentDuel, WebDev, Terminal-Bench, and LiveBench 2.0.">
+  <meta name="description" content="Interactive Pareto charts for Arena, AgentDuel, WebDev, and LiveBench 2.0.">
   <title>AI Pareto Explorer · Arena, coding, AgentDuel and benchmark charts</title>
   <style>
     :root {
@@ -219,11 +219,6 @@
     .coding-list > summary { color: var(--forest); cursor: pointer; font-size: .9rem; font-weight: 750; }
     @media (max-width: 760px) { #coding-plot { height: 500px; } .coding-source { padding: 0 16px 13px; } .coding-details { padding: 14px 13px 18px; } }
     @media (max-width: 430px) { #coding-plot { height: 460px; } }
-    #terminalbench-plot { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
-    #terminalbench-plot text { font-family: inherit; }
-    #terminalbench-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
-    @media (max-width: 760px) { #terminalbench-plot { height: 500px; } }
-    @media (max-width: 430px) { #terminalbench-plot { height: 460px; } }
 :is(#livebench-plot,.aa-plot) { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
 :is(#livebench-plot,.aa-plot) text { font-family: inherit; }
 :is(#livebench-plot,.aa-plot) .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
@@ -259,23 +254,21 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
-      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Terminal-Bench 4.1, LiveBench 2.0 and Artificial Analysis. Each benchmark keeps its own score scale and cost measure.</p>
+      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus LiveBench 2.0 and Artificial Analysis. Each benchmark keeps its own score scale and cost measure.</p>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
-      <p class="availability-note"><strong>Gemini Helium · Dec 18 Arena results</strong> Agent Index: 1,285 at $1.16 per task (#9); Coding Index: 1,245 at $2.01 (#17); WebDev: 1,755 at $1.06 per battle (#9, on the frontier). These are newer individual points; other Agent and Coding points retain earlier snapshots, and the Coding frontier is from December 18, so ranks can repeat. AgentDuel estimates 985 Elo (+87/−92) at $0.52 per task; the estimate is provisional and is plotted without setting the frontier. LiveBench scores Helium at 80.9 and $1.094 per successful task. Terminal-Bench lists Helium with Antigravity CLI at 60.6% ± 3.4% and $0.7k total. Artificial Analysis reports Intelligence Index v5.1: 55 at $3.80 per task (xHigh), which is not comparable to the v5.0.2 charts below. <a href="https://arena.ai/leaderboard/agent/models/gemini-helium-xhigh-u26j">Agent ↗</a> · <a href="https://arena.ai/leaderboard/agent/code/models/gemini-helium-xhigh-u26j">Coding ↗</a> · <a href="https://arena.ai/leaderboard/code/webdev/models/gemini-helium-xhigh-u26j">WebDev ↗</a> · <a href="https://artificialanalysis.ai/articles/gemini-helium">Artificial Analysis ↗</a></p>
+      <p class="availability-note"><strong>Gemini Helium · Dec 18 Arena results</strong> Agent Index: 1,285 at $1.16 per task (#9); Coding Index: 1,245 at $2.01 (#17); WebDev: 1,755 at $1.06 per battle (#9, on the frontier). These are newer individual points; other Agent and Coding points retain earlier snapshots, and the Coding frontier is from December 18, so ranks can repeat. AgentDuel estimates 985 Elo (+87/−92) at $0.52 per task; the estimate is provisional and is plotted without setting the frontier. LiveBench scores Helium at 80.9 and $1.094 per successful task. Artificial Analysis reports Intelligence Index v5.1: 55 at $3.80 per task (xHigh), which is not comparable to the v5.0.2 charts below. <a href="https://arena.ai/leaderboard/agent/models/gemini-helium-xhigh-u26j">Agent ↗</a> · <a href="https://arena.ai/leaderboard/agent/code/models/gemini-helium-xhigh-u26j">Coding ↗</a> · <a href="https://arena.ai/leaderboard/code/webdev/models/gemini-helium-xhigh-u26j">WebDev ↗</a> · <a href="https://artificialanalysis.ai/articles/gemini-helium">Artificial Analysis ↗</a></p>
       <p class="availability-note"><strong>Mistral 5 Flash and Nano · Dec 18</strong> Mistral 5 Flash (Max) is on the Agent Arena frontier at 1,162 and $0.18 per task (#26), and scores 1,166 at $0.33 per task on the Coding Index (#28, below the frontier). These are December 18 results; other non-frontier points may be older. <a href="https://arena.ai/leaderboard/agent/models/mistral-5-flash-max-gc9f">Agent result ↗</a> · <a href="https://arena.ai/leaderboard/agent/code/models/mistral-5-flash-gc9f">Coding result ↗</a> ·  Artificial Analysis published Intelligence Index v5.0.2 results: Flash (Max) 40 at $0.83 per task; Nano (Max) 36 at $0.48 per task. LiveBench lists Flash Preview at 70.0 and $0.197 per successful task. The source now also displays Intelligence Index v5.1; the charts below retain the comparable v5.0.2 snapshot. <a href="https://artificialanalysis.ai/articles/mistral-5-flash-and-nano/">Artificial Analysis results ↗</a> · <a href="https://livebench.ai/#/">LiveBench ↗</a></p>
       <p class="availability-note"><strong>DeepSeek V4.1 Flash 1214 · checked Dec 17</strong> Arena’s Dec 15 frontier scores are 1,152 at $0.15 for Agent and 1,160 at $0.24 for Coding. AgentDuel ranked it #12 at 975 Elo and $0.08 per task in its Dec 20, 09:20 UTC snapshot. WebDev ranks it #17 at 1,710 and $0.19 per battle. Artificial Analysis reports 41 at $0.86 per index task, 14.9 minutes per task and 27.66 seconds to first token.</p>
       <p class="availability-note"><strong>LiveBench 2.0 · Dec 16 release</strong> · Flash 1214 scores 70.2 overall at $0.161 per successful task. All 34 plotted rows were captured from the Dec 16 release on Dec 20. <a href="#livebench">Open the LiveBench chart</a>.</p>
-      <p class="availability-note"><strong>DeepSeek V4.1 Flash 1214 · Terminal-Bench 4.1</strong> · DeepSeek’s release note reports 61.1%. The official Terminal-Bench table now records 57.0% ± 3.6%, rank #15, with Claude Code, at a rounded total cost of $0.1k. The chart uses the official table result. <a href="https://api-docs.deepseek.com/updates/?release=deepseek-coder">DeepSeek release note</a> · <a href="https://www.tbench.ai/?version=4.1">Terminal-Bench leaderboard</a>. API rates remain $0.15 input / $0.60 output per million tokens off-peak and $0.30 / $1.20 at peak for uncached input.</p>
-      <p class="availability-note"><strong>Ergo update · Dec 3:</strong> Arena’s homepage listed Amazon Ergo at #41 in WebDev when checked on Dec 3; an Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. Ergo’s WebDev cost remains unverified. Ergo is plotted on the Agent Arena chart at index 1,108 and $0.28 median per task (rank #32 on Dec 3). Ergo is also plotted in the Coding Index chart at 1,187 and $0.55 per coding task, rank #23 on Dec 3. Artificial Analysis independently reports 49.0% on Terminal-Bench 4.1 and 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench now lists Ergo at 60.5 and $0.735 per successful task; Terminal-Bench lists an Ergo run at 33.9% ± 3.8% with mini-swe-agent. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
+      <p class="availability-note"><strong>Ergo update · Dec 3:</strong> Arena’s homepage listed Amazon Ergo at #41 in WebDev when checked on Dec 3; an Arena WebDev listing labels Ergo as AutoEval, so treat its placement as provisional. Ergo’s WebDev cost remains unverified. Ergo is plotted on the Agent Arena chart at index 1,108 and $0.28 median per task (rank #32 on Dec 3). Ergo is also plotted in the Coding Index chart at 1,187 and $0.55 per coding task, rank #23 on Dec 3. Artificial Analysis independently reports 28.8 on FrontierCode-AA 2.0. These are not Arena ratings. LiveBench now lists Ergo at 60.5 and $0.735 per successful task. <a href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Agent Arena ↗</a> · <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">WebDev ↗</a> · <a href="https://artificialanalysis.ai/models/amazon-ergo" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a></p>
       <div class="hero-actions">
         <a class="button primary source-link" href="https://arena.ai/leaderboard/agent/pareto" target="_blank" rel="noopener noreferrer">Open Arena source ↗</a>
         <a class="button" href="https://paraplouis.github.io/llm-pareto-frontier/" target="_blank" rel="noopener noreferrer">Text Arena Pareto chart ↗</a>
         <button id="download-csv" class="button" type="button">Download CSV ↓</button>
         <a class="button" href="#artificial-analysis">Artificial Analysis charts ↓</a>
         <a class="button" href="#webdev">WebDev chart ↓</a>
-        <a class="button" href="#terminal-bench">Terminal-Bench chart ↓</a>
         <a class="button" href="#livebench">LiveBench chart ↓</a>
       </div>
     </section>
@@ -480,54 +473,7 @@
       </div>
     </section>
 
-    <section class="section card chart-card" id="terminal-bench" aria-labelledby="terminalbench-chart-title">
-      <div class="card-head">
-        <div>
-          <h2 id="terminalbench-chart-title">Terminal-Bench 4.1 · Pareto frontier</h2>
-          <p>Resolution rate vs. total cost across all trials · logarithmic cost scale</p>
-          <p id="terminalbench-snapshot">Loading Terminal-Bench snapshot…</p>
-          <p class="availability-note" id="deepseek-1214"><strong>DeepSeek V4.1 Flash 1214 · 57.0% ± 3.6%</strong> with Claude Code. Terminal-Bench lists the model at rank 15, with 11.0B tokens and total cost rounded to $0.1k. DeepSeek’s release note reports 61.1% from its evaluation. <a href="https://www.tbench.ai/?version=4.1">Official leaderboard</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek model card</a></p>
-          <details><summary>More coding scores · Flash 1017 → 1214</summary><p>Terminal-Bench Science 0.1 · 11.3 → 46.5<br>SWE-sweep · 4.9 → 13.1</p></details>
-        </div>
-        <div class="legend" aria-label="Terminal-Bench chart legend">
-          <span class="legend-item"><i class="legend-dot" aria-hidden="true"></i>Model name + provider mark</span>
-          <span class="legend-item"><i class="legend-line" aria-hidden="true"></i>Frontier from rounded costs</span>
-        </div>
-      </div>
-      <div class="developer-highlight" aria-label="Terminal-Bench developer highlights">
-        <div class="developer-highlight-head"><span class="developer-highlight-title">Highlight by developer</span><span id="terminalbench-highlight-status" class="developer-highlight-status" role="status" aria-live="polite">Loading developers…</span></div>
-        <div id="terminalbench-developer-chips" class="developer-chips" role="group" aria-label="Highlight Terminal-Bench models by developer"></div>
-      </div>
-      <div class="coding-source"><a class="button" href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">Open official tbench.ai source ↗</a></div>
-      <div class="chart-wrap terminal-bench-chart-wrap">
-        <div class="chart-tools" aria-label="Terminal-Bench chart controls">
-          <button class="icon-button" id="terminalbench-zoom-in" type="button" aria-label="Zoom in on Terminal-Bench chart" title="Zoom in">+</button>
-          <button class="icon-button" id="terminalbench-zoom-out" type="button" aria-label="Zoom out on Terminal-Bench chart" title="Zoom out">−</button>
-          <button class="icon-button reset" id="terminalbench-zoom-reset" type="button" title="Fit the whole Terminal-Bench chart">Fit</button>
-          <button class="icon-button fullscreen-toggle" id="fullscreen-terminal-bench" type="button" aria-label="Open Terminal-Bench chart in full screen" aria-pressed="false" title="Open Terminal-Bench chart in full screen">⛶ Full screen</button>
-        </div>
-        <svg id="terminalbench-plot" role="img" aria-label="Terminal-Bench 4.1 resolution rate against total cost across all trials on a logarithmic cost scale. Every model label is shown. Drag or pinch to move and zoom."></svg>
-      </div>
-      <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
-      <div id="terminalbench-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
-      <div class="coding-details">
-        <p>This is a dated Terminal-Bench 4.1 snapshot captured December 20, 2026. The published leaderboard rounds total cost to $0.1k. On the logarithmic axis ($0.05k to $20k), entries shown as $0.0k are placed at the $0.05k floor; treat those positions as approximate. The frontier is calculated from the rounded published costs and may differ from tbench.ai’s frontier, which can use unrounded values. The official total cost is summed across all trials, not a per-task median, so it should not be compared directly with the cost axes in the other charts. <a href="https://www.tbench.ai/?view=pareto" target="_blank" rel="noopener noreferrer">View the official leaderboard and Pareto chart ↗</a></p>
-        <details class="coding-list"><summary>Browse all 60 configurations</summary>
-          <div class="table-controls">
-            <div class="control-group">
-              <label class="search-box"><span class="sr-only">Search Terminal-Bench models</span><input id="terminalbench-search" class="control-input" type="search" placeholder="Search models, agents, or developers…" autocomplete="off"></label>
-              <select id="terminalbench-sort" class="control-input select-box" aria-label="Sort Terminal-Bench configurations"><option value="rank">Terminal-Bench rank</option><option value="score">Highest resolution rate</option><option value="cost">Lowest total cost</option></select>
-              <button id="terminalbench-frontier-toggle" class="filter-button" type="button" aria-pressed="false">Rounded frontier</button>
-            </div>
-            <span id="terminalbench-row-count" class="row-count"></span>
-          </div>
-          <div class="table-scroll"><table>
-            <thead><tr><th scope="col">Rank</th><th scope="col">Model / agent</th><th scope="col" class="number-cell">Resolution rate · 95% CI</th><th scope="col" class="number-cell">Total cost</th><th scope="col" class="number-cell">Tokens</th></tr></thead>
-            <tbody id="terminalbench-rows"></tbody>
-          </table><div id="terminalbench-empty" class="empty-state">No configurations match that search.</div></div>
-        </details>
-      </div>
-    </section>
+
 
 
     <section class="section card chart-card" id="livebench" aria-labelledby="livebench-chart-title">
@@ -1284,7 +1230,6 @@
   <script src="./agentduel.js?v=20261220"></script>
   <script src="./webdev.js?v=20261219-archive"></script>
 <script src="./coding.js?v=20261219b"></script>
-  <script src="./terminalbench.js?v=20261220"></script>
   <script src="./benchmark-pareto.js?v=20261220"></script>
   <script>
     (() => {
@@ -1293,7 +1238,6 @@
         { card: document.getElementById("duel-plot").closest(".chart-card"), button: document.getElementById("fullscreen-duel"), name: "AgentDuel" },
         { card: document.getElementById("webdev-plot").closest(".chart-card"), button: document.getElementById("fullscreen-webdev"), name: "WebDev" },
         { card: document.getElementById("coding-plot").closest(".chart-card"), button: document.getElementById("fullscreen-coding"), name: "Arena Coding" },
-        { card: document.getElementById("terminalbench-plot").closest(".chart-card"), button: document.getElementById("fullscreen-terminal-bench"), name: "Terminal-Bench" },
         { card: document.getElementById("livebench-plot").closest(".chart-card"), button: document.getElementById("fullscreen-livebench"), name: "LiveBench" },
       ];
       let fallbackScroll = null;
