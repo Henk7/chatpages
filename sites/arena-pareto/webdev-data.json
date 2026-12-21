@@ -1169,50 +1169,50 @@
     {
       "model": "GPT-6.3 Astra (Max)",
       "rank": 1,
-      "score": 1942,
-      "cost": 9.44
+      "score": 1941,
+      "cost": 9.49
     },
     {
       "model": "Claude Opus 5.5 (Max)",
       "rank": 2,
-      "score": 1819,
+      "score": 1820,
       "cost": 8.94
     },
     {
       "model": "GPT-6.2 Astra (Max)",
       "rank": 4,
-      "score": 1777,
+      "score": 1780,
       "cost": 5.43
     },
     {
       "model": "Claude Sonnet 5.5 (xHigh)",
       "rank": 5,
       "score": 1771,
-      "cost": 3.06
+      "cost": 3.08
     },
     {
       "model": "Gemini 4 Neon (xHigh)",
       "rank": 7,
-      "score": 1759,
+      "score": 1761,
       "cost": 2.44
     },
     {
       "model": "Gemini Helium (xHigh)",
       "rank": 9,
-      "score": 1755,
+      "score": 1756,
       "cost": 1.06
     },
     {
       "model": "MAI-Code-2.1",
-      "rank": 13,
-      "score": 1740,
+      "rank": 12,
+      "score": 1746,
       "cost": 0.36
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
       "rank": -1,
-      "score": 1710,
-      "cost": 0.23
+      "score": 1706,
+      "cost": 0.27
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261017 (Max)",
@@ -1229,7 +1229,7 @@
     {
       "model": "Muse Ember 1.0 (Max)",
       "rank": -4,
-      "score": 1582,
+      "score": 1583,
       "cost": 0.03
     },
     {
@@ -1247,11 +1247,11 @@
     {
       "model": "Granite 4.1 8B",
       "rank": -7,
-      "score": 1193,
+      "score": 1192,
       "cost": 0.01
     }
   ],
-  "latestCheckedAt": "2026-12-19",
+  "latestCheckedAt": "2026-12-21",
   "autoEval": {
     "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
     "status": "Now ranked on the WebDev leaderboard",
@@ -1260,5 +1260,5 @@
     "cost": 0.19,
     "source": "https://arena.ai/leaderboard/code/webdev/models/deepseek-v4.1-flash-20261214-max-tp2u"
   },
-  "latestBoardDate": "December 18, 2026"
+  "latestBoardDate": "December 21, 2026"
 }
