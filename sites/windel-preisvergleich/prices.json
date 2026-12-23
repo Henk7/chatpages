@@ -3,8 +3,8 @@
   "size": 7,
   "country": "AT",
   "currency": "EUR",
-  "checked_at": "2026-12-22T01:17:16+01:00",
-  "checked_label": "Dienstag, 22. Dezember 2026 um 01:17:16 Uhr (Europe/Vienna)",
+  "checked_at": "2026-12-23T01:23:26+01:00",
+  "checked_label": "Mittwoch, 23. Dezember 2026 um 01:23:26 Uhr (Europe/Vienna)",
   "thresholds": {
     "great": 0.3,
     "good": 0.35,
@@ -13,27 +13,6 @@
     "size7_special": 0.35
   },
   "offers": [
-    {
-      "retailer": "0815.at",
-      "provider": "0815.at",
-      "pack": "Monatsbox",
-      "count": 126,
-      "item_price": 57.99,
-      "shipping": 0,
-      "shipping_note": "Pflichtversand €0: €5,99 Paketversand nach Österreich, kostenfrei ab €50 Warenwert; die Packung überschreitet die Schwelle. GLS laut Versandseite.",
-      "availability": "Auf Lager; Versandlager, Lieferzeit 1–3 Werktage laut Produktseite.",
-      "conditions": "Einmalkauf ohne Coupon oder Spar-Abo; Verkäufer 0815.at, Lieferung durch GLS.",
-      "validity": null,
-      "url": "https://www.0815.at/Familie-Gesundheit/Babyartikel/Windeln/Pampers-Baby-Dry-Pants-Gr.-7-Extra-Large-17-kg/656659360",
-      "source_url": "https://www.0815.at/Familie-Gesundheit/Babyartikel/Windeln/Pampers-Baby-Dry-Pants-Gr.-7-Extra-Large-17-kg/656659360",
-      "link_label": "Direkt zum Händlerangebot ↗",
-      "total": 57.99,
-      "unit_price": 0.4602380952380953,
-      "rankable": true,
-      "checked_at": "2026-12-22T01:17:16+01:00",
-      "rank": 1,
-      "historyFirstRecordedOn": "2026-10-18"
-    },
     {
       "retailer": "Galaxus.at",
       "provider": "Galaxus.at",
@@ -51,9 +30,9 @@
       "total": 63.36,
       "unit_price": 0.5028571428571429,
       "rankable": true,
-      "checked_at": "2026-12-22T01:17:16+01:00",
-      "rank": 2,
-      "historyFirstRecordedOn": "2026-10-18"
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "historyFirstRecordedOn": "2026-10-18",
+      "rank": 1
     },
     {
       "retailer": "Müller Österreich",
@@ -72,9 +51,9 @@
       "total": 65.9,
       "unit_price": 0.523015873015873,
       "rankable": true,
-      "checked_at": "2026-12-22T01:17:16+01:00",
-      "rank": 3,
-      "historyFirstRecordedOn": "2026-10-18"
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "historyFirstRecordedOn": "2026-10-18",
+      "rank": 2
     },
     {
       "retailer": "BIPA",
@@ -93,9 +72,9 @@
       "total": 65.9,
       "unit_price": 0.523015873015873,
       "rankable": true,
-      "checked_at": "2026-12-22T01:17:16+01:00",
-      "rank": 4,
-      "historyFirstRecordedOn": "2026-10-18"
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "historyFirstRecordedOn": "2026-10-18",
+      "rank": 3
     },
     {
       "retailer": "dm.at",
@@ -114,9 +93,9 @@
       "total": 65.9,
       "unit_price": 0.523015873015873,
       "rankable": true,
-      "checked_at": "2026-12-22T01:17:16+01:00",
-      "rank": 5,
-      "historyFirstRecordedOn": "2026-10-18"
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "historyFirstRecordedOn": "2026-10-18",
+      "rank": 4
     }
   ],
   "history": [
@@ -7569,18 +7548,117 @@
           "historyFirstRecordedOn": "2026-10-18"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "provider_history_started_on": "2026-10-18",
+      "provider_count": 4,
+      "requested_provider_count": 10,
+      "shortfall": 6,
+      "best_unit_price": 0.5028571428571429,
+      "best_total": 63.36,
+      "retailer": "Galaxus.at",
+      "confirmed_provider_count": 4,
+      "news_alert": false,
+      "top10": [
+        {
+          "retailer": "Galaxus.at",
+          "provider": "Galaxus.at",
+          "pack": "Monatsbox",
+          "count": 126,
+          "item_price": 63.36,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0; kostenlose Lieferung laut Produktseite.",
+          "availability": "Drei Einheiten verfügbar; Lieferung angezeigt für 24.–28. Dezember 2026.",
+          "conditions": "Einmalkauf; keine Rabattbedingung ausgewiesen.",
+          "validity": null,
+          "url": "https://www.galaxus.at/de/s10/product/pampers-baby-dry-pants-gr-7-monatsbox-126-stk-windeln-23688437",
+          "source_url": "https://www.galaxus.at/de/s10/product/pampers-baby-dry-pants-gr-7-monatsbox-126-stk-windeln-23688437",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 63.36,
+          "unit_price": 0.5028571428571429,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-10-18",
+          "rank": 1
+        },
+        {
+          "retailer": "Müller Österreich",
+          "provider": "Müller Österreich",
+          "pack": "Monatsbox",
+          "count": 126,
+          "item_price": 65.9,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0; direkt angezeigte kostenfreie Lieferung ab €49 erreicht.",
+          "availability": "Online nach Österreich lieferbar; 2–4 Werktage laut Produktseite.",
+          "conditions": "Regulärer Einmalkauf ohne Coupon oder Spar-Abo.",
+          "validity": null,
+          "url": "https://www.mueller.at/p/pampers-baby-dry-pants-gr-7-15-kg-monatsbox-IPN2887002/",
+          "source_url": "https://www.mueller.at/p/pampers-baby-dry-pants-gr-7-15-kg-monatsbox-IPN2887002/",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 65.9,
+          "unit_price": 0.523015873015873,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-10-18",
+          "rank": 2
+        },
+        {
+          "retailer": "BIPA",
+          "provider": "BIPA",
+          "pack": "Monatsbox",
+          "count": 126,
+          "item_price": 65.9,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0; Warenwert überschreitet die direkt angezeigte €49-Freigrenze.",
+          "availability": "Online verfügbar; Zustellung voraussichtlich 2–3 Werktage.",
+          "conditions": "Regulärer Einmalkauf; keine Rabattbedingung ausgewiesen.",
+          "validity": null,
+          "url": "https://www.bipa.at/p/pampers-baby-dry-pants-groesse-7--17kgplus--monatsbox/B3-348112",
+          "source_url": "https://www.bipa.at/p/pampers-baby-dry-pants-groesse-7--17kgplus--monatsbox/B3-348112",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 65.9,
+          "unit_price": 0.523015873015873,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-10-18",
+          "rank": 3
+        },
+        {
+          "retailer": "dm.at",
+          "provider": "dm.at",
+          "pack": "Monatsbox",
+          "count": 126,
+          "item_price": 65.9,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0 bei Erreichen der €49-Freigrenze mit Mein-dm-Konto.",
+          "availability": "Online verfügbar; Zustellung voraussichtlich 1–3 Werktage, nicht in Filialen verfügbar.",
+          "conditions": "Einmalkauf; kostenloser Versand ab €49 setzt Mein-dm-Konto voraus.",
+          "validity": null,
+          "url": "https://www.dm.at/p/d/1681514/pampers-baby-dry-baby-pants-baby-dry-gr-7-17-kg-monatsbox",
+          "source_url": "https://www.dm.at/p/d/1681514/pampers-baby-dry-baby-pants-baby-dry-gr-7-17-kg-monatsbox",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 65.9,
+          "unit_price": 0.523015873015873,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-10-18",
+          "rank": 4
+        }
+      ]
     }
   ],
-  "method": "Direkte Einzelprüfung der Produktseiten und Versandbedingungen am Donnerstag, 17. Dezember 2026 um 01:28:34 Uhr (Europe/Vienna). Stückpreis = Gesamtpreis inklusive bestätigtem Pflichtversand geteilt durch Packungsinhalt; Rohwert vor Rundung. Höchstens ein bestes Angebot je Händler und Größe. Nicht verifizierte Händler oder Bedingungen bleiben offen, nicht als Negativnachweis.",
+  "method": "Direkte Einzelprüfung der Produktseiten und Versandbedingungen am Mittwoch, 23. Dezember 2026 um 01:23:26 Uhr (Europe/Vienna). Stückpreis = Gesamtpreis inklusive bestätigtem Pflichtversand geteilt durch Packungsinhalt; Rohwert vor Rundung. Höchstens ein bestes Angebot je Händler und Größe. Nicht verifizierte Händler oder Bedingungen bleiben offen, nicht als Negativnachweis.",
   "size6_check": {
-    "checked_at": "2026-12-22T01:17:16+01:00",
-    "checked_label": "Dienstag, 22. Dezember 2026 um 01:17:16 Uhr (Europe/Vienna)",
+    "checked_at": "2026-12-23T01:23:26+01:00",
+    "checked_label": "Mittwoch, 23. Dezember 2026 um 01:23:26 Uhr (Europe/Vienna)",
     "threshold_eur_per_pants": 0.37,
     "special_threshold_eur_per_pants": 0.27,
     "news_alert": false,
     "requested_provider_count": 10,
-    "confirmed_provider_count": 5,
-    "provider_shortfall": 5,
+    "confirmed_provider_count": 4,
+    "provider_shortfall": 6,
     "best_total": 53.65,
     "best_unit_price": 0.388768115942029,
     "top10": [
@@ -7601,30 +7679,9 @@
         "total": 53.65,
         "unit_price": 0.388768115942029,
         "rankable": true,
-        "checked_at": "2026-12-22T01:17:16+01:00",
-        "rank": 1,
-        "historyFirstRecordedOn": "2026-11-01"
-      },
-      {
-        "retailer": "0815.at",
-        "provider": "0815.at",
-        "pack": "Monatsbox",
-        "count": 138,
-        "item_price": 55.99,
-        "shipping": 0,
-        "shipping_note": "Pflichtversand €0: €5,99 Paketversand nach Österreich, kostenfrei ab €50 Warenwert; die Packung überschreitet die Schwelle. GLS laut Versandseite.",
-        "availability": "Auf Lager; Versandlager, Lieferzeit 1–3 Werktage laut Produktseite.",
-        "conditions": "Einmalkauf ohne Coupon oder Spar-Abo; Verkäufer 0815.at, Lieferung durch GLS.",
-        "validity": null,
-        "url": "https://www.0815.at/Familie-Gesundheit/Babyartikel/Windeln/Pampers-Baby-Dry-Pants-Gr.-6-Extra-Large-14-19kg/656659359",
-        "source_url": "https://www.0815.at/Familie-Gesundheit/Babyartikel/Windeln/Pampers-Baby-Dry-Pants-Gr.-6-Extra-Large-14-19kg/656659359",
-        "link_label": "Direkt zum Händlerangebot ↗",
-        "total": 55.99,
-        "unit_price": 0.40572463768115946,
-        "rankable": true,
-        "checked_at": "2026-12-22T01:17:16+01:00",
-        "rank": 2,
-        "historyFirstRecordedOn": "2026-11-01"
+        "checked_at": "2026-12-23T01:23:26+01:00",
+        "historyFirstRecordedOn": "2026-11-01",
+        "rank": 1
       },
       {
         "retailer": "Galaxus.at",
@@ -7643,9 +7700,9 @@
         "total": 60.72,
         "unit_price": 0.44,
         "rankable": true,
-        "checked_at": "2026-12-22T01:17:16+01:00",
-        "rank": 3,
-        "historyFirstRecordedOn": "2026-11-01"
+        "checked_at": "2026-12-23T01:23:26+01:00",
+        "historyFirstRecordedOn": "2026-11-01",
+        "rank": 2
       },
       {
         "retailer": "BIPA",
@@ -7664,9 +7721,9 @@
         "total": 62.9,
         "unit_price": 0.4557971014492754,
         "rankable": true,
-        "checked_at": "2026-12-22T01:17:16+01:00",
-        "rank": 4,
-        "historyFirstRecordedOn": "2026-11-01"
+        "checked_at": "2026-12-23T01:23:26+01:00",
+        "historyFirstRecordedOn": "2026-11-01",
+        "rank": 3
       },
       {
         "retailer": "dm.at",
@@ -7685,17 +7742,17 @@
         "total": 62.9,
         "unit_price": 0.4557971014492754,
         "rankable": true,
-        "checked_at": "2026-12-22T01:17:16+01:00",
-        "rank": 5,
-        "historyFirstRecordedOn": "2026-11-17"
+        "checked_at": "2026-12-23T01:23:26+01:00",
+        "historyFirstRecordedOn": "2026-11-17",
+        "rank": 4
       }
     ],
     "amazon_recheck_note": "Größe 6: Direktangebot mit €50,41/176 Stück wurde ca. 01:12 Uhr auf Amazon.de angezeigt. Wiederholter Seitenaufruf ca. 01:22 Uhr lieferte eine technische Fehlerseite; Angebot nicht als dauerhaft bestätigt behandelt. Marketplace-Preise ab €49,99 waren sichtbar, aber Verkäufer, Versand und Österreich-Lieferung wurden nicht verifiziert und nicht gezählt."
   },
   "news_threshold_eur_per_unit": 0.37,
-  "latest_snapshot_note": "Tagesdatensatz 2026-12-22 aktualisiert statt dupliziert. Für Größe 6 und 7 wurden je fünf direkt bestätigte Händlerangebote mit Pflichtversand und Verfügbarkeit erfasst; offene Quellen sind kein Negativnachweis. Der günstigste direkt bestätigte Stückpreis beider Größen liegt über der News-Schwelle.",
+  "latest_snapshot_note": "Tagesdatensatz 2026-12-23 aktualisiert statt dupliziert. Heute direkt bestätigt: je vier Händlerangebote für Größe 6 und 7 (Müller Österreich, Galaxus.at, BIPA, dm.at); je sechs der gewünschten zehn Händlerplätze bleiben offen. Amazon.de konnte nicht direkt bestätigt werden; Geizhals ist ein Aggregator und kein eigener Anbieter. Offene Quellen sind kein Negativnachweis.",
   "provider_history_started_on": "2026-10-18",
-  "latest_note": "22.12.2026, 01:17:16 Uhr (Europe/Vienna): Größe 7 fünf direkt bestätigte Händlerangebote, niedrigster bestätigter Stückpreis €0,460238/Einheit bei 0815.at (126 Stück, €57,99 gesamt). Amazon.de war im Direktabruf nicht zugänglich; Verkäufer-, Versand- und Lieferbedingungen bleiben offen. Geizhals ist Aggregator und wurde nicht als zusätzlicher bestätigter Händler gezählt. Lücke: 5 von 10 Plätzen.",
+  "latest_note": "Tagesdatensatz 2026-12-23 aktualisiert statt dupliziert. Heute direkt bestätigt: je vier Händlerangebote für Größe 6 und 7 (Müller Österreich, Galaxus.at, BIPA, dm.at); je sechs der gewünschten zehn Händlerplätze bleiben offen. Amazon.de konnte nicht direkt bestätigt werden; Geizhals ist ein Aggregator und kein eigener Anbieter. Offene Quellen sind kein Negativnachweis.",
   "separate_savings": [
     {
       "date": "2026-11-11",
@@ -8286,6 +8343,54 @@
       "retailer": "Geizhals.at",
       "status": "Preisvergleich für beide Größen geprüft. Aggregatorangebote wurden nicht als eigener Händler gezählt; Endpreis und AT-Lieferbarkeit müssen am konkreten Händlercheckout bestätigt werden.",
       "checked_at": "2026-12-22T01:17:16+01:00",
+      "url": "https://geizhals.at/?fs=Pampers+Baby-Dry+Pants+Gr%C3%B6%C3%9Fe+6",
+      "size7_url": "https://geizhals.at/?fs=Pampers+Baby-Dry+Pants+Gr%C3%B6%C3%9Fe+7"
+    },
+    {
+      "date": "2026-12-23",
+      "retailer": "Müller Österreich",
+      "status": "Direkt bestätigt: Größe 6 €53,65/138; Größe 7 €65,90/126. Beide Größen online nach Österreich lieferbar; 2–4 Werktage; Gratisversand-Schwelle ab €49 erreicht; regulärer Einmalkauf.",
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "url": "https://www.mueller.at/p/pampers-baby-dry-pants-gr-6-14-19kg-monatsbox-IPN2887000/",
+      "size7_url": "https://www.mueller.at/p/pampers-baby-dry-pants-gr-7-15-kg-monatsbox-IPN2887002/"
+    },
+    {
+      "date": "2026-12-23",
+      "retailer": "Galaxus.at",
+      "status": "Direkt bestätigt: Größe 6 €60,72/138; Größe 7 €63,36/126. Kostenfreie Lieferung; Lieferbestand angezeigt, voraussichtliche Zustellung 28.–29.12.2026.",
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "url": "https://www.galaxus.at/de/s10/product/pampers-baby-dry-pants-gr-6-monatsbox-138-stk-windeln-23688435",
+      "size7_url": "https://www.galaxus.at/de/s10/product/pampers-baby-dry-pants-gr-7-monatsbox-126-stk-windeln-23688437"
+    },
+    {
+      "date": "2026-12-23",
+      "retailer": "BIPA",
+      "status": "Direkt bestätigt: Größe 6 €62,90/138; Größe 7 €65,90/126. Online verfügbar, voraussichtlich 2–3 Werktage; Warenwert überschreitet die ausgewiesene €49-Freigrenze.",
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "url": "https://www.bipa.at/p/pampers-baby-dry-pants-groesse-6---13kg-19kg--monatsbox/B3-348110",
+      "size7_url": "https://www.bipa.at/p/pampers-baby-dry-pants-groesse-7--17kgplus--monatsbox/B3-348112"
+    },
+    {
+      "date": "2026-12-23",
+      "retailer": "dm.at",
+      "status": "Direkt bestätigt: Größe 6 €62,90/138; Größe 7 €65,90/126. Online verfügbar, angezeigte Zustellung 1–3 Werktage; Gratisversand ab €49 setzt Mein-dm-Konto voraus.",
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "url": "https://www.dm.at/p/d/1679518/pampers-baby-dry-baby-pants-baby-dry-paw-patrol-gr-6-extra-large-14-19-kg-monatsbox",
+      "size7_url": "https://www.dm.at/p/d/1681514/pampers-baby-dry-baby-pants-baby-dry-gr-7-17-kg-monatsbox"
+    },
+    {
+      "date": "2026-12-23",
+      "retailer": "Amazon.de",
+      "status": "Die direkte Angebotsprüfung war technisch nicht verfügbar; Verkäufer, Versanddienstleister, Pflichtversand nach Österreich und Endpreis nicht verifiziert. Offen, kein Negativnachweis.",
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "url": "https://www.amazon.de/dp/B0GHXDLVH6?th=1",
+      "size7_url": "https://www.amazon.de/dp/B0GHXJNSFY?th=1"
+    },
+    {
+      "date": "2026-12-23",
+      "retailer": "Geizhals.at",
+      "status": "Beide Größen über den Preisvergleich geprüft. Aggregierte Händlerpreise gelten nicht als eigener Anbieter und wurden mangels direkter Checkout-Prüfung nicht in die Händlerangebote aufgenommen.",
+      "checked_at": "2026-12-23T01:23:26+01:00",
       "url": "https://geizhals.at/?fs=Pampers+Baby-Dry+Pants+Gr%C3%B6%C3%9Fe+6",
       "size7_url": "https://geizhals.at/?fs=Pampers+Baby-Dry+Pants+Gr%C3%B6%C3%9Fe+7"
     }
@@ -13892,17 +13997,116 @@
           "historyFirstRecordedOn": "2026-11-17"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "checked_at": "2026-12-23T01:23:26+01:00",
+      "provider_history_started_on": "2026-11-01",
+      "provider_count": 4,
+      "requested_provider_count": 10,
+      "shortfall": 6,
+      "best_unit_price": 0.388768115942029,
+      "best_total": 53.65,
+      "retailer": "Müller Österreich",
+      "confirmed_provider_count": 4,
+      "news_alert": false,
+      "top10": [
+        {
+          "retailer": "Müller Österreich",
+          "provider": "Müller Österreich",
+          "pack": "Monatsbox",
+          "count": 138,
+          "item_price": 53.65,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0; direkt angezeigte kostenfreie Lieferung ab €49 erreicht.",
+          "availability": "Online nach Österreich lieferbar; 2–4 Werktage laut Produktseite.",
+          "conditions": "Regulärer Einmalkauf ohne Coupon oder Spar-Abo.",
+          "validity": null,
+          "url": "https://www.mueller.at/p/pampers-baby-dry-pants-gr-6-14-19kg-monatsbox-IPN2887000/",
+          "source_url": "https://www.mueller.at/p/pampers-baby-dry-pants-gr-6-14-19kg-monatsbox-IPN2887000/",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 53.65,
+          "unit_price": 0.388768115942029,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-11-01",
+          "rank": 1
+        },
+        {
+          "retailer": "Galaxus.at",
+          "provider": "Galaxus.at",
+          "pack": "Monatsbox",
+          "count": 138,
+          "item_price": 60.72,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0; kostenlose Lieferung laut Produktseite.",
+          "availability": "Mehr als zehn Einheiten beim Lieferanten; Lieferung angezeigt für 24.–28. Dezember 2026.",
+          "conditions": "Einmalkauf; keine Rabattbedingung ausgewiesen.",
+          "validity": null,
+          "url": "https://www.galaxus.at/de/s10/product/pampers-baby-dry-pants-gr-6-monatsbox-138-stk-windeln-23688435",
+          "source_url": "https://www.galaxus.at/de/s10/product/pampers-baby-dry-pants-gr-6-monatsbox-138-stk-windeln-23688435",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 60.72,
+          "unit_price": 0.44,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-11-01",
+          "rank": 2
+        },
+        {
+          "retailer": "BIPA",
+          "provider": "BIPA",
+          "pack": "Monatsbox",
+          "count": 138,
+          "item_price": 62.9,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0; Warenwert überschreitet die direkt angezeigte €49-Freigrenze.",
+          "availability": "Online verfügbar; Zustellung voraussichtlich 2–3 Werktage.",
+          "conditions": "Regulärer Einmalkauf; keine Rabattbedingung ausgewiesen.",
+          "validity": null,
+          "url": "https://www.bipa.at/p/pampers-baby-dry-pants-groesse-6---13kg-19kg--monatsbox/B3-348110",
+          "source_url": "https://www.bipa.at/p/pampers-baby-dry-pants-groesse-6---13kg-19kg--monatsbox/B3-348110",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 62.9,
+          "unit_price": 0.4557971014492754,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-11-01",
+          "rank": 3
+        },
+        {
+          "retailer": "dm.at",
+          "provider": "dm.at",
+          "pack": "Monatsbox",
+          "count": 138,
+          "item_price": 62.9,
+          "shipping": 0,
+          "shipping_note": "Pflichtversand €0 bei Erreichen der €49-Freigrenze mit Mein-dm-Konto.",
+          "availability": "Online verfügbar; Zustellung voraussichtlich 1–3 Werktage, nicht in Filialen verfügbar.",
+          "conditions": "Einmalkauf; kostenloser Versand ab €49 setzt Mein-dm-Konto voraus.",
+          "validity": null,
+          "url": "https://www.dm.at/p/d/1679518/pampers-baby-dry-baby-pants-baby-dry-paw-patrol-gr-6-extra-large-14-19-kg-monatsbox",
+          "source_url": "https://www.dm.at/p/d/1679518/pampers-baby-dry-baby-pants-baby-dry-paw-patrol-gr-6-extra-large-14-19-kg-monatsbox",
+          "link_label": "Direkt zum Händlerangebot ↗",
+          "total": 62.9,
+          "unit_price": 0.4557971014492754,
+          "rankable": true,
+          "checked_at": "2026-12-23T01:23:26+01:00",
+          "historyFirstRecordedOn": "2026-11-17",
+          "rank": 4
+        }
+      ]
     }
   ],
   "size6_provider_history_started_on": "2026-11-01",
-  "latest_snapshot_date": "2026-12-22",
+  "latest_snapshot_date": "2026-12-23",
   "news_alert_below": 0.37,
   "news_alert": false,
-  "provider_count": 5,
+  "provider_count": 4,
   "requested_provider_count": 10,
-  "shortfall": 5,
-  "confirmed_provider_count": 5,
-  "best_total": 57.99,
-  "best_unit_price": 0.4602380952380953,
-  "retailer": "0815.at"
+  "shortfall": 6,
+  "confirmed_provider_count": 4,
+  "best_total": 63.36,
+  "best_unit_price": 0.5028571428571429,
+  "retailer": "Galaxus.at"
 }
