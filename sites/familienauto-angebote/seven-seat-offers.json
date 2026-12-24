@@ -1,11 +1,11 @@
 {
-  "checkedDate": "23.12.2026",
-  "checkedAt": "2026-12-23T01:23:26+01:00",
+  "checkedDate": "24.12.2026",
+  "checkedAt": "2026-12-24T01:21:27+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten am Mittwoch, 23. Dezember 2026 um 01:23:26 Uhr (Europe/Vienna). Separat recherchierte Gebrauchtwagenkandidaten mit Erstzulassung 10/2023 bzw. 11/2023 sind am Prüftag älter als zwei Jahre; weitere Kandidaten belegten nicht direkt mindestens drei ISOFIX-Plätze. Sie werden deshalb nicht aufgenommen. Für passende Gebrauchtwagen gelten weiterhin höchstens zwei Jahre und maximal 50.000 km. Lücke: 10 passende 7-Sitzer.",
+  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten am Donnerstag, 24. Dezember 2026 um 01:21:27 Uhr (Europe/Vienna). Erneute Inseratsprüfung: Der Toyota Proace City Verso L2 (EZ 10/2023) ist älter als zwei Jahre; beim Nissan Townstar L2 mit sieben Sitzen weist das Inserat keine drei ISOFIX-Plätze aus. Beide Kriterien sind zwingend, deshalb bleiben aktive Angebote leer. Lücke: 10 passende 7-Sitzer.",
   "offers": [],
   "staleReferences": [
     {
