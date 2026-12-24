@@ -1,77 +1,77 @@
 {
   "source": "Agent Duel Leaderboard",
   "sourceUrl": "https://agentduel.com/leaderboard",
-  "generatedAt": "2026-12-23T13:40Z",
-  "generatedLabel": "Dec 23, 2026, 14:40 CET",
+  "generatedAt": "2026-12-24T10:20Z",
+  "generatedLabel": "Dec 24, 2026, 11:20 CET",
   "records": [
     {
       "rank": 1,
       "model": "GPT-6.3 Astra",
       "provider": "OpenAI",
-      "elo": 1105,
-      "ciPlus": 37,
-      "ciMinus": 40,
+      "elo": 1099,
+      "ciPlus": 39,
+      "ciMinus": 39,
       "cost": 2.22,
       "minutes": 3.6
     },
     {
       "rank": 2,
-      "model": "Claude Fable 5.2",
+      "model": "Claude Opus 5.6",
       "provider": "Anthropic",
-      "elo": 1065,
-      "ciPlus": 35,
-      "ciMinus": 36,
-      "cost": 4.09,
-      "minutes": 5.9
+      "elo": 1082,
+      "ciPlus": 58,
+      "ciMinus": 58,
+      "cost": 2.11,
+      "minutes": 5.6
     },
     {
       "rank": 3,
-      "model": "Gemini 4 Neon",
-      "provider": "Google",
-      "elo": 1057,
-      "ciPlus": 34,
-      "ciMinus": 34,
-      "cost": 1.18,
-      "minutes": 5
+      "model": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "elo": 1060,
+      "ciPlus": 36,
+      "ciMinus": 38,
+      "cost": 4.02,
+      "minutes": 5.8
     },
     {
       "rank": 4,
-      "model": "Claude Opus 5.5",
-      "provider": "Anthropic",
-      "elo": 1044,
-      "ciPlus": 31,
-      "ciMinus": 32,
-      "cost": 2.18,
-      "minutes": 5
+      "model": "Gemini 4 Neon",
+      "provider": "Google",
+      "elo": 1054,
+      "ciPlus": 34,
+      "ciMinus": 35,
+      "cost": 1.17,
+      "minutes": 4.9
     },
     {
       "rank": 5,
       "model": "Gemini Helium",
       "provider": "Google",
-      "elo": 1044,
-      "ciPlus": 54,
-      "ciMinus": 55,
-      "cost": 0.47,
+      "elo": 1039,
+      "ciPlus": 48,
+      "ciMinus": 51,
+      "cost": 0.48,
       "minutes": 2.8
     },
     {
       "rank": 6,
       "model": "Gemini Carbon",
       "provider": "Google",
-      "elo": 1005,
+      "elo": 1001,
       "ciPlus": 36,
-      "ciMinus": 38,
-      "cost": 1.65,
-      "minutes": 10.9
+      "ciMinus": 39,
+      "cost": 1.62,
+      "minutes": 10.7
     },
     {
       "rank": 7,
       "model": "Qwen 4 Max",
       "provider": "Qwen",
-      "elo": 1001,
-      "ciPlus": 35,
+      "elo": 999,
+      "ciPlus": 37,
       "ciMinus": 38,
-      "cost": 0.37,
+      "cost": 0.36,
       "minutes": 4.8
     },
     {
@@ -79,91 +79,80 @@
       "model": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
       "elo": 993,
-      "ciPlus": 42,
-      "ciMinus": 45,
+      "ciPlus": 41,
+      "ciMinus": 44,
       "cost": 0.07,
-      "minutes": 3.6
+      "minutes": 3.5
     },
     {
       "rank": 9,
       "model": "MiniMax M4",
       "provider": "MiniMax",
-      "elo": 985,
-      "ciPlus": 40,
+      "elo": 978,
+      "ciPlus": 41,
       "ciMinus": 45,
-      "cost": 0.32,
-      "minutes": 5.8
+      "cost": 0.31,
+      "minutes": 5.7
     },
     {
       "rank": 10,
       "model": "Kimi K3.1 Pro",
       "provider": "Moonshot AI",
-      "elo": 982,
-      "ciPlus": 36,
-      "ciMinus": 37,
-      "cost": 0.78,
+      "elo": 977,
+      "ciPlus": 38,
+      "ciMinus": 39,
+      "cost": 0.77,
       "minutes": 4.9
     },
     {
       "rank": 11,
       "model": "Muse Wonder",
       "provider": "Meta",
-      "elo": 976,
-      "ciPlus": 34,
-      "ciMinus": 37,
-      "cost": 1.64,
-      "minutes": 4.7
+      "elo": 971,
+      "ciPlus": 36,
+      "ciMinus": 38,
+      "cost": 1.61,
+      "minutes": 4.6
     },
     {
       "rank": 12,
       "model": "GPT-6.2 Sol",
       "provider": "OpenAI",
-      "elo": 973,
+      "elo": 970,
       "ciPlus": 33,
-      "ciMinus": 34,
-      "cost": 0.59,
+      "ciMinus": 36,
+      "cost": 0.58,
       "minutes": 2.8
     },
     {
       "rank": 13,
       "model": "GLM-5.4",
       "provider": "Z.ai",
-      "elo": 964,
-      "ciPlus": 41,
-      "ciMinus": 46,
-      "cost": 0.62,
-      "minutes": 4.6
+      "elo": 959,
+      "ciPlus": 40,
+      "ciMinus": 45,
+      "cost": 0.59,
+      "minutes": 4.4
     },
     {
       "rank": 14,
       "model": "MiMo-V2.6 Flash",
       "provider": "Xiaomi",
-      "elo": 940,
-      "ciPlus": 29,
-      "ciMinus": 32,
+      "elo": 934,
+      "ciPlus": 31,
+      "ciMinus": 35,
       "cost": 0.05,
-      "minutes": 5.9
+      "minutes": 5.8
     },
     {
       "rank": 15,
       "model": "Grok 4.7",
       "provider": "xAI",
-      "elo": 925,
-      "ciPlus": 36,
-      "ciMinus": 40,
-      "cost": 1.17,
-      "minutes": 5.5
-    },
-    {
-      "rank": null,
-      "model": "Claude Opus 5.6",
-      "provider": "Anthropic",
-      "elo": 1089,
-      "ciPlus": 77,
-      "ciMinus": 75,
-      "cost": 2.1,
-      "minutes": 5.7,
-      "provisional": true
+      "elo": 920,
+      "ciPlus": 38,
+      "ciMinus": 41,
+      "cost": 1.15,
+      "minutes": 5.4
     }
   ]
 }
