@@ -148,11 +148,11 @@
   $("webdev-zoom-in").addEventListener("click",()=>zoom(.72));$("webdev-zoom-out").addEventListener("click",()=>zoom(1.38));$("webdev-zoom-reset").addEventListener("click",()=>{if(view)fit();});
   $("webdev-search").addEventListener("input",renderRows);$("webdev-sort").addEventListener("change",renderRows);
   $("webdev-frontier-toggle").addEventListener("click",e=>{tableFrontier=!tableFrontier;e.currentTarget.setAttribute("aria-pressed",String(tableFrontier));renderRows();});
-  fetch("./webdev-data.json?v=20261223").then(r=>{if(!r.ok)throw new Error("WebDev snapshot could not load.");return r.json();}).then(snapshot=>{
+  fetch("./webdev-data.json?v=20261225").then(r=>{if(!r.ok)throw new Error("WebDev snapshot could not load.");return r.json();}).then(snapshot=>{
     const picker=$("webdev-period");
     function refresh(){
     const latest=picker.value==="latest";
-    const current=snapshot.latest.map(r=>({...r,captureLabel:"Dec 22, 2026 frontier"}));
+    const current=snapshot.latest.map(r=>({...r,captureLabel:"Dec 23, 2026 frontier"}));
     const currentNames=new Set(current.map(r=>r.model));
     const archive=snapshot.records.filter(r=>!currentNames.has(r.model) && !(r.model==="Muse Ember (Max)" && currentNames.has("Muse Ember 1.0 (Max)"))).map(r=>({...r,captureLabel:`Archive: score ${r.scoreCapturedAt || 'Nov 23'}, cost ${r.costCapturedAt || "unavailable"}`}));
     data=latest?[...current,...archive]:snapshot.records.map(r=>({...r,captureLabel:`Archive: score ${r.scoreCapturedAt || 'Nov 23'}, cost ${r.costCapturedAt || "unavailable"}`}));
@@ -160,7 +160,7 @@
     frontier=latest?current:snapshot.sourceFrontier.map(name=>plotted.find(r=>r.model===name)).filter(Boolean);
     if(!latest&&frontier.length!==snapshot.sourceFrontier.length)throw new Error("The source frontier could not be matched to the snapshot.");
     placements=positionLabels(plotted);drawScene();renderChips();renderRows();initial();
-    $("webdev-snapshot").textContent=latest?`${plotted.length} models plotted · Dec 22 frontier plus older snapshots · ${frontier.length} frontier models`:`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
+    $("webdev-snapshot").textContent=latest?`${plotted.length} models plotted · Dec 23 frontier plus older snapshots · ${frontier.length} frontier models`:`Board: ${snapshot.boardDate} · captured ${snapshot.capturedAt} · frontier checked ${snapshot.frontierCapturedAt} · ${plotted.length} plotted · ${snapshot.withoutCost} ranked models without cost`;
     }
     picker.addEventListener("change",refresh);refresh();
     new ResizeObserver(()=>{if(!view)return;const old=dims;dims=metrics();if(old.width!==dims.width||old.height!==dims.height){const cx=view.x+view.w/2,cy=view.y+view.h/2,h=view.w*dims.height/dims.width;view=clamp({x:cx-view.w/2,y:cy-h/2,w:view.w,h});display();}}).observe(wrap);
