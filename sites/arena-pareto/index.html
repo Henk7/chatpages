@@ -331,7 +331,7 @@
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
       <div id="coding-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>This separate chart uses Arena Agent’s code-only Coding Index, not the overall Agent Arena Index or WebDev benchmark. The green line uses Arena’s December 22 frontier scores and 60-day median costs. Other points and ranks come from earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. Scores use the Coding Index scale and should not be compared numerically with the overall Agent Arena Index or WebDev ratings. <a href="https://arena.ai/leaderboard/agent/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
+        <p>This separate chart uses Arena Agent’s code-only Coding Index, not the overall Agent Arena Index or WebDev benchmark. The green line uses Arena’s December 23 frontier scores and 60-day median costs. Other points and ranks come from earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. Scores use the Coding Index scale and should not be compared numerically with the overall Agent Arena Index or WebDev ratings. <a href="https://arena.ai/leaderboard/agent/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
         <details class="coding-list"><summary>Browse coding models</summary>
         <div class="table-controls">
           <div class="control-group">
@@ -390,7 +390,7 @@
         <div>
           <h2 id="webdev-chart-title">WebDev Arena · Pareto frontier</h2>
           <p>Web-app ratings vs. median cost per task · all models with cost data stay visible</p>
-          <label>WebDev data <select id="webdev-period"><option value="latest">Dec 22 frontier + older snapshots</option><option value="archive">Nov 23 · Full leaderboard archive</option></select></label><p id="webdev-snapshot">Loading WebDev snapshot…</p>
+          <label>WebDev data <select id="webdev-period"><option value="latest">Dec 23 frontier + older snapshots</option><option value="archive">Nov 23 · Full leaderboard archive</option></select></label><p id="webdev-snapshot">Loading WebDev snapshot…</p>
         </div>
         <div class="legend" aria-label="WebDev chart legend">
           <span class="legend-item"><i class="legend-dot" aria-hidden="true"></i>Model name + provider mark</span>
@@ -414,7 +414,7 @@
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
       <div id="webdev-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="webdev-details">
-        <p>The default view combines Arena’s December 22 frontier with models from the November 23 archive. The green line represents only the December 22 frontier; archived scores and costs are older, so points and ranks are not directly current or fully comparable. Costs are rounded to cents. Models without costs remain in the table. WebDev ratings and Agent Arena scores measure different things. <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
+        <p>The default view combines Arena’s December 23 frontier with models from the November 23 archive. The green line represents only the December 23 frontier; archived scores and costs are older, so points and ranks are not directly current or fully comparable. Costs are rounded to cents. Models without costs remain in the table. WebDev ratings and Agent Arena scores measure different things. <a href="https://arena.ai/leaderboard/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
         <details class="webdev-list"><summary>Browse ranked models</summary>
         <div class="table-controls">
           <div class="control-group">
@@ -751,7 +751,7 @@
           <span><strong>${sessions}</strong> Arena sessions</span>
           <span>Base leaderboard <strong>${meta.pageDate}</strong></span>\n          <span>Full table captured <strong>${meta.capturedDate}</strong></span>\n          <span>Cost availability checked <strong>${meta.costAvailabilityCheckedAt}</strong></span>\n          <span>Published frontier checked <strong>${meta.frontierCapturedAt}</strong></span>
         `;
-        $("#snapshot-note").innerHTML = `The green line uses Arena’s December 22 frontier scores and median costs over 60 days. Other points and ranks include earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. ${data.length} models have costs and ${missing} are listed as N/A. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
+        $("#snapshot-note").innerHTML = `The green line uses Arena’s December 23 frontier scores and median costs over 60 days. Other points and ranks include earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. ${data.length} models have costs and ${missing} are listed as N/A. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
       }
     function renderFrontier() {
         const holder = $("#frontier-list");
@@ -1197,7 +1197,7 @@
         URL.revokeObjectURL(url);
       });
 
-      fetch("./data.json?v=20261223")
+      fetch("./data.json?v=20261225")
         .then((response) => { if (!response.ok) throw new Error("Could not load the model snapshot."); return response.json(); })
         .then((snapshot) => {
           allData = snapshot.records;
@@ -1223,8 +1223,8 @@
     })();
   </script>
   <script src="./agentduel.js?v=20261224"></script>
-  <script src="./webdev.js?v=20261223"></script>
-<script src="./coding.js?v=20261223"></script>
+  <script src="./webdev.js?v=20261225"></script>
+<script src="./coding.js?v=20261225"></script>
   <script src="./benchmark-pareto.js?v=20261220"></script>
   <script>
     (() => {
