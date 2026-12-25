@@ -24,7 +24,7 @@
 </main><footer class="footer"><div class="wrap">Recherchestand: <span id="footerDate">18.12.2026</span> · Wöchentlich geplante Aktualisierung · <a href="../">Zur Seitenübersicht</a><br>Preise laut verlinkten Quellen; keine bezahlte Platzierung. Bestätigte Versand- und Variantendaten sind gesondert ausgewiesen.</div></footer>
 <script>
 'use strict';
-const eur=n=>new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR'}).format(n);
+const eur=n=>{const value=Number(n);return Number.isFinite(value)?new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR'}).format(value):'Preis auf Anfrage'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date=s=>{const x=new Date(`${s}T12:00:00`);return Number.isNaN(x.valueOf())?s:new Intl.DateTimeFormat('de-AT',{day:'2-digit',month:'2-digit',year:'numeric'}).format(x)};
 const groups={auto:'Automatik / Lagerzufuhr prüfen',optional:'Saugung nachrüstbar',unclear:'Ausstattung klären',manual:'Mehr Handarbeit / unklar'};
