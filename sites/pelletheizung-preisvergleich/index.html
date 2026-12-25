@@ -47,11 +47,11 @@ function offerCard(o){
 function renderManufacturers(){const target=document.querySelector('#manufacturers');target.innerHTML=(data.manufacturers||[]).map(m=>{const links=Array.isArray(m.priceLinks)&&m.priceLinks.length?m.priceLinks.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a>`).join(''):`<a href="${esc(m.offerUrl)}" target="_blank" rel="noopener noreferrer">${m.price==='Auf Anfrage'?'Kontakt / Service':'Zum Preisangebot'}</a>`;return `<article class="maker"><div class="maker-head"><div><h3>${esc(m.name)}</h3><div class="model">${esc(m.model)}</div></div><span class="kw">${esc(m.power)}</span></div><div class="maker-price">${esc(m.price)}</div><p class="maker-price-note">${esc(m.priceNote)}</p><dl><div><dt>Pelletzufuhr</dt><dd>${esc(m.fuel)}</dd></div><div><dt>Reinigung und Asche</dt><dd>${esc(m.cleaning)}</dd></div><div><dt>Weitere Funktionen</dt><dd>${esc(m.extra)}</dd></div><div><dt>Pufferspeicher</dt><dd>${esc(m.buffer)}</dd></div><div><dt>Service in Österreich</dt><dd>${esc(m.service)}</dd></div></dl><div class="maker-links">${links}<a href="${esc(m.techUrl)}" target="_blank" rel="noopener noreferrer">Modell und Technik / Service</a></div></article>`}).join('')}
 function renderHighlights(){
  const specs=[
-  ["robin-paket800","24 kW + 800-l-Puffer · Handfüllung; Saugset extra"],
-  ["atmos-p25-kamdi24","24 kW Basis-Set · ohne Puffer und externes Lager"],
-  ["thermoflux-135-klimaworld","25 kW · 135-kg-Handfüllbehälter · ohne Puffer"],
-  ["hargassner-smart-pk25-solarvic","25 kW · 174-kg-Handfüllbehälter · kein Puffer"],
-  ["atmos-p25-solarprofi-fullset","24 kW + 1.000-l-Hygienepuffer und Partikelfilter"]
+  ["optima25-pko800-willhaben","25 kW + 800-l-Puffer · Handfüllbehälter; Reinigung offen"],
+  ["svarog-ecopellet-25-solarplaza","25 kW · 280-l-Behälter · kein Puffer; Reinigung offen"],
+  ["atmos-p25-paw1000-haustechnik","24 kW + 1.000-l-Hygienepuffer · 500-l-Silo; Lieferumfang prüfen"],
+  ["ssp-pellets-kombi-24-1000","24 kW + 1.000-l-Puffer · Lagerzufuhr und Steuerstatus offen"],
+  ["biostar-sanitaerprofi-23","BIOSTAR 23 · EC-Filter; ohne Austragung, +54 € Zuschlag/Fracht"]
  ];
  document.querySelector("#spotlight").innerHTML=specs.map(([id,label])=>{const o=data.offers.find(x=>x.id===id);if(!o)return "";return `<article class="panel"><span class="overline">${esc(label)}</span><h3>${esc(o.model)}</h3><div class="large-price">${o.starting?"ab ":""}${eur(o.price)}</div><p>${esc(o.scope)}</p><p><strong>Pelletzufuhr:</strong> ${esc(o.vacuum)}</p><p><strong>Offen:</strong> ${esc(o.caveat)}</p><a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Angebot ansehen</a></article>`}).join("")
 }
