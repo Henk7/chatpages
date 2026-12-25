@@ -1,11 +1,11 @@
 {
-  "checkedDate": "24.12.2026",
-  "checkedAt": "2026-12-24T01:21:27+01:00",
+  "checkedDate": "25.12.2026",
+  "checkedAt": "2026-12-25T01:20:56+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "0 von 10 direkt bestätigten passenden 7-Sitzer-Angeboten am Donnerstag, 24. Dezember 2026 um 01:21:27 Uhr (Europe/Vienna). Erneute Inseratsprüfung: Der Toyota Proace City Verso L2 (EZ 10/2023) ist älter als zwei Jahre; beim Nissan Townstar L2 mit sieben Sitzen weist das Inserat keine drei ISOFIX-Plätze aus. Beide Kriterien sind zwingend, deshalb bleiben aktive Angebote leer. Lücke: 10 passende 7-Sitzer.",
+  "statusNote": "Freitag, 25. Dezember 2026, Freitag, 25. Dezember 2026 um 01:20:56 Uhr (Europe/Vienna): 0 von 10 direkt bestätigten passenden 7-Sitzern. Der erneut geprüfte Fiat Doblò (EZ 02/2026, 50 km, sieben Sitze, €28.590) hat im konkreten Inserat nur eine allgemeine ISOFIX-Angabe; drei einzelne Plätze sind nicht belegt. Der Toyota Proace City Verso L2 (EZ 10/2023) überschreitet die Altersgrenze von zwei Jahren; beim Nissan Townstar L2 ist keine dreifache ISOFIX-Ausstattung am konkreten Inserat belegt. Daher bleibt die Trefferliste leer; Lücke: 10 Angebote.",
   "offers": [],
   "staleReferences": [
     {
@@ -661,14 +661,14 @@
         "3× ISOFIX · drei Einzelsitze in Reihe 2 laut Fiat-Herstellerbeleg; Inserat bestätigt 7-Sitzer und ISOFIX",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "01.12.2026",
-      "checkedAt": "2026-12-01T21:31:39+01:00",
+      "checkedDate": "25.12.2026",
+      "checkedAt": "2026-12-25T01:20:56+01:00",
       "checked": false,
       "lowestMatchingTrim": false,
       "change": "Inserat am Dienstag, 1. Dezember 2026 um 21:31:39 Uhr (Europe/Vienna) direkt geöffnet; Angebot weiterhin sichtbar. Preis, Erstzulassung und Kilometerstand erneut am konkreten Inserat geprüft; die Altersgrenze von höchstens zwei Jahren und höchstens 50.000 km gilt für den Stichtag 1.12.2026. Sitzplätze und ISOFIX bleiben anhand Inserat bzw. passender Herstellerkonfiguration belegt.",
       "rank": 8,
       "rankLabel": "Abgelaufen · entfernt am 2.12.2026",
-      "staleReferenceReason": "Direktprüfung am 2.12.2026: Die Inserats-URL leitet nur noch auf eine allgemeine Fahrzeugkategorie weiter; Verfügbarkeit und Angebot sind nicht mehr konkret bestätigt. Aus der aktiven Liste entfernt."
+      "staleReferenceReason": "Am 25.12.2026 direkt geprüft: aktives 7-Sitzer-Inserat, EZ 02/2026, 50 km, Preis €28.590. Das Inserat nennt ISOFIX nur allgemein und bestätigt nicht mindestens drei Plätze; deshalb kein qualifizierter Treffer."
     },
     {
       "model": "Opel Combo XL 1.5 Diesel 130",
