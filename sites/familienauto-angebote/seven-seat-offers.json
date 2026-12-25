@@ -5,7 +5,7 @@
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "Freitag, 25. Dezember 2026, Freitag, 25. Dezember 2026 um 01:20:56 Uhr (Europe/Vienna): 0 von 10 direkt bestätigten passenden 7-Sitzern. Der erneut geprüfte Fiat Doblò (EZ 02/2026, 50 km, sieben Sitze, €28.590) hat im konkreten Inserat nur eine allgemeine ISOFIX-Angabe; drei einzelne Plätze sind nicht belegt. Der Toyota Proace City Verso L2 (EZ 10/2023) überschreitet die Altersgrenze von zwei Jahren; beim Nissan Townstar L2 ist keine dreifache ISOFIX-Ausstattung am konkreten Inserat belegt. Daher bleibt die Trefferliste leer; Lücke: 10 Angebote.",
+  "statusNote": "7-Sitzer: 0 von 10 direkt bestätigten passenden Angeboten. Der geprüfte Fiat Doblò (EZ 02/2026, 50 km, sieben Sitze, €28.590) nennt ISOFIX nur allgemein; drei einzelne Plätze sind nicht belegt. Der Toyota Proace City Verso L2 (EZ 10/2023) überschreitet die Altersgrenze, und beim Nissan Townstar L2 sind drei ISOFIX-Plätze am konkreten Inserat nicht ausgewiesen. Lücke: 10 Angebote.",
   "offers": [],
   "staleReferences": [
     {
