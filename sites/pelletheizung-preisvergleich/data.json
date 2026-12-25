@@ -216,7 +216,7 @@
       "model": "Fröling PE1 Pellet 25 Paket",
       "seller": "Heizprofishop",
       "kw": 25,
-      "price": "Ab-Preis",
+      "price": 13255.2,
       "url": "https://www.heizprofishop.at/Froeling-PE1-25kW-Komplettset",
       "scope": "Fröling PE1 Pellet 25 Paket ab 13.255,20 € inkl. 20 % AT-USt.; Austragung, Puffer und Saugschlauch sind auswählbar. Kein konkreter 800/825/1.000-l-Speicherpreis im Ab-Preis festgelegt.",
       "vacuum": "Saugmodul und Zyklon im Set; Entnahmesystem und Schlauch konfigurationsabhängig, konkrete Auswahl nicht ausgewiesen.",
@@ -261,8 +261,8 @@
         },
         {
           "date": "2026-12-25",
-          "price": "Ab-Preis",
-          "type": "Angebotspreis"
+          "price": 13255.2,
+          "type": "Ab-Preis"
         }
       ],
       "availability": "Sofort verfügbar; Lieferzeit 2–3 Wochen innerhalb Österreich laut Händler, Ausland abweichend.",
@@ -277,7 +277,7 @@
       "model": "Fröling P5 Pellet 25 Paket",
       "seller": "Heizprofishop",
       "kw": 25,
-      "price": "Ab-Preis",
+      "price": 13711.2,
       "url": "https://www.heizprofishop.at/Froeling-P5-25kW-Komplettset",
       "scope": "Fröling P5 Pellet 25 Paket ab 13.711,20 € inkl. 20 % AT-USt.; wahlweise Cube300 oder RS4/RS8, passende Schläuche und Puffer-/Hygienepufferkonfiguration; Preis ist ein Ab-Preis, keine festgelegte 800–1.000-l-Variante.",
       "vacuum": "Saugmodul/Zyklon auswählbar; konkrete Lagerentnahme und Schlauchkonfiguration nicht im Ab-Preis bestätigt.",
@@ -322,8 +322,8 @@
         },
         {
           "date": "2026-12-25",
-          "price": "Ab-Preis",
-          "type": "Angebotspreis"
+          "price": 13711.2,
+          "type": "Ab-Preis"
         }
       ],
       "availability": "Sofort verfügbar; etwa 3 Wochen Lieferzeit innerhalb Österreich laut Händler, Ausland abweichend.",
