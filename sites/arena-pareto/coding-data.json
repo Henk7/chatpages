@@ -10,15 +10,13 @@
   "currency": "USD",
   "sourceFrontier": [
     "Claude Fable 5.2 (Max)",
-    "GPT-6.3 Astra (Max)",
+    "Claude Opus 5.6 (High)",
     "Claude Sonnet 5.6 (Max)",
     "GPT-6.3 Astra (Medium)",
     "Kimi K3.2 Flash (Max)",
     "GPT-6.1 Terra (Medium)",
     "DeepSeek-V4.1-Flash-20261214 (Max)",
-    "DeepSeek-V4.1-Flash-20261017 (Max)",
-    "GPT-6 Luna (Max)",
-    "MiMo-V2.6-Flash",
+    "Hy4.1 Flash (High)",
     "Muse Ember 1.1 (Max)",
     "Muse Ember (Max)",
     "GPT-6 Luna (Low)"
@@ -27,10 +25,10 @@
     {
       "rank": 1,
       "model": "Claude Fable 5.2 (Max)",
-      "score": 1485,
-      "cost": 22.79,
-      "costCapturedAt": "2026-12-22",
-      "scoreCapturedAt": "2026-12-22"
+      "score": 1484,
+      "cost": 22.78,
+      "costCapturedAt": "2026-12-23",
+      "scoreCapturedAt": "2026-12-23"
     },
     {
       "model": "GPT-6.3 Astra (Max)",
@@ -198,10 +196,10 @@
     {
       "rank": 24,
       "model": "GPT-6.1 Terra (Medium)",
-      "score": 1193,
+      "score": 1191,
       "cost": 0.27,
-      "costCapturedAt": "2026-12-22",
-      "scoreCapturedAt": "2026-12-22"
+      "costCapturedAt": "2026-12-23",
+      "scoreCapturedAt": "2026-12-23"
     },
     {
       "rank": 23,
@@ -345,10 +343,10 @@
     {
       "rank": 52,
       "model": "Muse Ember (Max)",
-      "score": 1089,
+      "score": 1090,
       "cost": 0.02,
-      "costCapturedAt": "2026-12-22",
-      "scoreCapturedAt": "2026-12-22"
+      "costCapturedAt": "2026-12-23",
+      "scoreCapturedAt": "2026-12-23"
     },
     {
       "rank": 42,
@@ -425,8 +423,8 @@
       "model": "GPT-6 Luna (Low)",
       "score": 1035,
       "cost": 0.01,
-      "costCapturedAt": "2026-12-22",
-      "scoreCapturedAt": "2026-12-22"
+      "costCapturedAt": "2026-12-23",
+      "scoreCapturedAt": "2026-12-23"
     },
     {
       "rank": 53,
@@ -550,26 +548,26 @@
     {
       "model": "Muse Ember 1.1 (Max)",
       "rank": 31,
-      "score": 1100,
+      "score": 1105,
       "cost": 0.07,
-      "costCapturedAt": "2026-12-22",
-      "scoreCapturedAt": "2026-12-22"
+      "costCapturedAt": "2026-12-23",
+      "scoreCapturedAt": "2026-12-23"
     },
     {
       "model": "GPT-6.3 Astra (Medium)",
       "rank": 4,
       "score": 1365,
       "cost": 1.61,
-      "costCapturedAt": "2026-12-22",
-      "scoreCapturedAt": "2026-12-22"
+      "costCapturedAt": "2026-12-23",
+      "scoreCapturedAt": "2026-12-23"
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
       "rank": 27,
-      "score": 1189,
+      "score": 1188,
       "cost": 0.26,
-      "costCapturedAt": "2026-12-22",
-      "scoreCapturedAt": "2026-12-22"
+      "costCapturedAt": "2026-12-23",
+      "scoreCapturedAt": "2026-12-23"
     },
     {
       "rank": 17,
@@ -598,21 +596,37 @@
     {
       "model": "Claude Sonnet 5.6 (Max)",
       "rank": 4,
-      "score": 1391,
-      "cost": 5.05,
-      "scoreCapturedAt": "2026-12-22",
-      "costCapturedAt": "2026-12-22"
+      "score": 1383,
+      "cost": 5.28,
+      "scoreCapturedAt": "2026-12-23",
+      "costCapturedAt": "2026-12-23"
     },
     {
       "model": "Kimi K3.2 Flash (Max)",
       "rank": -179,
-      "score": 1266,
+      "score": 1243,
       "cost": 0.48,
-      "scoreCapturedAt": "2026-12-22",
-      "costCapturedAt": "2026-12-22"
+      "scoreCapturedAt": "2026-12-23",
+      "costCapturedAt": "2026-12-23"
+    },
+    {
+      "model": "Claude Opus 5.6 (High)",
+      "rank": -180,
+      "score": 1432,
+      "cost": 5.43,
+      "scoreCapturedAt": "2026-12-23",
+      "costCapturedAt": "2026-12-23"
+    },
+    {
+      "model": "Hy4.1 Flash (High)",
+      "rank": -181,
+      "score": 1147,
+      "cost": 0.1,
+      "scoreCapturedAt": "2026-12-23",
+      "costCapturedAt": "2026-12-23"
     }
   ],
-  "frontierCapturedAt": "December 22, 2026",
+  "frontierCapturedAt": "December 23, 2026",
   "costAvailabilityCheckedAt": "November 30, 2026",
   "frontierCostWindowDays": 60
 }
