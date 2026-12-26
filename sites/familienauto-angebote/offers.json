@@ -1,11 +1,11 @@
 {
-  "checkedDate": "25.12.2026",
-  "checkedAt": "2026-12-25T01:20:56+01:00",
+  "checkedDate": "26.12.2026",
+  "checkedAt": "2026-12-26T01:09:39+01:00",
   "checked": true,
   "requiredCount": 20,
   "confirmedCount": 2,
   "shortfall": 18,
-  "statusNote": "Prüfstand Freitag, 25. Dezember 2026 um 01:20:56 Uhr (Europe/Vienna): 2 von 20 passenden Hauptangeboten direkt am konkreten Inserat bestätigt; 18 Plätze bleiben offen. Beide Inserate sind aktiv; Preis, Erstzulassung, Laufleistung, fünf Sitze und drei ISOFIX-Plätze sind ausgewiesen. Für Gebrauchtwagen gilt höchstens 50.000 km und eine Erstzulassung innerhalb der letzten zwei Jahre; monatlich ungenaue oder nicht belegte Angaben zählen nicht als Treffer.",
+  "statusNote": "Prüfstand Samstag, 26. Dezember 2026 um 01:09:39 Uhr (Europe/Vienna): 2 von 20 passenden Hauptangeboten direkt am konkreten Inserat bestätigt; 18 Plätze bleiben offen. Beide Inserate sind aktiv; Preis, Erstzulassung, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze sind ausgewiesen. Für Gebrauchtwagen gilt höchstens 50.000 km und eine Erstzulassung innerhalb der letzten zwei Jahre; monatlich ungenaue oder nicht belegte Angaben zählen nicht als Treffer.",
   "unqualifiedLeads": [
     {
       "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/nutzfahrzeuge/toyota-pro-ace-proace-city-verso-l2-1-5-d-4d-130-auto-7-sitze-1016423009/",
@@ -43,9 +43,9 @@
       "basis": "Active · 5-Sitzer",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/toyota-sonstige-proace-city-verso-l1-1-2-active-top-finanzi-2063439353/",
       "cost": "Österreichischer Verkaufspreis laut Inserat; Finanzierung wird separat angeboten. Eventuelle Nebenkosten beim Händler klären.",
-      "change": "Am Freitag, 25. Dezember 2026 um 01:20:56 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Die Altersgrenze von zwei Jahren und Laufleistungsgrenze von 50.000 km wurden für den heutigen Prüftag neu berechnet.",
-      "checkedDate": "25.12.2026",
-      "checkedAt": "2026-12-25T01:20:56+01:00",
+      "change": "Am Samstag, 26. Dezember 2026 um 01:09:39 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Altersgrenze von zwei Jahren und Laufleistungsgrenze von 50.000 km für den Prüftag neu berechnet.",
+      "checkedDate": "26.12.2026",
+      "checkedAt": "2026-12-26T01:09:39+01:00",
       "checked": true,
       "lowestMatchingTrim": true,
       "rank": 1,
@@ -55,8 +55,8 @@
       "country": "AT",
       "iso": "3× ISOFIX · alle drei Plätze in Reihe 2 laut Inserat",
       "cost": "Inserierter österreichischer Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten sind nicht ausgewiesen und vor Kauf zu klären.",
-      "checkedDate": "25.12.2026",
-      "checkedAt": "2026-12-25T01:20:56+01:00",
+      "checkedDate": "26.12.2026",
+      "checkedAt": "2026-12-26T01:09:39+01:00",
       "checked": true,
       "lowestMatchingTrim": false,
       "seats": "5",
@@ -83,7 +83,7 @@
       ],
       "basis": "Plus · Gebrauchtwagen",
       "proof": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-m-bhdi-100-plus-top-finanzieren-2132326872/",
-      "change": "Am Freitag, 25. Dezember 2026 um 01:20:56 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Die Altersgrenze von zwei Jahren und Laufleistungsgrenze von 50.000 km wurden für den heutigen Prüftag neu berechnet.",
+      "change": "Am Samstag, 26. Dezember 2026 um 01:09:39 Uhr (Europe/Vienna) direkt am konkreten Willhaben-Inserat erneut bestätigt: Inserat aktiv, Preis, EZ, Laufleistung, fünf Sitze und drei ausdrücklich genannte ISOFIX-Plätze. Altersgrenze von zwei Jahren und Laufleistungsgrenze von 50.000 km für den Prüftag neu berechnet.",
       "rank": 2,
       "rankLabel": "#2"
     }
