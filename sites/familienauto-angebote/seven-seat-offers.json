@@ -1,11 +1,11 @@
 {
-  "checkedDate": "25.12.2026",
-  "checkedAt": "2026-12-25T01:20:56+01:00",
+  "checkedDate": "26.12.2026",
+  "checkedAt": "2026-12-26T01:09:39+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "7-Sitzer: 0 von 10 direkt bestätigten passenden Angeboten. Der geprüfte Fiat Doblò (EZ 02/2026, 50 km, sieben Sitze, €28.590) nennt ISOFIX nur allgemein; drei einzelne Plätze sind nicht belegt. Der Toyota Proace City Verso L2 (EZ 10/2023) überschreitet die Altersgrenze, und beim Nissan Townstar L2 sind drei ISOFIX-Plätze am konkreten Inserat nicht ausgewiesen. Lücke: 10 Angebote.",
+  "statusNote": "7-Sitzer: 0 von 10 direkt bestätigten passenden Angeboten. Am Samstag, 26. Dezember 2026 um 01:09:39 Uhr (Europe/Vienna) neu geprüfte Kandidaten blieben ungeeignet: Beim Citroën Berlingo XL Plus sind zwar sieben Sitze, aber nicht drei ISOFIX-Plätze ausdrücklich am Inserat ausgewiesen; beim Ford Grand Tourneo Connect ist die Sitzanzahl im Inserat widersprüchlich und die ISOFIX-Zahl nicht belegt; beim Opel Combo fehlt ebenfalls die bestätigte ISOFIX-Anzahl. Die Altersgrenze wurde zum heutigen Prüftag neu berechnet. Lücke: 10 Angebote.",
   "offers": [],
   "staleReferences": [
     {
