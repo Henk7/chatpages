@@ -152,7 +152,7 @@
       },
       "sources": [
         {
-          "label": "Solarvie · genaue gewählte 10,2-kWh-Variante/Preis · live geprüft 20.12.2026",
+          "label": "Solarvie · Deye/Trina 10,2-kWh-Auswahl und Preis · live 27.12.2026",
           "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57594102514048"
         },
         {
@@ -256,7 +256,7 @@
       },
       "sources": [
         {
-          "label": "Solarvie · exakte Speicherstufe, Händlerpreis und aktuelle PV-Angabe · live 20.12.2026",
+          "label": "Solarvie · Deye/AIKO 10,2-kWh-Auswahl und Preis · live 27.12.2026",
           "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-aiko-470-neostar-3s-deye-sun-5k-sg05lp3-eu-sm2-opt-deye-se-g5-1-pro-b-lv-speicher?variant=57578349625728"
         },
         {
@@ -360,12 +360,12 @@
       },
       "sources": [
         {
-          "label": "Solarvie · Sofar-/BTS-Variante und Preis · live 20.12.2026",
+          "label": "Solarvie · Sofar/BTS-E10-Auswahl und Preis · live 27.12.2026",
           "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-sofarsolar-hyd-ktl-3ph-opt-sofarsolar-bts-ds5-speicher?variant=57560115511680"
         },
         {
-          "label": "Sofar HYD · Netzladefunktion · geprüft 27.12.2026",
-          "url": "https://www.sofarsolar.com/upload/file/202402/1709013289241040647.pdf"
+          "label": "SOFAR ESI-T1 · Netzladehandbuch · geprüft 27.12.2026",
+          "url": "https://www.voegelin.ch/Dokumente/Download_314/260205_esi-5-12k-t1_usermanual_v19_en-int.pdf"
         },
         {
           "label": "SOFAR ESI-T1 · Netzladehandbuch",
@@ -393,8 +393,8 @@
             "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-sofarsolar-hyd-ktl-3ph-opt-sofarsolar-bts-ds5-speicher?variant=57560115511680"
           },
           {
-            "label": "Sofar · Netzladen · geprüft 27.12.2026",
-            "url": "https://www.sofarsolar.com/upload/file/202402/1709013289241040647.pdf"
+            "label": "SOFAR ESI-T1 · Netzladehandbuch · geprüft 27.12.2026",
+            "url": "https://www.voegelin.ch/Dokumente/Download_314/260205_esi-5-12k-t1_usermanual_v19_en-int.pdf"
           }
         ]
       },
@@ -572,11 +572,11 @@
       },
       "sources": [
         {
-          "label": "ACTEC PV10710764 · Variante, Rabatt, Verfügbarkeit · live 20.12.2026",
+          "label": "ACTEC · exakte PV10710764-Variante, Aktion und Bestand · live 27.12.2026",
           "url": "https://actec.eu/at/pv10710764-pv-set-5580wp-pv-komplettanlage-mit-10-24-kwh-speicher-trina-465w-trina-trh-6k-6159.html"
         },
         {
-          "label": "ACTEC · AT-Speditionskosten",
+          "label": "ACTEC · Österreich-Spedition 175 € · live 27.12.2026",
           "url": "https://actec.eu/at/versandkosten"
         },
         {
@@ -994,7 +994,7 @@
       },
       "sources": [
         {
-          "label": "Solarhandel24 · exact AIKO 485/X1 variant and price · live 20.12.2026",
+          "label": "Solarhandel24 · X1-H5K-T/11×485-Wp/10-kWh-Variante · live 27.12.2026",
           "url": "https://solarhandel24.at/products/pv-komplettset-5-kwp-aiko-485w-black-frame-anker-x1-h5k-t-speicher?variant=56871912440194"
         },
         {
@@ -1002,7 +1002,7 @@
           "url": "https://support.anker.com/s/article/Anker-SOLIX-X1-Modes-Explained"
         },
         {
-          "label": "Solarhandel24 · Versandbedingungen · geprüft 27.12.2026",
+          "label": "Solarhandel24 · Versandregeln, exakte AT-Fracht offen · 27.12.2026",
           "url": "https://solarhandel24.at/policies/shipping-policy"
         }
       ],
@@ -1734,7 +1734,7 @@
       },
       "sources": [
         {
-          "label": "Solarhandel24 · exakt gewählte 5,00-kWp-/10-kWh-Variante, Bestand/Preis · live 20.12.2026",
+          "label": "Solarhandel24 · X1-H5K-T/10-kWh-Variante · live 27.12.2026",
           "url": "https://solarhandel24.at/products/pv-komplettset-5-kwp-aiko-500w-anker-x1-h5k-t-speicher?variant=56069840830850"
         },
         {
@@ -1742,7 +1742,7 @@
           "url": "https://support.anker.com/s/article/Anker-SOLIX-X1-Modes-Explained"
         },
         {
-          "label": "Solarhandel24 · Versandbedingungen · geprüft 27.12.2026",
+          "label": "Solarhandel24 · Versandregeln, exakte AT-Fracht offen · 27.12.2026",
           "url": "https://solarhandel24.at/policies/shipping-policy"
         }
       ],
@@ -1839,7 +1839,7 @@
       },
       "sources": [
         {
-          "label": "Solarvie · Huawei-/LUNA-Auswahl und Preis · live 20.12.2026",
+          "label": "Solarvie · Huawei/LUNA-10-kWh-Auswahl und Preis · live 27.12.2026",
           "url": "https://www.solarvie.at/products/pv-komplettset-5-kwp-11-x-trina-455-black-frame-huawei-sun2000-map0-opt-huawei-luna2000-speicher?variant=57431883055488"
         },
         {
@@ -2725,11 +2725,11 @@
       },
       "sources": [
         {
-          "label": "PV-Bestellen · exact PVB-KIT-10-S2, price and module/battery list · live 20.12.2026",
+          "label": "PV-Bestellen · exakte 22-Modul-/10,24-kWh-Variante und Preis · live 27.12.2026",
           "url": "https://pv-bestellen.at/produkt/pv-komplettset-10-kwp-mit-102-kwh-speicher-ja-solar-deye-hybrid/"
         },
         {
-          "label": "PV-Bestellen · Austrian shipping terms",
+          "label": "PV-Bestellen · AT-Versand ab 5.000 € · live 27.12.2026",
           "url": "https://pv-bestellen.at/versand-und-lieferung/"
         },
         {
@@ -2833,7 +2833,7 @@
       },
       "sources": [
         {
-          "label": "Solarplaza · exact 22×470 W / 10-kWh set, price and in-stock state · live 20.12.2026",
+          "label": "Solarplaza · exakte 22-Modul-/10-kWh-Variante und Preis · live 27.12.2026",
           "url": "https://solarplaza.at/produkt/pv-komplettset-10-kwp-mit-speicher-goodwe-lynx/"
         },
         {
@@ -2940,7 +2940,7 @@
       },
       "sources": [
         {
-          "label": "Solarhandel24 · genaue GoodWe GW5/10-kWh-Auswahl · geprüft 27.12.2026",
+          "label": "Solarhandel24 · GoodWe GW5/10-kWh-Variante · live 27.12.2026",
           "url": "https://solarhandel24.at/products/pv-komplettset-5kwp-aiko-500w-full-black-goodwe-gw5k-eta-g20-speicher?variant=56602235666818"
         },
         {
@@ -2948,7 +2948,7 @@
           "url": "https://en.goodwe.com/Ftp/EN/Downloads/User%20Manual/GW_ESA-3-10kW_User-Manual-EN.pdf"
         },
         {
-          "label": "Solarhandel24 · Versandbedingungen · geprüft 27.12.2026",
+          "label": "Solarhandel24 · Versandregeln, exakte AT-Fracht offen · 27.12.2026",
           "url": "https://solarhandel24.at/policies/shipping-policy"
         }
       ],
