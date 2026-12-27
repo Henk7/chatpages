@@ -103,7 +103,7 @@
     const hi = Math.ceil((Math.max(...records.map((r) => r.elo)) + 35) / 50) * 50;
     const x = (n) => scene.left + (Math.log10(n) - logMin) / (logMax - logMin) * (scene.right - scene.left);
     const y = (n) => scene.bottom - (n - lo) / (hi - lo) * (scene.bottom - scene.top);
-    svg.append(node("title", {}, "AgentDuel Elo versus median cost per task"));
+    svg.append(node("title", {}, "AgentDuel Elo versus typical cost per task"));
     svg.append(node("rect", {x: 0, y: 0, width: scene.width, height: scene.height, fill: "#111a21"}));
     for (const tick of [0.01, 0.03, 0.1, 0.3, 1, 3, 10]) {
       const px = x(tick);
@@ -115,7 +115,7 @@
       svg.append(node("line", {x1: scene.left, y1: py, x2: scene.right, y2: py, stroke: "#36434b", "stroke-width": 2}));
       svg.append(node("text", {x: scene.left - 19, y: py + 8, fill: "#becbcb", "font-size": 23, "text-anchor": "end"}, String(tick)));
     }
-    svg.append(node("text", {x: (scene.left + scene.right) / 2, y: 1198, fill: "#d0d8d7", "font-size": 27, "text-anchor": "middle"}, "Battle-adjusted median cost per task (USD · log scale)"));
+    svg.append(node("text", {x: (scene.left + scene.right) / 2, y: 1198, fill: "#d0d8d7", "font-size": 27, "text-anchor": "middle"}, "Battle-adjusted typical cost per task (USD · log scale)"));
     svg.append(node("text", {x: 65, y: (scene.top + scene.bottom) / 2, fill: "#d0d8d7", "font-size": 27, "text-anchor": "middle", transform: `rotate(-90 65 ${(scene.top + scene.bottom) / 2})`}, "AgentDuel Elo"));
     svg.append(node("polyline", {points: frontier.map((r) => `${x(r.cost)},${y(r.elo)}`).join(" "), fill: "none", stroke: "#a9e45b", "stroke-width": 5, "stroke-linecap": "round", "stroke-linejoin": "round"}));
     const positions = positionLabels(records, x, y);
@@ -149,7 +149,7 @@
       }
       const provider = document.createElement("span"); provider.className = "model-small"; provider.textContent = item.provider; name.append(provider);
       function value(label, text) { const td = document.createElement("td"); td.className = "number-cell"; td.dataset.label = label; td.textContent = text; return td; }
-      tr.append(rank, name, value("Elo · 95% CI", `${item.elo} +${item.ciPlus}/−${item.ciMinus}`), value("Median cost / task", costLabel(item.cost)), value("Median time / task", `${item.minutes.toFixed(1)} min`));
+      tr.append(rank, name, value("Elo · 95% CI", `${item.elo} +${item.ciPlus}/−${item.ciMinus}`), value("Typical cost / task", costLabel(item.cost)), value("Typical time / task", `${item.minutes.toFixed(1)} min`));
       body.append(tr);
     }
   }
@@ -186,7 +186,7 @@
   $("duel-zoom-out").addEventListener("click", () => zoom(1.38));
   $("duel-zoom-reset").addEventListener("click", () => { if (view) fit(); });
 
-  fetch("./agentduel-data.json?v=20261226")
+  fetch("./agentduel-data.json?v=20261227")
     .then((response) => { if (!response.ok) throw new Error("AgentDuel snapshot could not load."); return response.json(); })
     .then((data) => {
       records = data.records.filter((r) => Number.isFinite(r.elo) && Number.isFinite(r.cost) && r.cost > 0);
