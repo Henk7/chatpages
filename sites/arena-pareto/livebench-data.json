@@ -35,11 +35,19 @@
   ],
   "initialCost": 1,
   "initialScore": 65,
-  "status": "LiveBench 2.0 · Dec 16 release · 34 current leaderboard entries checked Dec 20",
+  "status": "LiveBench 2.0 · Dec 16 release · 37 leaderboard entries checked Dec 27",
   "records": [
     {
-      "id": "live-20261220-1",
+      "id": "live-20261227-34",
       "rank": 1,
+      "model": "Claude Opus 5.6",
+      "score": 87.4,
+      "cost": 5.754,
+      "agent": "LiveBench 2.0"
+    },
+    {
+      "id": "live-20261220-1",
+      "rank": 2,
       "model": "Gemini 4 Neon",
       "score": 85.7,
       "cost": 2.87,
@@ -47,7 +55,7 @@
     },
     {
       "id": "live-20261220-2",
-      "rank": 2,
+      "rank": 3,
       "model": "Claude Fable 5.2 (xhigh)",
       "score": 85.1,
       "cost": 10.377,
@@ -55,15 +63,23 @@
     },
     {
       "id": "live-20261220-3",
-      "rank": 3,
+      "rank": 4,
       "model": "GPT-6.3 Astra",
       "score": 85,
       "cost": 3.208,
       "agent": "LiveBench 2.0"
     },
     {
+      "id": "live-20261227-35",
+      "rank": 5,
+      "model": "Claude Sonnet 5.6",
+      "score": 82.8,
+      "cost": 3.169,
+      "agent": "LiveBench 2.0"
+    },
+    {
       "id": "live-20261220-4",
-      "rank": 4,
+      "rank": 6,
       "model": "Claude Opus 5.5",
       "score": 82.3,
       "cost": 6.994,
@@ -71,7 +87,7 @@
     },
     {
       "id": "live-20261220-5",
-      "rank": 5,
+      "rank": 7,
       "model": "Gemini 4 Carbon",
       "score": 82.2,
       "cost": 4.31,
@@ -79,7 +95,7 @@
     },
     {
       "id": "live-20261220-6",
-      "rank": 6,
+      "rank": 8,
       "model": "Gemini Helium",
       "score": 80.9,
       "cost": 1.094,
@@ -87,7 +103,7 @@
     },
     {
       "id": "live-20261220-7",
-      "rank": 7,
+      "rank": 9,
       "model": "GPT-6.2 Sol",
       "score": 80,
       "cost": 0.57,
@@ -95,7 +111,7 @@
     },
     {
       "id": "live-20261220-8",
-      "rank": 8,
+      "rank": 10,
       "model": "GPT-6.1 Terra",
       "score": 76.9,
       "cost": 0.709,
@@ -103,7 +119,7 @@
     },
     {
       "id": "live-20261220-9",
-      "rank": 9,
+      "rank": 11,
       "model": "Gemini 4 Hydrogen",
       "score": 75.4,
       "cost": 2.256,
@@ -111,7 +127,7 @@
     },
     {
       "id": "live-20261220-10",
-      "rank": 10,
+      "rank": 12,
       "model": "Claude Sonnet 5.5",
       "score": 75.4,
       "cost": 6.126,
@@ -119,7 +135,7 @@
     },
     {
       "id": "live-20261220-11",
-      "rank": 11,
+      "rank": 13,
       "model": "DeepSeek V4.1 Flash 1214",
       "score": 70.2,
       "cost": 0.161,
@@ -127,7 +143,7 @@
     },
     {
       "id": "live-20261220-12",
-      "rank": 12,
+      "rank": 14,
       "model": "Mistral 5 Flash (Preview)",
       "score": 70,
       "cost": 0.197,
@@ -135,7 +151,7 @@
     },
     {
       "id": "live-20261220-13",
-      "rank": 13,
+      "rank": 15,
       "model": "MiniMax M4",
       "score": 69.9,
       "cost": 0.585,
@@ -143,7 +159,7 @@
     },
     {
       "id": "live-20261220-14",
-      "rank": 14,
+      "rank": 16,
       "model": "Qwen4-Max",
       "score": 69.3,
       "cost": 0.747,
@@ -151,7 +167,7 @@
     },
     {
       "id": "live-20261220-15",
-      "rank": 15,
+      "rank": 17,
       "model": "Muse Wonder 1.0",
       "score": 67.8,
       "cost": 2.64,
@@ -159,7 +175,7 @@
     },
     {
       "id": "live-20261220-16",
-      "rank": 16,
+      "rank": 18,
       "model": "DeepSeek V4.1 Flash 1017",
       "score": 67.6,
       "cost": 0.211,
@@ -167,7 +183,7 @@
     },
     {
       "id": "live-20261220-17",
-      "rank": 17,
+      "rank": 19,
       "model": "Claude Haiku 5.5",
       "score": 67.5,
       "cost": 1.367,
@@ -175,7 +191,7 @@
     },
     {
       "id": "live-20261220-18",
-      "rank": 18,
+      "rank": 20,
       "model": "Muse Ember 1.1",
       "score": 66.3,
       "cost": 0.039,
@@ -183,7 +199,7 @@
     },
     {
       "id": "live-20261220-19",
-      "rank": 19,
+      "rank": 21,
       "model": "Kimi K3.1 Pro",
       "score": 66.3,
       "cost": 1.128,
@@ -191,7 +207,7 @@
     },
     {
       "id": "live-20261220-20",
-      "rank": 20,
+      "rank": 22,
       "model": "GLM-5.4",
       "score": 66.1,
       "cost": 1.885,
@@ -199,7 +215,7 @@
     },
     {
       "id": "live-20261220-21",
-      "rank": 21,
+      "rank": 23,
       "model": "Muse Spark 1.3",
       "score": 65.3,
       "cost": 1.708,
@@ -207,7 +223,7 @@
     },
     {
       "id": "live-20261220-22",
-      "rank": 22,
+      "rank": 24,
       "model": "Mistral 5 Nano (Preview)",
       "score": 64.5,
       "cost": 0.122,
@@ -215,7 +231,7 @@
     },
     {
       "id": "live-20261220-23",
-      "rank": 23,
+      "rank": 25,
       "model": "Grok 4.7",
       "score": 64.2,
       "cost": 4.765,
@@ -223,7 +239,7 @@
     },
     {
       "id": "live-20261220-24",
-      "rank": 24,
+      "rank": 26,
       "model": "MiMo V2.6 Pro",
       "score": 62.2,
       "cost": 0.191,
@@ -231,7 +247,7 @@
     },
     {
       "id": "live-20261220-25",
-      "rank": 25,
+      "rank": 27,
       "model": "Inkling 2 Small",
       "score": 61.3,
       "cost": 0.321,
@@ -239,15 +255,23 @@
     },
     {
       "id": "live-20261220-26",
-      "rank": 26,
+      "rank": 28,
       "model": "MiniMax M3.1 Flash",
       "score": 61.2,
       "cost": 0.188,
       "agent": "LiveBench 2.0"
     },
     {
+      "id": "live-20261227-36",
+      "rank": 29,
+      "model": "Muse Glimmer 1.5",
+      "score": 61.2,
+      "cost": 0.266,
+      "agent": "LiveBench 2.0"
+    },
+    {
       "id": "live-20261220-27",
-      "rank": 27,
+      "rank": 30,
       "model": "Ergo 1.0",
       "score": 60.5,
       "cost": 0.735,
@@ -255,7 +279,7 @@
     },
     {
       "id": "live-20261220-28",
-      "rank": 28,
+      "rank": 31,
       "model": "GLM-5.3 Flash",
       "score": 59.4,
       "cost": 0.189,
@@ -263,7 +287,7 @@
     },
     {
       "id": "live-20261220-29",
-      "rank": 29,
+      "rank": 32,
       "model": "GPT-6 Luna",
       "score": 58.3,
       "cost": 0.136,
@@ -271,7 +295,7 @@
     },
     {
       "id": "live-20261220-30",
-      "rank": 30,
+      "rank": 33,
       "model": "Qwen4-35B-A3B",
       "score": 57.4,
       "cost": 0.057,
@@ -279,7 +303,7 @@
     },
     {
       "id": "live-20261220-31",
-      "rank": 31,
+      "rank": 34,
       "model": "Mistral Large 4 1029",
       "score": 57,
       "cost": 0.652,
@@ -287,7 +311,7 @@
     },
     {
       "id": "live-20261220-32",
-      "rank": 32,
+      "rank": 35,
       "model": "Inkling 2 Mini",
       "score": 52.9,
       "cost": 0.17,
@@ -295,7 +319,7 @@
     },
     {
       "id": "live-20261220-33",
-      "rank": 33,
+      "rank": 36,
       "model": "Nemotron 3.5 Super VL",
       "score": 43.7,
       "cost": 0.332,
@@ -303,7 +327,7 @@
     },
     {
       "id": "live-20261220-34",
-      "rank": 34,
+      "rank": 37,
       "model": "Nemotron 3.5 Super VL (NVFP4)",
       "score": 39.3,
       "cost": 0.194,
