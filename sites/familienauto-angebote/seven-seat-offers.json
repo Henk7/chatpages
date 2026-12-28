@@ -1,11 +1,11 @@
 {
-  "checkedDate": "27.12.2026",
-  "checkedAt": "2026-12-27T01:50:24+01:00",
+  "checkedDate": "28.12.2026",
+  "checkedAt": "2026-12-28T01:23:16+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "7-Sitzer: 0 von 10 aktuell direkt bestätigten passenden Angeboten. Am Sonntag, 27. Dezember 2026 um 01:50:24 Uhr (Europe/Vienna) erneut geprüft: Ein aktives Citroën Berlingo XL nennt sieben Sitze, aber am konkreten Inserat nicht ausdrücklich drei ISOFIX-Plätze. Ein Ford Grand Tourneo Connect-Kandidat führt ISOFIX nur allgemein auf; die geforderte Anzahl ist nicht direkt belegt. Ein weiteres Ford-Angebot weist keine passende Erstzulassung aus. Ein Opel-Combo-Inserat führt nur noch auf eine allgemeine Suche. Die Altersgrenze gilt auch für 7-Sitzer und wurde für den Prüftag neu berechnet. Lücke: 10 Angebote.",
+  "statusNote": "7-Sitzer: 0 von 10 aktuell direkt bestätigten passenden Angeboten. Am Montag, 28. Dezember 2026 um 01:23:16 Uhr (Europe/Vienna) erneut konkret geprüft: Ein aktives Citroën Berlingo XL nennt sieben Sitze, 3 Einzelsitze in Reihe 2, €30.900, EZ 07/2026 und 4.120 km, aber die Fahrzeugseite nennt ISOFIX nur allgemein und bestätigt die Zahl der Anker nicht. Zwei Ford-Grand-Tourneo-Connect-Angebote sind aktiv und nennen sieben Sitze, Preis und Erstzulassung; beide führen ISOFIX nur allgemein auf. Diese Inserate wurden daher nicht als passende Treffer gezählt. Ein weiteres Opel-Inserat führte nur noch auf eine allgemeine Suche. Die Altersgrenze wurde auch für die 7-Sitzerliste am heutigen Datum neu berechnet. Lücke: 10 Angebote.",
   "offers": [],
   "staleReferences": [
     {
@@ -953,15 +953,15 @@
         "3× ISOFIX Reihe 2 laut Citroën-Produktblatt; Inserat nennt ISOFIX und drei Einzelsitze Reihe 2",
         "Österreichisches Kaufangebot"
       ],
-      "checkedDate": "27.12.2026",
-      "checkedAt": "2026-12-27T01:50:24+01:00",
+      "checkedDate": "28.12.2026",
+      "checkedAt": "2026-12-28T01:23:16+01:00",
       "checked": false,
       "lowestMatchingTrim": false,
       "change": "Aktiv, Preis, Erstzulassung, Laufleistung und sieben Sitze geprüft; konkrete ISOFIX-Anzahl am Inserat nicht ausgewiesen.",
       "rank": 2,
       "rankLabel": "#2",
-      "lastCheckAttemptAt": "2026-12-27T01:50:24+01:00",
-      "staleReferenceReason": "Am 27.12.2026 direkt erneut geprüft: aktives Inserat nennt sieben Sitze und drei Einzelsitze in Reihe 2, aber keine ausdrückliche Anzahl der ISOFIX-Halterungen. Daher kein bestätigtes Angebot."
+      "lastCheckAttemptAt": "2026-12-28T01:23:16+01:00",
+      "staleReferenceReason": "Am Montag, 28. Dezember 2026 direkt erneut geprüft: aktives Inserat nennt sieben Sitze, 3 Einzelsitze in Reihe 2, Preis €30.900, EZ 07/2026 und 4.120 km; ISOFIX wird allgemein genannt, aber die Anzahl der Anker ist am konkreten Fahrzeug nicht ausdrücklich bestätigt. Deshalb kein passender Treffer."
     },
     {
       "model": "Opel Combo XL 1.5 Diesel 130",
@@ -1012,11 +1012,11 @@
       "iso": "Inserat nennt allgemein ISOFIX; drei konkrete Ankerpunkte nicht belegt",
       "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/ford-tourneo-grand-tourneo-connect-1-5-ecoboost-phev-l2-tren-1178249662/",
       "source": "Willhaben",
-      "checkedDate": "27.12.2026",
-      "checkedAt": "2026-12-27T01:50:24+01:00",
+      "checkedDate": "28.12.2026",
+      "checkedAt": "2026-12-28T01:23:16+01:00",
       "checked": false,
-      "staleReferenceReason": "Am 27.12.2026 direkt geprüft: aktives Inserat, Jahr 2025, 25.000 km und €33.990 sichtbar; ISOFIX wird nur allgemein aufgezählt, die Zahl drei ist nicht belegt. Nicht als bestätigtes 7-Sitzer-Angebot geführt.",
-      "lastCheckAttemptAt": "2026-12-27T01:50:24+01:00"
+      "staleReferenceReason": "Am Montag, 28. Dezember 2026 direkt geprüft: aktives Inserat mit 7 Sitzen, EZ 11/2025, 25.000 km und €33.990; ISOFIX wird nur allgemein genannt, die Zahl drei ist nicht belegt. Nicht als bestätigt gezählt.",
+      "lastCheckAttemptAt": "2026-12-28T01:23:16+01:00"
     },
     {
       "rankLabel": "Archiviert · Anzahl ISOFIX nicht bestätigt",
@@ -1081,6 +1081,26 @@
       "checked": false,
       "lastCheckAttemptAt": "2026-12-15T02:39:04+01:00",
       "staleReferenceReason": "Am 15.12.2026 direkt geprüft: Inserat aktiv, €29.990, EZ 02/2025, 21.915 km. Fahrzeugdaten nennen 5 Sitze, während die Beschreibung eine dritte Sitzreihe aufführt; ISOFIX wird ohne Anzahl genannt. Erfüllt daher nicht die explizite 7-Sitzer-/3-ISOFIX-Prüfung."
+    },
+    {
+      "rankLabel": "Kandidat · 7 Sitze",
+      "rank": 0,
+      "model": "Ford Grand Tourneo Connect",
+      "trim": "7-Sitzer · Händlerangebot",
+      "country": "AT",
+      "price": 39990,
+      "atPrice": 39990,
+      "reg": "12/2025",
+      "km": 20000,
+      "seats": "7",
+      "iso": "ISOFIX genannt; Zahl der Ankerplätze im konkreten Inserat nicht ausgewiesen",
+      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/ford-tourneo-grand-tourneo-connect-1-5-ecoboost-phev-l2-tren-2144106188/",
+      "source": "Willhaben",
+      "checkedDate": "28.12.2026",
+      "checkedAt": "2026-12-28T01:23:16+01:00",
+      "lastCheckAttemptAt": "2026-12-28T01:23:16+01:00",
+      "checked": false,
+      "staleReferenceReason": "Am Montag, 28. Dezember 2026 direkt geprüft: aktives 7-Sitzer-Inserat mit EZ 12/2025, rund 20.000 km und €39.990; das Inserat nennt ISOFIX ohne Anzahl. Drei Plätze sind am konkreten Fahrzeug nicht bestätigt; nicht gezählt."
     }
   ],
   "offersCount": 0
