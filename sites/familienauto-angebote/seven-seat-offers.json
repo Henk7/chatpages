@@ -1,11 +1,11 @@
 {
-  "checkedDate": "28.12.2026",
-  "checkedAt": "2026-12-28T01:23:16+01:00",
+  "checkedDate": "29.12.2026",
+  "checkedAt": "2026-12-29T01:26:17+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "7-Sitzer: 0 von 10 aktuell direkt bestätigten passenden Angeboten. Am Montag, 28. Dezember 2026 um 01:23:16 Uhr (Europe/Vienna) erneut konkret geprüft: Ein aktives Citroën Berlingo XL nennt sieben Sitze, 3 Einzelsitze in Reihe 2, €30.900, EZ 07/2026 und 4.120 km, aber die Fahrzeugseite nennt ISOFIX nur allgemein und bestätigt die Zahl der Anker nicht. Zwei Ford-Grand-Tourneo-Connect-Angebote sind aktiv und nennen sieben Sitze, Preis und Erstzulassung; beide führen ISOFIX nur allgemein auf. Diese Inserate wurden daher nicht als passende Treffer gezählt. Ein weiteres Opel-Inserat führte nur noch auf eine allgemeine Suche. Die Altersgrenze wurde auch für die 7-Sitzerliste am heutigen Datum neu berechnet. Lücke: 10 Angebote.",
+  "statusNote": "7-Sitzer: 0 von 10 aktuell direkt bestätigten passenden Angeboten am Dienstag, 29.12.2026 um 01:26:17 Uhr (Europe/Vienna); Lücke 10. Ein aktives Citroën Berlingo XL-Inserat nennt sieben Sitze, 3 Einzelsitze in Reihe 2, €30.900, EZ 07/2026 und 4.120 km, aber ISOFIX nur allgemein; Anzahl der Anker nicht am konkreten Fahrzeug bestätigt. Ein Ford Grand Tourneo Connect-Inserat nennt sieben Sitze, €33.990, EZ 11/2025 und rund 25.000 km; auch dort keine konkret bestätigte Anzahl der ISOFIX-Anker. Ein älteres Toyota-Proace-City-Verso-Inserat mit EZ 10/2023 überschreitet die Altersgrenze. Nicht qualifizierte und nicht frisch direkt belegte Kandidaten bleiben außerhalb der Angebotsliste.",
   "offers": [],
   "staleReferences": [
     {
@@ -46,8 +46,8 @@
       "checkedAt": "2026-11-16T20:36:16+01:00",
       "lowestMatchingTrim": false,
       "displayAsCandidate": false,
-      "lastCheckAttemptAt": "2026-11-16T20:39:03+01:00",
-      "staleReferenceReason": "Inserat und sieben Sitze heute geprüft; das Inserat nennt ISOFIX ohne konkrete Anzahl. Die Herstellerunterlagen sprechen für drei Plätze, am konkreten Fahrzeug ist die Anzahl aber nicht direkt bestätigt."
+      "lastCheckAttemptAt": "2026-12-29T01:26:17+01:00",
+      "staleReferenceReason": "Am Dienstag, 29.12.2026 um 01:26:17 Uhr (Europe/Vienna) erneut geprüft: 7 Sitze, EZ 10/2023 und ISOFIX allgemein; das Fahrzeug überschreitet zum Prüftag die Altersgrenze von zwei Jahren, außerdem bestätigt das Inserat keine Zahl von drei ISOFIX-Ankern. Ausgeschlossen."
     },
     {
       "model": "Toyota Proace City Verso L2 1,5 D-4D",
@@ -163,8 +163,9 @@
       ],
       "checkedAt": "2026-11-08T02:30:25+01:00",
       "change": "Separat recherchierte 7-Sitzer-Anzeige am Sonntag, 8. November 2026, 02:30 Uhr (Europe/Vienna) direkt geöffnet; aktiv angezeigter Preis, 7 Sitze, EZ/km und Fahrzeugdaten bestätigt. Hersteller-Produktblatt bestätigt für Länge XL drei Einzelsitze mit ISOFIX in Reihe 2.",
-      "staleReferenceReason": "Am 9.11.2026 nicht frisch bestätigt: Detailseite bei Direktabruf nicht geladen; Suchtreffer war gegenüber dem Vortagesstand widersprüchlich/stale. Nicht mehr als aktuelles Angebot geführt.",
-      "displayAsCandidate": false
+      "staleReferenceReason": "Am Dienstag, 29.12.2026 um 01:26:17 Uhr (Europe/Vienna) direkt geöffnet: sieben Sitze, EZ 07/2026, 4.120 km und €30.900 sichtbar; die konkrete Fahrzeugseite nennt ISOFIX nur allgemein, keine Mindestzahl von drei Plätzen. Deshalb weiterhin ausgeschlossen.",
+      "displayAsCandidate": false,
+      "lastCheckAttemptAt": "2026-12-29T01:26:17+01:00"
     },
     {
       "rankLabel": "#7",
