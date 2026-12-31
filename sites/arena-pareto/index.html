@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4f6f7">
-  <meta name="description" content="Interactive Pareto charts for Arena, AgentDuel, WebDev, and LiveBench 2.0.">
+  <meta name="description" content="Interactive Pareto charts for Arena, AgentDuel, WebDev, and Artificial Analysis.">
   <title>AI Pareto Explorer · Arena, coding, AgentDuel and benchmark charts</title>
   <style>
     :root {
@@ -219,11 +219,11 @@
     .coding-list > summary { color: var(--forest); cursor: pointer; font-size: .9rem; font-weight: 750; }
     @media (max-width: 760px) { #coding-plot { height: 500px; } .coding-source { padding: 0 16px 13px; } .coding-details { padding: 14px 13px 18px; } }
     @media (max-width: 430px) { #coding-plot { height: 460px; } }
-:is(#livebench-plot,.aa-plot) { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
-:is(#livebench-plot,.aa-plot) text { font-family: inherit; }
-:is(#livebench-plot,.aa-plot) .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
-@media (max-width: 760px) { :is(#livebench-plot,.aa-plot) { height: 500px; } }
-@media (max-width: 430px) { :is(#livebench-plot,.aa-plot) { height: 460px; } }
+.aa-plot { display: block; width: 100%; height: 620px; overflow: hidden; touch-action: none; user-select: none; }
+.aa-plot text { font-family: inherit; }
+.aa-plot .model-label:focus .label-bg { stroke: #fff; stroke-width: 5; }
+@media (max-width: 760px) { .aa-plot { height: 500px; } }
+@media (max-width: 430px) { .aa-plot { height: 460px; } }
     /* Full-screen chart mode keeps zoom, fit, labels, and model details available. */
     .icon-button.fullscreen-toggle { width: auto; min-width: 100px; padding: 0 10px; font-size: .76rem; font-weight: 750; white-space: nowrap; }
     body.chart-fullscreen-open { overflow: hidden; overscroll-behavior: none; }
@@ -254,7 +254,7 @@
     <section class="hero" aria-labelledby="page-title">
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
-      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus LiveBench 2.0 and Artificial Analysis. Each benchmark keeps its own score scale and cost measure.</p>
+      <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Artificial Analysis. Each benchmark keeps its own score scale and cost measure.</p>
       <aside class="card note-card" style="margin-top:20px" aria-label="Grok 5 update"><h2>Grok 5 · December 31 update</h2><p>Artificial Analysis lists <strong>Grok 5 (High) at 60</strong> on Intelligence Index v5.1.1 and a 500k context window. Its model page lists no public API or cost per task, so it cannot yet be placed on the cost-based Pareto chart. <a href="https://artificialanalysis.ai/models/grok-5" target="_blank" rel="noopener noreferrer">Artificial Analysis model page ↗</a></p></aside>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
@@ -265,7 +265,6 @@
         <button id="download-csv" class="button" type="button">Download CSV ↓</button>
         <a class="button" href="#artificial-analysis">Artificial Analysis charts ↓</a>
         <a class="button" href="#webdev">WebDev chart ↓</a>
-        <a class="button" href="#livebench">LiveBench chart ↓</a>
       </div>
     </section>
 
@@ -472,52 +471,55 @@
 
 
 
-    <section class="section card chart-card" id="livebench" aria-labelledby="livebench-chart-title">
+    <template id="benchmark-template">
+    <section class="section card chart-card" id="chart-template" aria-labelledby="chart-template-chart-title">
       <div class="card-head">
         <div>
-          <h2 id="livebench-chart-title">LiveBench 2.0 · Pareto frontier</h2>
+          <h2 id="chart-template-chart-title">Benchmark 2.0 · Pareto frontier</h2>
           <p>Overall score vs. cost per successful task · logarithmic cost scale</p>
-          <p id="livebench-snapshot">Loading official LiveBench snapshot…</p>
+          <p id="chart-template-snapshot">Loading official Benchmark snapshot…</p>
         </div>
-        <div class="legend" aria-label="LiveBench chart legend">
+        <div class="legend" aria-label="Benchmark chart legend">
           <span class="legend-item"><i class="legend-dot" aria-hidden="true"></i>Model name + provider mark</span>
           <span class="legend-item"><i class="legend-line" aria-hidden="true"></i>Frontier from published costs</span>
         </div>
       </div>
-      <div class="developer-highlight" aria-label="LiveBench developer highlights">
-        <div class="developer-highlight-head"><span class="developer-highlight-title">Highlight by developer</span><span id="livebench-highlight-status" class="developer-highlight-status" role="status" aria-live="polite">Loading developers…</span></div>
-        <div id="livebench-developer-chips" class="developer-chips" role="group" aria-label="Highlight LiveBench models by developer"></div>
+      <div class="developer-highlight" aria-label="Benchmark developer highlights">
+        <div class="developer-highlight-head"><span class="developer-highlight-title">Highlight by developer</span><span id="chart-template-highlight-status" class="developer-highlight-status" role="status" aria-live="polite">Loading developers…</span></div>
+        <div id="chart-template-developer-chips" class="developer-chips" role="group" aria-label="Highlight Benchmark models by developer"></div>
       </div>
-      <div class="coding-source"><a class="button" href="https://livebench.ai/#/" target="_blank" rel="noopener noreferrer">Open official LiveBench source ↗</a></div>
-      <div class="chart-wrap livebench-chart-wrap" id="livebench-chart-wrap">
-        <div class="chart-tools" aria-label="LiveBench chart controls">
-          <button class="icon-button" id="livebench-zoom-in" type="button" aria-label="Zoom in on LiveBench chart" title="Zoom in">+</button>
-          <button class="icon-button" id="livebench-zoom-out" type="button" aria-label="Zoom out on LiveBench chart" title="Zoom out">−</button>
-          <button class="icon-button reset" id="livebench-zoom-reset" type="button" title="Fit the whole LiveBench chart">Fit</button>
-          <button class="icon-button fullscreen-toggle" id="fullscreen-livebench" type="button" aria-label="Open LiveBench chart in full screen" aria-pressed="false" title="Open LiveBench chart in full screen">⛶ Full screen</button>
+      <div class="coding-source"><a class="button" href="#">Source</a></div>
+      <div class="chart-wrap chart-template-chart-wrap" id="chart-template-chart-wrap">
+        <div class="chart-tools" aria-label="Benchmark chart controls">
+          <button class="icon-button" id="chart-template-zoom-in" type="button" aria-label="Zoom in on Benchmark chart" title="Zoom in">+</button>
+          <button class="icon-button" id="chart-template-zoom-out" type="button" aria-label="Zoom out on Benchmark chart" title="Zoom out">−</button>
+          <button class="icon-button reset" id="chart-template-zoom-reset" type="button" title="Fit the whole Benchmark chart">Fit</button>
+          <button class="icon-button fullscreen-toggle" id="fullscreen-chart-template" type="button" aria-label="Open Benchmark chart in full screen" aria-pressed="false" title="Open Benchmark chart in full screen">⛶ Full screen</button>
         </div>
-        <svg id="livebench-plot" role="img" aria-label="LiveBench 2.0 overall score against cost per successful task on a logarithmic cost scale. Drag or pinch to pan and zoom."></svg>
+        <svg id="chart-template-plot" role="img" aria-label="Benchmark 2.0 overall score against cost per successful task on a logarithmic cost scale. Drag or pinch to pan and zoom."></svg>
       </div>
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
-      <div id="livebench-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
+      <div id="chart-template-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>The chart contains the 34 models displayed by LiveBench’s Dec 16 release, captured Dec 20. Gemini Helium scores 80.9 at $1.094 per successful task, and Mistral 5 Nano scores 64.5 at $0.122. Overall is the weighted mean of suite scores (Long Agentic ×2, Design ×1.5, Coding ×1.5, and other suites ×1); LiveBench defines cost per successful task as total cost divided by task count and score, scaled per 100 points. The Pareto line is calculated from displayed values. <a href="https://livebench.ai/#/" target="_blank" rel="noopener noreferrer">View the official leaderboard and Insights ↗</a></p>
+        <p>Benchmark data.</p>
         <details class="coding-list"><summary>Browse all 48 models</summary>
           <div class="table-controls">
             <div class="control-group">
-              <label class="search-box"><span class="sr-only">Search LiveBench models</span><input id="livebench-search" class="control-input" type="search" placeholder="Search models or developers…" autocomplete="off"></label>
-              <select id="livebench-sort" class="control-input select-box" aria-label="Sort LiveBench models"><option value="rank">Leaderboard rank</option><option value="score">Highest overall score</option><option value="cost">Lowest successful-task cost</option></select>
-              <button id="livebench-frontier-toggle" class="filter-button" type="button" aria-pressed="false">Pareto frontier</button>
+              <label class="search-box"><span class="sr-only">Search Benchmark models</span><input id="chart-template-search" class="control-input" type="search" placeholder="Search models or developers…" autocomplete="off"></label>
+              <select id="chart-template-sort" class="control-input select-box" aria-label="Sort Benchmark models"><option value="rank">Leaderboard rank</option><option value="score">Highest overall score</option><option value="cost">Lowest successful-task cost</option></select>
+              <button id="chart-template-frontier-toggle" class="filter-button" type="button" aria-pressed="false">Pareto frontier</button>
             </div>
-            <span id="livebench-row-count" class="row-count"></span>
+            <span id="chart-template-row-count" class="row-count"></span>
           </div>
           <div class="table-scroll"><table>
             <thead><tr><th scope="col">Rank</th><th scope="col">Model / provider</th><th scope="col" class="number-cell">Overall</th><th scope="col" class="number-cell">Cost / successful task</th></tr></thead>
-            <tbody id="livebench-rows"></tbody>
-          </table><div id="livebench-empty" class="empty-state">No models match that search.</div></div>
+            <tbody id="chart-template-rows"></tbody>
+          </table><div id="chart-template-empty" class="empty-state">No models match that search.</div></div>
         </details>
       </div>
     </section>
+
+    </template>
 
     <section class="note-grid" aria-label="Data notes">
       <article class="card note-card">
@@ -1226,7 +1228,7 @@
   <script src="./agentduel.js?v=20261227"></script>
   <script src="./webdev.js?v=20261225"></script>
 <script src="./coding.js?v=20261225"></script>
-  <script src="./benchmark-pareto.js?v=20261227"></script>
+  <script src="./benchmark-pareto.js?v=20261231"></script>
   <script>
     (() => {
       const charts = [
@@ -1234,7 +1236,6 @@
         { card: document.getElementById("duel-plot").closest(".chart-card"), button: document.getElementById("fullscreen-duel"), name: "AgentDuel" },
         { card: document.getElementById("webdev-plot").closest(".chart-card"), button: document.getElementById("fullscreen-webdev"), name: "WebDev" },
         { card: document.getElementById("coding-plot").closest(".chart-card"), button: document.getElementById("fullscreen-coding"), name: "Arena Coding" },
-        { card: document.getElementById("livebench-plot").closest(".chart-card"), button: document.getElementById("fullscreen-livebench"), name: "LiveBench" },
       ];
       let fallbackScroll = null;
       const isOpen = ({ card }) => document.fullscreenElement === card || card.classList.contains("chart-expanded");
@@ -1302,11 +1303,11 @@ function chart(root,title,xlabel,ylabel,points,{lower=false}={}){
   const p=points.filter(r=>r.name && Number.isFinite(r.x)&&Number.isFinite(r.y)&&r.x>0);
   if(!p.length)return;
   const prefix="aa-"+(++serial);
-  const card=document.getElementById("livebench").cloneNode(true);
+  const card=document.getElementById("benchmark-template").content.firstElementChild.cloneNode(true);
   for(const node of [card,...card.querySelectorAll("*")]){
     for(const attr of [...node.attributes]){
-      if(["id","aria-labelledby"].includes(attr.name))attr.value=attr.value.replace("livebench",prefix);
-      if(["title","aria-label"].includes(attr.name))attr.value=attr.value.replace("LiveBench","Artificial Analysis");
+      if(["id","aria-labelledby"].includes(attr.name))attr.value=attr.value.replace("chart-template",prefix);
+      if(["title","aria-label"].includes(attr.name))attr.value=attr.value.replace("Benchmark","Artificial Analysis");
     }
   }
   const get=sel=>card.querySelector(sel);
