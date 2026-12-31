@@ -255,6 +255,7 @@
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
       <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus LiveBench 2.0 and Artificial Analysis. Each benchmark keeps its own score scale and cost measure.</p>
+      <aside class="card note-card" style="margin-top:20px" aria-label="Grok 5 update"><h2>Grok 5 · December 31 update</h2><p>Artificial Analysis lists <strong>Grok 5 (High) at 60</strong> on Intelligence Index v5.1.1 and a 500k context window. Its model page lists no public API or cost per task, so it cannot yet be placed on the cost-based Pareto chart. <a href="https://artificialanalysis.ai/models/grok-5" target="_blank" rel="noopener noreferrer">Artificial Analysis model page ↗</a></p></aside>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
@@ -751,7 +752,7 @@
           <span><strong>${sessions}</strong> Arena sessions</span>
           <span>Base leaderboard <strong>${meta.pageDate}</strong></span>\n          <span>Full table captured <strong>${meta.capturedDate}</strong></span>\n          <span>Cost availability checked <strong>${meta.costAvailabilityCheckedAt}</strong></span>\n          <span>Published frontier checked <strong>${meta.frontierCapturedAt}</strong></span>
         `;
-        $("#snapshot-note").innerHTML = `The green line uses Arena’s December 23 frontier scores and median costs over 60 days. Other points and ranks include earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. ${data.length} models have costs and ${missing} are listed as N/A. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
+        $("#snapshot-note").innerHTML = `The green line uses Arena’s December 28 frontier scores and median costs over 60 days. Other points and ranks include earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. ${data.length} models have costs and ${missing} are listed as N/A. <a href="${meta.sourceUrl}" target="_blank" rel="noopener noreferrer">Open the original chart</a>.`;
       }
     function renderFrontier() {
         const holder = $("#frontier-list");
@@ -1197,7 +1198,7 @@
         URL.revokeObjectURL(url);
       });
 
-      fetch("./data.json?v=20261225")
+      fetch("./data.json?v=20261231")
         .then((response) => { if (!response.ok) throw new Error("Could not load the model snapshot."); return response.json(); })
         .then((snapshot) => {
           allData = snapshot.records;
