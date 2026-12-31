@@ -188,6 +188,5 @@
     }).catch(error=>{$("snapshot").textContent="Snapshot could not load. Open the official source to check the leaderboard.";tooltip.textContent=error.message;});
   }
   window.renderBenchmark = (prefix, snapshot) => init(prefix,null,snapshot);
-  init("livebench","livebench-data.json");
 })();
 
