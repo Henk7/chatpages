@@ -1,11 +1,11 @@
 {
-  "checkedDate": "30.12.2026",
-  "checkedAt": "2026-12-30T01:18:14+01:00",
+  "checkedDate": "31.12.2026",
+  "checkedAt": "2026-12-31T18:36:06+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "7-Sitzer: 0 von 10 aktuell direkt bestätigten passenden Angeboten am Mittwoch, 30.12.2026 um 01:18:14 Uhr (Europe/Vienna); Lücke 10. Das am 28.12. erneut geprüfte Berlingo-XL-Inserat nennt sieben Sitze, drei Einzelsitze in Reihe 2 und ISOFIX allgemein, weist aber keine konkrete Anzahl der Anker aus. Beim Ford Grand Tourneo Connect ist die Anzahl ebenfalls nicht am konkreten Fahrzeug belegt. Ein Toyota-Proace-City-Verso-Inserat mit EZ 10/2023 überschreitet die Altersgrenze von zwei Jahren. Es wurden keine frischen Treffer eingetragen.",
+  "statusNote": "Am Donnerstag, 31.12.2026 um 18:36:06 Uhr (Europe/Vienna) wurde kein passendes 7-Sitzer-Inserat mit konkret belegten drei ISOFIX-Plätzen, Preis, Verfügbarkeit und sicher innerhalb der Zweijahres-/50.000-km-Grenze liegender EZ bestätigt. Ein Berlingo XL-Inserat nennt sieben Sitze, jedoch keine konkrete Zahl der ISOFIX-Anker; daher 0 von 10 bestätigten Treffern, Lücke 10.",
   "offers": [],
   "staleReferences": [
     {
