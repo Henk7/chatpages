@@ -191,7 +191,7 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": null,
+      "rank": "—",
       "model": "GPT-6.1 Terra (Medium)",
       "score": 1166,
       "cost": 0.18,
@@ -293,7 +293,7 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": null,
+      "rank": "—",
       "model": "Claude Haiku 5.5 (High)",
       "score": 1112,
       "cost": 0.11,
@@ -315,7 +315,7 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": null,
+      "rank": "—",
       "model": "Muse Ember 1.0 (Max)",
       "score": 1105,
       "cost": 0.02,
@@ -421,7 +421,7 @@
       "costCapturedAt": "2026-11-24"
     },
     {
-      "rank": null,
+      "rank": "—",
       "model": "GPT-6 Luna (Low)",
       "score": 1014,
       "cost": 0.01,
@@ -551,7 +551,7 @@
     },
     {
       "model": "DeepSeek-V4.1-Flash-20261214 (Max)",
-      "rank": null,
+      "rank": "—",
       "score": 1154,
       "cost": 0.16,
       "costCapturedAt": "2026-12-28",
@@ -591,7 +591,7 @@
     },
     {
       "model": "Kimi K3.2 Flash (Max)",
-      "rank": null,
+      "rank": "—",
       "score": 1224,
       "cost": 0.31,
       "scoreCapturedAt": "2026-12-28",
