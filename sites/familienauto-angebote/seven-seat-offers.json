@@ -1,11 +1,11 @@
 {
-  "checkedDate": "31.12.2026",
-  "checkedAt": "2026-12-31T18:36:06+01:00",
+  "checkedDate": "01.01.2027",
+  "checkedAt": "2027-01-01T01:26:49+01:00",
   "checked": true,
   "requiredCount": 10,
   "confirmedCount": 0,
   "shortfall": 10,
-  "statusNote": "Am Donnerstag, 31.12.2026 um 18:36:06 Uhr (Europe/Vienna) wurde kein passendes 7-Sitzer-Inserat mit konkret belegten drei ISOFIX-Plätzen, Preis, Verfügbarkeit und sicher innerhalb der Zweijahres-/50.000-km-Grenze liegender EZ bestätigt. Ein Berlingo XL-Inserat nennt sieben Sitze, jedoch keine konkrete Zahl der ISOFIX-Anker; daher 0 von 10 bestätigten Treffern, Lücke 10.",
+  "statusNote": "Am Freitag, 01.01.2027 um 01:26:49 Uhr (Europe/Vienna) wurde kein passendes 7-Sitzer-Inserat mit direkt belegten drei ISOFIX-Plätzen bestätigt. Ein aktueller Berlingo XL aus Elixhausen (EZ 07/2026, 4.672 km, €30.900) nennt sieben Sitze, aber nur ISOFIX ohne Anzahl; ein Opel-7-Sitzer-Kandidat leitet inzwischen auf eine allgemeine Kategorie weiter. Daher 0 bestätigte Treffer, Lücke 10.",
   "offers": [],
   "staleReferences": [
     {
@@ -929,42 +929,6 @@
       "staleReferenceReason": "Am 08.12.2026 erneut geprüft: das Inserat belegt sieben Sitze und nennt ISOFIX allgemein, aber keine drei konkreten Ankerpunkte für dieses Fahrzeug."
     },
     {
-      "model": "Citroën Berlingo XL BlueHDi 130 S&S Plus",
-      "trim": "XL Plus · 7-Sitzer",
-      "location": "Österreich · Willhaben-Inserat",
-      "price": 30900,
-      "reg": "07/2026",
-      "km": 4120,
-      "fuel": "Diesel",
-      "hp": 131,
-      "gearbox": "Schaltgetriebe",
-      "android": "Ja · laut Inserat",
-      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-laenge-xl-bluehdi-130-s-s-plus-7-sitzer-2018202286/",
-      "source": "Willhaben",
-      "proof": "https://www.citroen.at/content/dam/citroen/austria/downloads/preislisten/2026/06/Berlingo_Produktblatt_Juni_2026.pdf",
-      "iso": "Inserat nennt ISOFIX allgemein; drei konkrete Ankerpunkte nicht belegt",
-      "note": "Direktes Inserat bestätigt 7 Sitze, drei Einzelsitze Reihe 2 und ISOFIX. Das Berlingo-Produktblatt bestätigt drei ISOFIX-Punkte in der passenden Sitzreihe; vor Ort Fahrzeugausstattung abgleichen.",
-      "basis": "Berlingo XL Plus · 7-Sitzer",
-      "country": "AT",
-      "atPrice": 30900,
-      "seats": "7",
-      "cost": "Inserierter österreichischer Bar-Verkaufspreis; zusätzliche Zulassungs- oder allfällige Händlerkosten vor Kauf klären.",
-      "features": [
-        "7 Sitze",
-        "3× ISOFIX Reihe 2 laut Citroën-Produktblatt; Inserat nennt ISOFIX und drei Einzelsitze Reihe 2",
-        "Österreichisches Kaufangebot"
-      ],
-      "checkedDate": "28.12.2026",
-      "checkedAt": "2026-12-28T01:23:16+01:00",
-      "checked": false,
-      "lowestMatchingTrim": false,
-      "change": "Aktiv, Preis, Erstzulassung, Laufleistung und sieben Sitze geprüft; konkrete ISOFIX-Anzahl am Inserat nicht ausgewiesen.",
-      "rank": 2,
-      "rankLabel": "#2",
-      "lastCheckAttemptAt": "2026-12-28T01:23:16+01:00",
-      "staleReferenceReason": "Am Montag, 28. Dezember 2026 direkt erneut geprüft: aktives Inserat nennt sieben Sitze, 3 Einzelsitze in Reihe 2, Preis €30.900, EZ 07/2026 und 4.120 km; ISOFIX wird allgemein genannt, aber die Anzahl der Anker ist am konkreten Fahrzeug nicht ausdrücklich bestätigt. Deshalb kein passender Treffer."
-    },
-    {
       "model": "Opel Combo XL 1.5 Diesel 130",
       "trim": "GS XL · Tageszulassung · 7-Sitzer",
       "location": "Schalchen (Oberösterreich)",
@@ -1102,6 +1066,24 @@
       "lastCheckAttemptAt": "2026-12-28T01:23:16+01:00",
       "checked": false,
       "staleReferenceReason": "Am Montag, 28. Dezember 2026 direkt geprüft: aktives 7-Sitzer-Inserat mit EZ 12/2025, rund 20.000 km und €39.990; das Inserat nennt ISOFIX ohne Anzahl. Drei Plätze sind am konkreten Fahrzeug nicht bestätigt; nicht gezählt."
+    },
+    {
+      "rankLabel": "Ausgeschlossen · ISOFIX-Anzahl nicht bestätigt",
+      "model": "Citroën Berlingo BlueHDi 130 S&S Max XL · 7-Sitzer",
+      "trim": "Plus XL · 7 Sitze",
+      "location": "Elixhausen (Salzburg)",
+      "country": "AT",
+      "price": 30900,
+      "reg": "07/2026",
+      "km": 4672,
+      "seats": "7",
+      "iso": "ISOFIX erwähnt; Zahl der Plätze im konkreten Inserat nicht ausgewiesen",
+      "url": "https://www.willhaben.at/iad/gebrauchtwagen/d/auto/citroen-berlingo-laenge-xl-bluehdi-130-s-s-plus-7-sitzer-2018202286/",
+      "source": "Willhaben · Pongruber Auto-Familie",
+      "checkedDate": "01.01.2027",
+      "checkedAt": "2027-01-01T01:26:49+01:00",
+      "checked": false,
+      "staleReferenceReason": "Direkt am 01.01.2027 geprüft: Preis, Verfügbarkeit, EZ, Laufleistung und sieben Sitze sind ausgewiesen. Das Inserat nennt ISOFIX allgemein, aber keine Zahl der Plätze; trotz passender Alters-/km-Grenze nicht als passender 7-Sitzer gezählt."
     }
   ],
   "offersCount": 0
