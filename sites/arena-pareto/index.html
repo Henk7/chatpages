@@ -255,7 +255,7 @@
       <p class="eyebrow">Agent Arena · captured snapshot</p>
       <h1 id="page-title">Find the quality you can afford.</h1>
       <p class="intro">Compare Arena Agent, coding-only, WebDev and AgentDuel snapshots, plus Artificial Analysis. Each benchmark keeps its own score scale and cost measure.</p>
-      <aside class="card note-card" style="margin-top:20px" aria-label="Grok 5 update"><h2>Grok 5 · December 31 update</h2><p>Artificial Analysis lists <strong>Grok 5 (High) at 60</strong> on Intelligence Index v5.1.1 and a 500k context window. Its model page lists no public API or cost per task, so it cannot yet be placed on the cost-based Pareto chart. <a href="https://artificialanalysis.ai/models/grok-5" target="_blank" rel="noopener noreferrer">Artificial Analysis model page ↗</a></p></aside>
+      <aside class="card note-card" style="margin-top:20px" aria-label="Grok 5 update"><h2>Grok 5 · January 1 update</h2><p>Artificial Analysis measures <strong>Grok 5 (High) at 60</strong> on Intelligence Index v5.1.1 at <strong>$2.98 per task</strong>; Max also scores 60 at $6.97. API access is available upon request. <a href="https://artificialanalysis.ai/es/articles/grok-5" target="_blank" rel="noopener noreferrer">Read the Artificial Analysis evaluation ↗</a></p></aside>
       <div class="snapshot-strip" id="snapshot-strip" aria-label="Snapshot details">
         <span><i class="snapshot-dot" aria-hidden="true"></i><strong>Loading snapshot…</strong></span>
       </div>
@@ -331,7 +331,7 @@
       <div class="chart-help"><span class="hint"><span class="key">Pinch</span> zoom · drag to move around the chart</span><span class="hint"><span class="key">Ctrl</span> + scroll to zoom · double-click or Fit for the whole chart</span></div>
       <div id="coding-tooltip" class="tooltip" role="status" aria-live="polite">Tap or focus a model label to see its exact values.</div>
       <div class="coding-details">
-        <p>This separate chart uses Arena Agent’s code-only Coding Index, not the overall Agent Arena Index or WebDev benchmark. The green line uses Arena’s December 23 frontier scores and 60-day median costs. Other points and ranks come from earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. Scores use the Coding Index scale and should not be compared numerically with the overall Agent Arena Index or WebDev ratings. <a href="https://arena.ai/leaderboard/agent/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
+        <p>This separate chart uses Arena Agent’s code-only Coding Index, not the overall Agent Arena Index or WebDev benchmark. The green line uses Arena’s December 28 frontier scores and 60-day median costs. Other points and ranks come from earlier snapshots, which used different cost windows. Ranks can repeat. A dash means the rank was unavailable. Scores use the Coding Index scale and should not be compared numerically with the overall Agent Arena Index or WebDev ratings. <a href="https://arena.ai/leaderboard/agent/code/pareto" target="_blank" rel="noopener noreferrer">View Arena’s source ↗</a></p>
         <details class="coding-list"><summary>Browse coding models</summary>
         <div class="table-controls">
           <div class="control-group">
@@ -1225,9 +1225,9 @@
         });
     })();
   </script>
-  <script src="./agentduel.js?v=20261227"></script>
+  <script src="./agentduel.js?v=20270101"></script>
   <script src="./webdev.js?v=20261225"></script>
-<script src="./coding.js?v=20261225"></script>
+<script src="./coding.js?v=20270101"></script>
   <script src="./benchmark-pareto.js?v=20261231"></script>
   <script>
     (() => {
@@ -1292,12 +1292,12 @@
   </script>
 <section id="artificial-analysis" class="shell" style="margin:3rem auto">
 <h2>Artificial Analysis</h2>
-<p>Artificial Analysis Intelligence Index v5.1: 42 rows from the publicly visible leaderboard, checked December 23, 2026. Zero-rounded costs are excluded from logarithmic charts. <a href="https://artificialanalysis.ai/leaderboards/models">Model source</a> · <a href="https://artificialanalysis.ai/">Capability source</a>.</p>
+<p>Artificial Analysis Intelligence Index v5.1.1: 42 costed rows from the publicly visible leaderboard, checked January 1, 2027. Grok 5 High uses the listed cost per task; access is by request. Zero-rounded costs are excluded from logarithmic charts. <a href="https://artificialanalysis.ai/leaderboards/models">Model source</a> · <a href="https://artificialanalysis.ai/">Capability source</a>.</p>
 <p>Scroll or pinch to zoom, drag to pan, hover or tap points for names. The green line shows the best trade-offs in each chart.</p><div id="aa-charts"></div>
 </section>
 
 <script>
-(()=>{const rows="Claude Opus 5.6 Max, Default Fallback|65|11.56|26.0|130.50\nClaude Fable 5.2 Max, Default Fallback|62|32.63|51.0|242.93\nGPT-6.3 Astra Max|61|8.06|16.6|168.80\nClaude Sonnet 5.6 Max, Default Fallback|59|7.89|21.7|131.78\nGemini 4 Neon Xhigh|59|7.52|19.9|58.02\nGemini 4 Carbon High|55|8.80|24.0|65.70\nGemini Helium Xhigh|55|3.80|11.8|26.40\nGPT-6.2 Sol Max|54|1.14|11.5|95.25\nGemini 4 Hydrogen Xhigh|50|3.61|12.8|37.71\nGPT-6.1 Terra Max|47|1.08|17.5|163.35\nKimi K3.1 Pro Max|43|4.59|40.8|159.40\nKimi K3.2 Flash Max|43|1.54|--|--\nMiniMax-M4 Max|43|1.91|31.8|110.40\nMuse Wonder Max|40|7.83|16.9|23.45\nQwen4 Max|39|3.72|23.6|70.84\nDeepSeek V4.1 Flash 1214 Max|38|0.97|18.1|33.90\nSubQ Savant 1.5|37|0.89|27.1|72.84\nGLM-5.4 Max|37|6.62|14.2|35.81\nMuse Ember 1.1 Max|37|0.0882|6.3|12.94\nMistral 5 Flash Max|37|0.99|15.7|53.70\nStep 5|36|1.93|6.3|22.52\nAmazon Ergo|35|2.12|8.9|18.31\nClaude Haiku 5.5 Max|34|2.28|18.2|173.59\nGrok 4.7 Xhigh|34|14.89|29.8|67.38\nMistral 5 Nano Max|33|0.58|7.8|25.20\nTencent Hy4|32|1.19|14.7|62.81\nMuse Glimmer 1.5 Xhigh|31|2.77|117.7|222.14\nLing 3.2 Flash|29|4.20|38.1|30.24\nERNIE 5.5 Flash Preview|29|1.29|11.5|11.91\nInkling 2 Small|28|1.37|23.2|29.90\nMiMo-V2.6-Pro|27|0.32|49.5|39.28\nGLM-5.3-Flash Max|26|0.81|35.1|92.24\nMistral Large 4 High|24|2.77|15.2|36.40\nGPT-6 Luna Max|24|0.27|10.6|60.53\nQwen4 35B A3B Xhigh|24|0.71|46.0|44.33\nSolar Mini 4.5|23|1.16|15.2|22.36\nTencent Hy4 Flash|22|0.0675|6.3|34.58\nInkling 2 Mini|19|0.71|40.8|56.14\nBeam 1.0|15|0.50|1.6|4.73\nNemotron 3.5 Super VL|13|0.87|4.8|7.72\nCommand A+|6|0.00|3.3|11.56\nNorth Mini Code|3|0.00|2.2|4.17".split(String.fromCharCode(10)).map(l=>{const [name,...v]=l.split("|");return {name,score:+v[0],cost:+v[1],time:+v[2],latency:+v[3]}});const root=document.getElementById('aa-charts');
+(()=>{const rows="Claude Opus 5.6 Max, Default Fallback|65|11.54|27.2|140.50\nClaude Fable 5.2 Max, Default Fallback|62|32.67|51.9|257.39\nGPT-6.3 Astra Max|61|9.33|19.3|191.39\nGrok 5 High|60|2.98|4.5|17.70\nGemini 4 Neon Xhigh|59|10.79|23.5|53.84\nClaude Sonnet 5.6 Max, Default Fallback|59|7.96|22.5|124.59\nGemini 4 Carbon High|55|8.74|28.9|68.79\nGemini Helium Xhigh|55|3.78|12.3|28.54\nGPT-6.2 Sol Max|54|1.14|9.6|73.38\nGemini 4 Hydrogen Xhigh|51|3.72|14.8|47.80\nGPT-6.1 Terra Max|47|1.08|15.5|170.25\nKimi K3.2 Flash Max|44|1.13|32.7|39.76\nMiniMax-M4 Max|43|1.80|38.6|130.88\nKimi K3.1 Pro Max|43|4.55|35.6|146.91\nLing 3.3 Flash|41|4.58|16.3|13.16\nMuse Wonder Max|40|8.32|8.0|12.17\nDeepSeek V4.1 Flash 1214 Max|40|1.17|21.8|30.40\nQwen4 Max|39|2.38|22.0|80.39\nSubQ Savant 1.5|38|0.92|32.9|65.84\nMuse Ember 1.1 Max|37|0.0932|6.8|16.54\nGLM-5.4 Max|37|9.25|13.5|31.76\nMistral 5 Flash Max|37|0.97|10.3|40.83\nStep 5|37|1.90|6.4|26.22\nAmazon Ergo|35|2.15|9.9|16.80\nClaude Haiku 5.5 Max|34|2.28|18.4|193.25\nMistral 5 Nano Max|34|0.57|7.2|25.83\nTencent Hy4|32|1.19|14.6|62.51\nMuse Glimmer 1.5 Xhigh|31|2.77|6.7|13.81\nERNIE 5.5 Flash Preview|29|0.79|10.4|9.64\nInkling 2 Small|28|1.39|27.6|38.45\nMiMo-V2.6-Pro|27|0.32|13.8|12.95\nGLM-5.3-Flash Max|26|1.26|37.8|94.65\nMistral Large 4 High|24|1.79|16.2|31.81\nGPT-6 Luna Max|24|0.27|10.5|57.06\nQwen4 35B A3B Xhigh|24|0.24|47.6|46.93\nSolar Mini 4.5|23|1.09|24.1|34.41\nTencent Hy4 Flash|22|0.0675|6.4|45.71\nInkling 2 Mini|19|0.72|35.1|38.95\nBeam 1.0|15|0.38|1.7|4.55\nNemotron 3.5 Super VL|13|0.70|5.4|9.66\nCommand A+|6|0.00|3.2|11.06\nNorth Mini Code|3|0.00|2.1|4.02".split(String.fromCharCode(10)).map(l=>{const [name,...v]=l.split("|");return {name,score:+v[0],cost:+v[1],time:+v[2],latency:+v[3]}});const root=document.getElementById('aa-charts');
 let serial=0;
 function chart(root,title,xlabel,ylabel,points,{lower=false}={}){
   const p=points.filter(r=>r.name && Number.isFinite(r.x)&&Number.isFinite(r.y)&&r.x>0);
